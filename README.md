@@ -9,23 +9,23 @@ Preparado por Marcelo Coelho Silva.
 
 ## ROM MC-1000A
 
-- [Manual do BASIC MC-1000A](rom-a/manual-basic-mc1000a.pdf) — PDF, 63 páginas; [fonte Markdown](rom-a/manual-basic-mc1000a.md)
-- [Manual de referência das ROMs MC-1000A e MC-1000B paginada](rom-a/manual-referencia-rom-mc1000a.pdf) — PDF, 291 páginas; [fonte Markdown](rom-a/manual-referencia-rom-mc1000a.md)
+- [Manual do BASIC MC-1000A](rom-a/manual-basic-mc1000a.pdf) — PDF, 60 páginas; [fonte Markdown](rom-a/manual-basic-mc1000a.md)
+- [Manual de referência das ROMs MC-1000A e MC-1000B paginada](rom-a/manual-referencia-rom-mc1000a.pdf) — PDF, 245 páginas; [fonte Markdown](rom-a/manual-referencia-rom-mc1000a.md)
 - [MC-1000A com CLEAR2 — inteiros exatos carregados da fita](rom-a/mc1000a-clear2-manual.pdf) — PDF, 4 páginas; [fonte Markdown](rom-a/mc1000a-clear2-manual.md)
 - [MC-1000A COLUNA-DIRETA — mono 64×32 e colorido 32 colunas](rom-a/mc1000a-coluna-direta-manual.pdf) — PDF, 5 páginas; [fonte Markdown](rom-a/mc1000a-coluna-direta-manual.md)
-- [MC-1000A COLUNA-SEM-USR — mono 64×32 e colorido 32 colunas](rom-a/mc1000a-coluna-sem-usr-manual.pdf) — PDF, 7 páginas; [fonte Markdown](rom-a/mc1000a-coluna-sem-usr-manual.md)
+- [MC-1000A COLUNA-SEM-USR — mono 64×32 e colorido 32 colunas](rom-a/mc1000a-coluna-sem-usr-manual.pdf) — PDF, 5 páginas; [fonte Markdown](rom-a/mc1000a-coluna-sem-usr-manual.md)
 
 ## ROM MC-1000B e expansão PL48
 
-- [Manual do BASIC MC-1000B](rom-b-pl48/manual-basic-mc1000b-incorporada.pdf) — PDF, 81 páginas; [fonte Markdown](rom-b-pl48/manual-basic-mc1000b-incorporada.md)
-- [Manual de referência da ROM MC-1000B incorporada](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.pdf) — PDF, 261 páginas; [fonte Markdown](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.md)
+- [Manual do BASIC MC-1000B](rom-b-pl48/manual-basic-mc1000b-incorporada.pdf) — PDF, 77 páginas; [fonte Markdown](rom-b-pl48/manual-basic-mc1000b-incorporada.md)
+- [Manual de referência da ROM MC-1000B incorporada](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.pdf) — PDF, 216 páginas; [fonte Markdown](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.md)
 - [PL48 — Manual de montagem](rom-b-pl48/pl48-manual-montagem.pdf) — PDF, 9 páginas; [fonte Markdown](rom-b-pl48/pl48-manual-montagem.md)
 - [PL48 compacta — esquema elétrico](rom-b-pl48/pl48-schematic.pdf) — PDF, 1 páginas
 - [PL48 E/S — esquema elétrico](rom-b-pl48/pl48-io-schematic.pdf) — PDF, 1 páginas
 
 ## ROMs — referência comum
 
-- [CCE MC-1000 — Rotinas fixas e variáveis do sistema das ROMs](roms/rotinas-e-variaveis-rom-mc1000.pdf) — PDF, 27 páginas; [fonte Markdown](roms/rotinas-e-variaveis-rom-mc1000.md)
+- [CCE MC-1000 — Rotinas fixas e variáveis do sistema das ROMs](roms/rotinas-e-variaveis-rom-mc1000.pdf) — PDF, 32 páginas; [fonte Markdown](roms/rotinas-e-variaveis-rom-mc1000.md)
 
 ## EMU1000 (simulador para Windows)
 
@@ -43,5 +43,6 @@ Preparado por Marcelo Coelho Silva.
 
 ## Conversões
 
-- [Da ROM A para o MC-1000 original](conversoes/manual-input-rom-a-para-original.pdf) — PDF, 12 páginas; [fonte Markdown](conversoes/manual-input-rom-a-para-original.md)
+- [Ferramentas Z80 e C para o CCE MC-1000 — Manual de uso](conversoes/manual-ferramentas-z80-c-mc1000.pdf) — PDF, 5 páginas; [fonte Markdown](conversoes/manual-ferramentas-z80-c-mc1000.md)
+- [Da ROM A para o MC-1000 original](conversoes/manual-input-rom-a-para-original.pdf) — PDF, 10 páginas; [fonte Markdown](conversoes/manual-input-rom-a-para-original.md)
 - [Catálogo completo de candidatos — NEC PC-6001 original](conversoes/catalogo-pc6001-candidatos.pdf) — PDF, 28 páginas; [fonte Markdown](conversoes/catalogo-pc6001-candidatos.md)

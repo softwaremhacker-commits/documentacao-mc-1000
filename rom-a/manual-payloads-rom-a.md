@@ -1,1 +1,352 @@
-IyBNYW51YWwgZG9zIHBheWxvYWRzIGRhIFJPTSBBIGRvIE1DLTEwMDAKCiMjIFBheWxvYWRzIG51bWVyYWRvcyBkZSBmaXRhOiBpbnRlaXJvcyAodGlwbyAxKSBlIGdyw6FmaWNvcy90ZXh0byAodGlwbyAyKQoKUHJlcGFyYWRvIHBvciBNYXJjZWxvIENvZWxobyBTaWx2YS4KCkEgUk9NIEEgw6kgdW1hIFJPTSDDum5pY2EgZGUgMTYgS2lCIChgJEMwMDBg4oCTYCRGRkZGYCkgc2VtIG5lbmh1bQpjb21hbmRvIG9yaWdpbmFsIHNhY3JpZmljYWRvLiBEb2lzIGNvbmp1bnRvcyBkZSByZWN1cnNvcyBub3ZvcyBuw6NvCm1vcmFtIG5hIFJPTTogdsOqbSBlbSAqKnBheWxvYWRzIG51bWVyYWRvcyoqIGNhcnJlZ2Fkb3MgZGUgZml0YSBuYQpwcmltZWlyYSBhdGl2YcOnw6NvIGUgZW1waWxoYWRvcyBubyB0b3BvIGRhIFJBTSBkZXRlY3RhZGEgKDE2LCAzMiBvdQo0OCBLaUIgdXRpbGl6w6F2ZWlzOyBhIHNvbmRhIGRlIGJvb3QgZGV2b2x2ZSBubyBtw6F4aW1vIDQ4IGVtCmBQRUVLKDEwMClgKS4KCnwgVGlwbyB8IFJlY3Vyc28gfCBCbG9jbyBkZSBmaXRhIHwgQXRpdmFkb3IoZXMpIHwgVGFtYW5obyB8IENSQzMyIHwKfC0tLTp8LS0tfC0tLXwtLS18LS0tOnwtLS18CnwgMSB8IGludGVpcm9zIGV4YXRvcyBgQUIlYC9gQUIhYCB8IGBJTlQzMmAgfCBgQ0xFQVIyYCB8IDIuMjE1IEIgfCBgMGVlZjcyM2FgIHwKfCAyIHwgZ3LDoWZpY29zL3RleHRvOiBgQ09MVU1OIDMyYC9gODBgLCBgUFJJTlRgL2BIT01FYCBlbSBncsOhZmljbywgYElOUFVUJGAvYFBVVCRgIHwgYFRYUFJOYCB8IGBDT0xVTU5gIG91IGBHUjZgIHwgMi42NzIgQiB8IGA1MGM3NmY0OWAgfAp8IDMgfCBleHRlbnPDo28gZGUgYXJtYXplbmFtZW50byAoU0QvcGVuZHJpdmUpIHwg4oCUIHwg4oCUIHwg4oCUIHwgc2VtIGEgZXhwYW5zw6NvLCBhcyBpbnN0cnXDp8O1ZXMgZMOjbyBgP0ZJIEVSUk9gIHwKCkltYWdlbSBkYSBST00gYSBxdWUgZXN0ZSBtYW51YWwgc2UgcmVmZXJlOiBgTUMxMDAwX1JPTV9BLnppcGAsCkNSQzMyIGBlZjAzYmYxY2AgKGBtYzEwMDAuaWMxN2AgYGM1NTFmMTU5YCwgYG1jMTAwMC5pYzEyYApgNzBmMDU4NzZgKS4gUk9NIGUgZml0YXMgZGUgcGF5bG9hZCBhbmRhbSBqdW50YXM6IHBheWxvYWQgZGUgZGVzZW5obwphbnRlcmlvciAoZW5kZXJlw6dvIGZpeG8sIG3DoWdpY28gYW50aWdvKSDDqSByZWN1c2FkbyBjb20gYD9GSSBFUlJPYCwKc2VtIGF0aXZhciBuYWRhLiBPIHVzbyBkb3MgY29tYW5kb3MgZXN0w6Egbm8KYG1hbnVhbC1iYXNpYy1yb20tYS5tZGA7IGEgYXJxdWl0ZXR1cmEsIG5vCmBtYW51YWwtcmVmZXJlbmNpYS1yb20tYS5tZGAuCgojIyBDb21vIGF0aXZhcgoKMS4gTW9udGUgYSBmaXRhIGRvIGJsb2NvIG5vIGNhc3NldGUgKHNlbSBhcGVydGFyIG8gcGxheSBhaW5kYSkuCjIuIETDqiBvIGF0aXZhZG9yOiBgQ0xFQVIyYCBwYXJhIG9zIGludGVpcm9zOyBgQ09MVU1OIDgwYCAobW9ubyksCiAgIGBHUmAvYEdSNmAgKyBgQ09MVU1OIDMyYCAoY29sb3JpZG8pIG91IG8gcHJpbWVpcm8gYEdSNmAgcGFyYQogICBncsOhZmljb3MvdGV4dG8uCjMuIFF1YW5kbyBhcGFyZWNlciBgUkVCT0JJTkUgQSBGSVRBIEUgLyBSRUFQRVJURSBPIEJPVEFPIFBMQVlgLAogICBhcGVydGUgbyBwbGF5LiBObyBmaW0gZGEgY2FyZ2EsIG8gcHJvbXB0IGBPS2Agdm9sdGEgasOhIGNvbSBvCiAgIHJlY3Vyc28gYXRpdm8g4oCUIG91LCBkZW50cm8gZGUgdW0gcHJvZ3JhbWEsIGEgZXhlY3XDp8OjbyBjb250aW51YSBuYQogICBpbnN0cnXDp8OjbyBzZWd1aW50ZSBhbyBhdGl2YWRvci4KCk5hIHByaW1laXJhIGNhcmdhIGRlIGNhZGEgcGF5bG9hZCBow6EgdW0gYENMRUFSYCBjb20gdGV0byBkZSBtZW3Ds3JpYQphbnRlcyBkZSBjYXJyZWdhcjogKip2YXJpw6F2ZWlzIHPDo28gbGltcGFzLCBvIHByb2dyYW1hIGZpY2EqKi4gRGVwb2lzCmRpc3NvLCByZXBldGlyIG8gYXRpdmFkb3IgY29tIG8gcGF5bG9hZCDDrW50ZWdybyBlbSBSQU0gKipuw6NvIHBlZGUKZml0YSBkZSBub3ZvKio6IGBDTEVBUjJgIHPDsyBmYXogYSBsaW1wZXphIG5vcm1hbCBkbyBgQ0xFQVJgLCBlCmFsdGVybmFyIGVudHJlIG1vbm8gZSBjb2xvcmlkbyDDqSBpbWVkaWF0bywgc2VtIGxpbXBhciB2YXJpw6F2ZWlzLgpQYXlsb2FkIGNvcnJvbXBpZG8gZW0gbWVtw7NyaWEgKHBvciBgUE9LRWAsIGBMT0FEYCBkZSBwcm9ncmFtYSBncmFuZGUKb3Ugam9nbyB2aWEgYFRMT0FEYCkgw6kgZGV0ZWN0YWRvIG5hIGNvbmZlcsOqbmNpYSBkbyBhdGl2YWRvciBlCnJlY2FycmVnYWRvIGRhIGZpdGEgbmEgbWVzbWEgYmFzZS4KClRlc3RlIHLDoXBpZG8gZG9zIGludGVpcm9zOgoKYGBgYmFzaWMKQ0xFQVIyCkFCIT0yMDAwMDAwMDAwOlBSSU5UIEFCISsxCiAyMDAwMDAwMDAxCmBgYAoKVGVzdGUgcsOhcGlkbyBkbyB0ZXh0bzoKCmBgYGJhc2ljCjEwIENPTFVNTiA4MAoyMCBQUklOVCAiTU9OTyA2NHgzMiIKMzAgQ09MVU1OIDMyCjQwIENPTE9SPTM6UFJJTlQgIkNPTE9SSURPIDMyeDMyIgo1MCBDT0xVTU4gODAKNjAgUFJJTlQgIk1PTk8gREUgTk9WTywgU0VNIEZJVEEiCjcwIFRFWFQKYGBgCgojIyBFbXBpbGhhbWVudG8gZSBtZW3Ds3JpYQoKT3MgcGF5bG9hZHMgc8OjbyBpbmRlcGVuZGVudGVzIGRlIHBvc2nDp8OjbyBlIGVtcGlsaGFtIGVtIHF1YWxxdWVyCm9yZGVtOiBvIHByaW1laXJvIGVuY29zdGEgbm8gdG9wbyBkYSBSQU0gZGV0ZWN0YWRhLCBvIHNlZ3VuZG8KZW5jb3N0YSBhYmFpeG8gZGVsZSwgZSBjYWRhIHVtIHJlZHV6IG8gaGltZW0gc8OzIHBlbG8gcHLDs3ByaW8KdGFtYW5oby4gQXRpdmFyIHVtIG7Do28gZGVzYXRpdmEgbmVtIGRlc2xvY2EgbyBvdXRybywgZSBuZW5odW0gZm9yw6dhCmEgcmVkdcOnw6NvIGRvIG91dHJvIHNlIGVsZSBuw6NvIHRpdmVyIHNpZG8gY2FycmVnYWRvLiBFbSA0OCBLaUIgb3MKZG9pcyBmaWNhbSBhY2ltYSBkZSBgJEEwMDBgLCBzZW0gY3J1emFyIGEgamFuZWxhIGRlIHbDrWRlbwpgJDgwMDBg4oCTYCQ5RkZGYC4KClJBTSBsaXZyZSBzZW0gcHJvZ3JhbWEgZW0gMTYgS2lCIChgRlJFKDApYCk6Cgp8IFNpdHVhw6fDo28gfCBgRlJFKDApYCB8CnwtLS18LS0tOnwKfCBBbyBpbmljaWFyIHwgMTQuNjE0IHwKfCBTw7MgaW50ZWlyb3MgKHRpcG8gMSkgfCAxMi42NTUgfAp8IFPDsyBncsOhZmljb3MvdGV4dG8gKHRpcG8gMikgfCAxMi4xOTggfAp8IE9zIGRvaXMsIGVtIHF1YWxxdWVyIG9yZGVtIHwgOS45ODMgfAoKRXN0YSBtZWRpw6fDo28gw6kgZGEgaW1hZ2VtIGBhZjBiOWFiY2AsIGNvbSBvcyBtZXNtb3MgdGFtYW5ob3MgZGUKcGF5bG9hZCAoMi4yMTUgZSAyLjY3MiBieXRlcyk7IGEgaW1hZ2VtIHZpZ2VudGUgYGVmMDNiZjFjYCBkaWZlcmUgbm8KY8OzZGlnbyByZXNpZGVudGUsIGUgYSBtZWRpw6fDo28gZGV2ZSBzZXIgcmVjb25maXJtYWRhIG5lbGEgYW50ZXMgZGUKcXVhbHF1ZXIgcHVibGljYcOnw6NvLiBFbSAzMiBlIDQ4IEtpQiB2YWxlIG8gbWVzbW8gZW1waWxoYW1lbnRvIGEKcGFydGlyIGRvIHRvcG8gZGV0ZWN0YWRvLgoKU2UgbyBwcm9ncmFtYSBqw6Egb2N1cGEgbyBlc3Bhw6dvIG9uZGUgbyBwYXlsb2FkIGVudHJhcmlhLCBvIGF0aXZhZG9yCmTDoSBgP0ZNIEVSUk9gICoqYW50ZXMqKiBkZSBkZXN0cnVpciBxdWFscXVlciBjb2lzYTogcHJvZ3JhbWEgZQp2YXJpw6F2ZWlzIGZpY2FtIGNvbW8gZXN0YXZhbS4gQ29tIHBheWxvYWQgYXRpdm8sIG8gYENMRUFSYCBjb211bQp0YW1iw6ltIHJlc3BlaXRhIG8gdGV0byBkb3MgcGF5bG9hZHMgYWxvY2Fkb3MsIHBhcmEgbsOjbyBkZXNwcm90ZWfDqi1sb3MKc2VtIHF1ZXJlcjsgYW50ZXMgZGUgcXVhbHF1ZXIgYXRpdmHDp8OjbywgbyBgQ0xFQVJgIHNlIGNvbXBvcnRhCmV4YXRhbWVudGUgY29tbyBvIG9yaWdpbmFsLgoKIyMjIEEgZmxhZyBgUEVFSygyNTYpYAoKTyBieXRlIGVtIDI1NiBndWFyZGEgdW0gY2FtcG8gZGUgMiBiaXRzIHBvciDDoXJlYSBhbG9jYWRhLAppZGVudGlmaWNhbmRvIG8gdGlwbyBkZSBjYWRhIHVtYSwgZGEgcHJpbWVpcmEgw6FyZWEgKGJpdHMgMOKAkzEpIGVtCmRpYW50ZTogYDAwYCBuw6NvIHVzYWRhLCBgMDFgIHRpcG8gMSwgYDEwYCB0aXBvIDIsIGAxMWAgdGlwbyAzLgoKfCBTaXR1YcOnw6NvIHwgYFBFRUsoMjU2KWAgfAp8LS0tfC0tLTp8CnwgQm9vdCwgbmVuaHVtIHBheWxvYWQgfCAwIHwKfCBTw7MgaW50ZWlyb3MgfCAxIHwKfCBTw7MgZ3LDoWZpY29zL3RleHRvIHwgMiB8CnwgR3LDoWZpY29zL3RleHRvIGRlcG9pcyBkZSBpbnRlaXJvcyB8IDYgfAp8IEludGVpcm9zIGRlcG9pcyBkZSBncsOhZmljb3MvdGV4dG8gfCA5IHwKCkFzIGJhc2VzIHJlZ2lzdHJhZGFzIHPDo28gYFRYQkFTRWAgZW0gMjE34oCTMjE4ICh0aXBvIDIpIGUgYElOVEJBU0VgCmVtIDI0MOKAkzI0MSAodGlwbyAxKSwgZSBhIGZsYWcgZG9zIGludGVpcm9zIGF0aXZvcyBmaWNhIGVtIDIzOS4KYFBPS0VgIG5lc3NlcyBlbmRlcmXDp29zLCBub3MgdmV0b3JlcyBgJDAwNzBg4oCTYCQwMENCYCBvdSBub3MgcHLDs3ByaW9zCnBheWxvYWRzIHBvZGUgcXVlYnJhciBvcyByZWN1cnNvcyDigJQgYSBjb25mZXLDqm5jaWEgZGUgbcOhZ2ljbywgdGlwbywKdGFtYW5obyBlIGNoZWNrc3VtIHPDsyBhY29udGVjZSBubyBhdGl2YWRvci4KCiMjIFRpcG8gMSDigJQgaW50ZWlyb3MgZXhhdG9zIChgQ0xFQVIyYCkKCmBDTEVBUjIgW3N0cmluZ3NbLGhpbWVtXV1gIHRlbSBvcyBhcmd1bWVudG9zIGRvIGBDTEVBUmA6IHNlbQphcmd1bWVudG9zLCBvIGVzcGHDp28gZGUgc3RyaW5ncyBhdHVhbCDDqSBwcmVzZXJ2YWRvIChwYWRyw6NvIGRlIGJvb3Q6CjUxMik7IG8gaGltZW0gcGVkaWRvIMOpIGxpbWl0YWRvIGFvIHRldG8gZG9zIHBheWxvYWRzIGFsb2NhZG9zLCBlCmhpbWVtIG1lbm9yIMOpIHJlc3BlaXRhZG8uIENvbW8gbyBgQ0xFQVJgLCBsaW1wYSB2YXJpw6F2ZWlzLCBzdHJpbmdzLApgREFUQWAgZSBgQ09OVGAgZSBkZXNjYXJ0YSBxdWFkcm9zIGRlIGBGT1JgL2BHT1NVQmAgYWJlcnRvcyDigJQgZGVudHJvCmRlIHByb2dyYW1hLCBwb25oYS1vIG5vIGNvbWXDp286CgpgYGBiYXNpYwoxMCBDTEVBUjIKMjAgRk9SIEklPTEgVE8gMzpQUklOVCBJJTs6TkVYVAozMCBBQiE9MjAwMDAwMDAwMDpQUklOVCBBQiErMQpSVU4KIDEgIDIgIDMgIDIwMDAwMDAwMDEKYGBgCgotIGBDTEVBUjJgIMOpIHRva2VuIHByw7NwcmlvIChgJEU2YCk6IGBDTEVBUjI1YCDDqSBvIGBDTEVBUjJgIGNvbQogIGVzcGHDp28gZGUgc3RyaW5ncyA1OyBgQ0xFQVIgMjVgIGUgYENMRUFSIDJgLCBjb20gZXNwYcOnbywgc8OjbyBvCiAgYENMRUFSYCBjb211bS4KLSBBbnRlcyBkZSBhdGl2YXIsIGBBQiVgL2BBQiFgIGTDo28gYD9TTiBFUlJPYCwgY29tbyBuYSBST00gb3JpZ2luYWwuCi0gYEFCJWA6IOKIkjMyNzY4IGEgMzI3NjcuIGBBQiFgOiDiiJIyMTQ3NDgzNjQ4IGEgMjE0NzQ4MzY0Ny4gQ29leGlzdGVtCiAgY29tIGBBQmAgKGZsb2F0KSBlIGBBQiRgIChzdHJpbmcpOyBuw6NvIGF0cmlidcOtZGEgdmFsZSAwLgotIEF0cmlidWnDp8OjbyB0cnVuY2EgYSBmcmHDp8OjbyBlbSBkaXJlw6fDo28gYSB6ZXJvIChgQUIlPTMuOWAg4oaSIDMpOyBmb3JhCiAgZGEgZmFpeGEgZMOhIGA/U0UgRVJST2AgZSBuYWRhIMOpIGdyYXZhZG87IHRpcG8gZXJyYWRvIGTDoSBgP1RJIEVSUk9gLgotIExpdGVyYWwsIGBJTlBVVGAvYFJFQURgLCBgUFJJTlRgLCBgU1RSJGAvYFZBTGAgc8OjbyBleGF0b3M6CiAgYFBSSU5UIDIwMDAwMDAwMDArMWAgY29tIGludGVpcm9zIG7Do28gcGVyZGUgbyAxLgotIGArYCwgYC1gIGUgY29tcGFyYcOnw7VlcyBlbnRyZSBpbnRlaXJvcyBzw6NvIGV4YXRvcyBlbSAzMiBiaXRzCiAgKGVzdG91cm8gZMOhIGA/U0UgRVJST2AsIGluY2x1c2l2ZSBuZWdhciDiiJIyMTQ3NDgzNjQ4KTsgYCpgLCBgL2AsCiAgYF5gLCBgQU5EYC9gT1JgL2BOT1RgIGUgZnVuw6fDtWVzIHByb21vdmVtIHBhcmEgZmxvYXQgY29tbyBubyBCQVNJQwogIGNvbXVtLgotIEZ1bmNpb25hbSBlbSBgRk9SYC9gTkVYVGAsIGBESU1gL2FycmF5cywgYElGYCwgYERFRiBGTmAgKG8KICBwYXLDom1ldHJvIGNvbnRpbnVhIGZsb2F0KSBlIGNvbW8gYXJndW1lbnRvcyBkZSBgQ0lSQ0xFYC9gUExPVGAKICBldGMuIFJhaW8gZ2lnYW50ZSBlbSBgQ0lSQ0xFYCBkw6EgYD9GQyBFUlJPYC4KCiMjIFRpcG8gMiDigJQgZ3LDoWZpY29zL3RleHRvIChgQ09MVU1OYCBlIGBHUjZgKQoKIyMjIE1vZG9zIGRlIHRleHRvCgotICoqYENPTFVNTiA4MGAqKiDigJQgdGV4dG8gKiptb25vIDY0w5czMioqIHNvYnJlIG8gYEhHUmAgKGPDqWx1bGEgNMOXNiwKICBtYWnDunNjdWxhcyBlIG1pbsO6c2N1bGFzKSwgYFBSSU5UYC9gSU5QVVRgL2BMSVNUYC9lZGnDp8OjbyBuYSBncmFkZSwKICBjdXJzb3IgcGlzY2FudGUsIHJvbGFnZW0uCi0gKipgR1JgIG91IGBHUjZgLCBkZXBvaXMgYENPTFVNTiAzMmAqKiDigJQgdGV4dG8gKipjb2xvcmlkbyAzMgogIGNvbHVuYXMqKiBzb2JyZSBhIHRlbGEgY29sb3JpZGE6ICoqMzLDlzEwIGVtIGBHUmAqKiwgKiozMsOXMzIgZW0KICBgR1I2YCoqLCBmcmVudGUgbm8gw61uZGljZSBgQ09MT1JgIGNvcnJlbnRlLCBmdW5kbyBubyDDrW5kaWNlIDAsCiAgYElOVkVSU0VgIHRyb2NhIGZyZW50ZSBlIGZ1bmRvLiBTZSBgQ09MT1JgIGVzdGl2ZXIgZW0gMCBhbyBhdGl2YXIsCiAgZWxlIHZpcmEgMTsgYENPTE9SPTBgIGRlcG9pcyBjb250aW51YSBwZXJtaXRpZG8uIEVtIGBHUmAsIGFzIDQKICBsaW5oYXMgZGUgcGl4ZWxzIGluZmVyaW9yZXMgZmljYW0gY29tbyBmdW5kbyBlIGEgcm9sYWdlbSBuw6NvIGFzCiAgdG9jYS4KLSAqKmBDT0xVTU4gMzJgIGRlbnRybyBkbyBtb25vIDY0w5czMioqIOKAlCB0cmFuc2nDp8OjbyBkaXJldGEgcGFyYSBvCiAgY29sb3JpZG8gZW0gYEdSNmAsIG51bSBjb21hbmRvIHPDsywgc2VtIGZpdGEgZSBzZW0gbGltcGFyCiAgdmFyacOhdmVpcy4gRG8gY29sb3JpZG8gcGFyYSBvIG1vbm8sIGBDT0xVTU4gODBgIGRpcmV0by4gUGFyYSBzYWlyCiAgZGUgcXVhbHF1ZXIgbW9kbyBwYXJhIG8gdGV4dG8gbm9ybWFsLCBgVEVYVGAuIGBDT0xVTU4gMzJgIGrDoSBubwogIGNvbG9yaWRvIGUgYENPTFVNTiA4MGAgasOhIG5vIG1vbm8gbsOjbyBmYXplbSBuYWRhIChuw6NvIGxpbXBhbSBhCiAgdGVsYSkuIGBDT0xVTU5gIGNvbSBvdXRybyB2YWxvciBkw6EgYD9QSSBFUlJPYC4KLSAqKmBXSURUSCBuYCoqIMOpIHPDsyBhIGxhcmd1cmEgZGEgbGluaGEgZGUgc2HDrWRhLCBlbSBxdWFscXVlciBtb2RvOgogIG51bmNhIGNhcnJlZ2EgZml0YSBuZW0gYXRpdmEgbW9kbzsgdmFsaWRhIDEgYXTDqSBhIGxhcmd1cmEgZGEgZ3JhZGUKICB2aWdlbnRlICgzMiBubyB0ZXh0by9jb2xvcmlkbywgNjQgbm8gbW9ubyksIGZvcmEgZGlzc28gYD9QSSBFUlJPYC4KLSBDb20gbyBjYXJ0w6NvIGRlIDgwIGNvbHVuYXMgcHJlc2VudGUsIG8gbW9kbyA4MCBvcmlnaW5hbCBtYW50w6ltCiAgcHJpb3JpZGFkZS4KCiMjIyBNYXRyaXogZGUgdHJhbnNpw6fDtWVzCgpFc3RhZG8gbmFzIGxpbmhhcywgY29tYW5kbyBuYXMgY29sdW5hcy4gIkNhcnJlZ2EiIHPDsyBuYSBwcmltZWlyw61zc2ltYQphdGl2YcOnw6NvIGRvIHBheWxvYWQgKGRlcG9pcyDDqSBzZW0gZml0YSBlIHNlbSBgQ0xFQVJgKS4KCnwgRXN0YWRvIHwgYFRFWFRgIHwgYEdSYC9gR1I2YC9gSEdSYC9gSEdSMmAgfCBgQ09MVU1OIDMyYCB8IGBDT0xVTU4gODBgIHwgYFdJRFRIIG5gIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18LS0tfAp8IFRFWFQgfCBURVhUIHwgZW50cmEgbm8gZ3LDoWZpY28gKGBHUjZgIGNhcnJlZ2EsIHNlIHByZWNpc28pIHwgVEVYVCAoaG9tZSkgfCAqKm1vbm8qKiAoY2FycmVnYSkgfCBsYXJndXJhIDHigJMzMiB8CnwgR1IgfCBURVhUIHwgdHJvY2EgZGUgZ3LDoWZpY28gfCAqKmNvbG9yaWRvIDMyw5cxMCoqIChjYXJyZWdhKSB8ICoqbW9ubyoqIChjYXJyZWdhKSB8IGxhcmd1cmEgMeKAkzMyIHwKfCBHUjYgfCBURVhUIHwgdHJvY2EgZGUgZ3LDoWZpY28gfCAqKmNvbG9yaWRvIDMyw5czMioqIHwgKiptb25vKiogfCBsYXJndXJhIDHigJMzMiB8CnwgSEdSIHwgVEVYVCB8IHRyb2NhIGRlIGdyw6FmaWNvIHwgdGV4dG8qIHwgKiptb25vKiogKGNhcnJlZ2EpIHwgbGFyZ3VyYSAx4oCTMzIgfAp8IEhHUjIgfCBURVhUIHwgdHJvY2EgZGUgZ3LDoWZpY28gfCB0ZXh0byogfCAqKm1vbm8qKiAoY2FycmVnYSkgfCBsYXJndXJhIDHigJMzMiB8CnwgbW9ubyA2NMOXMzIgfCBzYWkgcC8gVEVYVCB8IGA/VEkgRVJST2AgfCAqKmNvbG9yaWRvIEdSNiBkaXJldG8qKiwgc2VtIGZpdGEgfCBuYWRhIHwgbGFyZ3VyYSAx4oCTNjQgfAp8IGNvbG9yaWRvIEdSIHwgc2FpIHAvIFRFWFQgfCBgP1RJIEVSUk9gIHwgbmFkYSB8ICoqbW9ubyoqLCBzZW0gZml0YSB8IGxhcmd1cmEgMeKAkzMyIHwKfCBjb2xvcmlkbyBHUjYgfCBzYWkgcC8gVEVYVCB8IGA/VEkgRVJST2AgfCBuYWRhIHwgKiptb25vKiosIHNlbSBmaXRhIHwgbGFyZ3VyYSAx4oCTMzIgfAoKXCogQ29tbyBuYSBST00gb3JpZ2luYWw6IGEgdGVsYSB2b2x0YSBhbyB0ZXh0bywgbWFzIG8gbW9kbyBncsOhZmljbwppbnRlcm5vIHNlZ3VlIHJlZ2lzdHJhZG87IHPDsyBhIHNhw61kYSBwZWxvIG1vZG8gYXRpdm8gKGBURVhUYCkgbwp6ZXJhLgoKTm9zIG1vZG9zIGF0aXZvczogYFBMT1RgIGUgYENJUkNMRWAgZGVzZW5oYW0gc29icmUgbyB0ZXh0bwpub3JtYWxtZW50ZTsgYEhPTUVgIGxpbXBhIGEgZ3JhZGUgY29tIG8gZnVuZG8gdmlnZW50ZTsgYFZUQUIobilgCmFjZWl0YSAw4oCTMzEgKG1vbm8gZSBgR1I2YCkgZSAw4oCTOSAoYEdSYCksIGZvcmEgZGlzc28gYD9QSSBFUlJPYDsKYElOVkVSU0VgL2BOT1JNQUxgIHZhbGVtIG5vcyBkb2lzIG1vZG9zLiBObyBjb2xvcmlkbywKYENPTE9SPW5gL2BDT0xPUjI9bmAgbXVkYW0gYSBjb3IgZG9zIHByw7N4aW1vcyBjYXJhY3RlcmVzIGUgYSBwYWxldGEKZGUgdHVkbyBxdWUgasOhIGVzdMOhIGRlc2VuaGFkbyAobmEgVlJBTSBzw7MgbW9yYW0gw61uZGljZXMgMOKAkzMpLgpQYWxldGEgMTogdmVyZGUsIGFtYXJlbG8sIGF6dWwsIHZlcm1lbGhvIChmdW5kbyDDrW5kaWNlIDAgPSB2ZXJkZSkuClBhbGV0YSAyOiBidWZmLCBjaWFubywgbWFnZW50YSwgbGFyYW5qYSAoZnVuZG8gPSBidWZmKS4KCiMjIyBgUFJJTlRgIGUgYEhPTUVgIGVtIG1vZG8gZ3LDoWZpY28KCkNvbSBvIHBheWxvYWQgdGlwbyAyIGrDoSBjYXJyZWdhZG8gdW1hIHZleiwgYFBSSU5UYCBlbQpgR1JgL2BHUjZgL2BIR1JgL2BIR1IyYCBlc2NyZXZlIHRleHRvIGxlZ8OtdmVsIG51bWEgZ3JhZGUgc29icmUgYQp0ZWxhIGdyw6FmaWNhIOKAlCAzMsOXMTAgbm8gYEdSYCwgMzLDlzMyIG5vIGBHUjZgLCA2NMOXMzIgbm8KYEhHUmAvYEhHUjJgIOKAlCBjb20gbyBtZXNtbyBjdXJzb3IsIHF1ZWJyYSwgcm9sYWdlbSwgYFRBQmAvYFNQQ2AvCmBWVEFCYCwgem9uYXMsIGBJTlZFUlNFYC9gTk9STUFMYCBlIGNvcmVzIGRvIG1vZG8gZGUgdGV4dG8sIHNlbQphcGFnYXIgbyBkZXNlbmhvIGZvcmEgZGEgZ3JhZGUgZSBzZW0gdHJhdmFyIG9zIGNvbWFuZG9zIGdyw6FmaWNvcwooYFBMT1RgL2BDSVJDTEVgIHNlZ3VlbSBkZXNlbmhhbmRvIHNvYnJlIG8gdGV4dG87IHVtIG5vdm8gY29tYW5kbwpncsOhZmljbyBkZXNhdGl2YSBhIGdyYWRlIGUgYSBwcsOzeGltYSBzYcOtZGEgYSByZWF0aXZhIG5vIG1vZG8gbm92bykuCmBJTlBVVGAsIG1lbnNhZ2VucyBkZSBlcnJvIGUgYExJU1RgIHRhbWLDqW0gc2FlbSBsZWfDrXZlaXMgbmEgZ3JhZGUuCk8gYEhPTUVgIGdyw6FmaWNvIGxpbXBhIGEgdGVsYSBlIHZvbHRhIG8gY3Vyc29yIGFvIGNhbnRvICoqc2VtIHNhaXIKZG8gbW9kbyBncsOhZmljbyoqLCBjb20gb3Ugc2VtIHBheWxvYWQuIFNlbSBvIHBheWxvYWQgY2FycmVnYWRvLApgUFJJTlRgIGVtIGdyw6FmaWNvIG1hbnTDqW0gbyBjb21wb3J0YW1lbnRvIG9yaWdpbmFsIGRlIGVzY3JldmVyIG9zCmJ5dGVzIGNydXMgbmEgVlJBTSBncsOhZmljYSAow7p0aWwgY29tbyBjw7NwaWEgcsOhcGlkYSBkZSBieXRlcyBwYXJhIGEKVlJBTSwgY29tIGA7YCBubyBmaW0pLgoKIyMjIGBQUklOVGAgZSBgSU5QVVRgIG5hcyBncmFkZXMKCkZ1bmNpb25hbSBub3MgZG9pcyBtb2RvczogYFBSSU5UYCBkZSBzdHJpbmdzLCBuw7ptZXJvcywgYDtgLCBgLGAKKHpvbmFzIGRlIDE1KSwgYFRBQmAsIGBTUENgLCBgVlRBQmAsIHF1ZWJyYSBhdXRvbcOhdGljYSBuYSBsYXJndXJhIGRhCmdyYWRlLCByb2xhZ2VtLCBgSU5WRVJTRWAvYE5PUk1BTGAsIGBMSVNUYCwgbWVuc2FnZW5zIGRlIGVycm8gZSBvCnByb21wdCBgT0tgLiBgSU5QVVRgIG51bcOpcmljbyBlIHN0cmluZywgY29tIG91IHNlbSBwcm9tcHQsIGVjbyBuYQpncmFkZSwgY3Vyc29yIHBpc2NhbnRlLCBhcGFnYXIgY29tIEJTL0RFTCwgYENUUkwtQ2AgY2FuY2VsYQooYFBBVVNBIEVNIGxpbmhhYCkuIEEgZWRpw6fDo28gZGEgbGluaGEgZGUgY29tYW5kbyB0YW1iw6ltIMOpIG5hIGdyYWRlLgpgSU5QVVRgIGRpcmV0byAoZm9yYSBkZSBwcm9ncmFtYSkgY29udGludWEgZGFuZG8gYD9ESSBFUlJPYC4KCkNvbnRyb2xlcyBkZW50cm8gZG8gYFBSSU5UYCB0w6ptIGEgc2Vtw6JudGljYSBkbyBgUFVUQ0hBUmAgb3JpZ2luYWwsCmFkYXB0YWRhIMOgIGdyYWRlOiBCRUwgKDcpIGJpcGEsIEJTICg4KSB2b2x0YSBzZW0gYXBhZ2FyLCBMRiAoMTApCmRlc2NlLCBWVCAoMTEpIHNvYmUsIEZGICgxMikgYXZhbsOnYSB1bWEgY8OpbHVsYSwgQ1IgKDEzKSBpbsOtY2lvIGRhCmxpbmhhLCAxNCBsaWdhIG8gYElOVkVSU0VgIGRvIHNpc3RlbWEsIDE1IHZvbHRhIGFvIGBOT1JNQUxgLCAyNgpsaW1wYSBhIHRlbGEsIDMwIGNhbnRvLCBERUwgKDEyNykgYXBhZ2Egw6AgZXNxdWVyZGEgZSB2b2x0YS4gT3MKZGVtYWlzIGNvbnRyb2xlcyBzw6NvIGlnbm9yYWRvcy4gU29icmVzY3JldmVyIHVtYSBjw6lsdWxhIGFwYWdhIG8KZGVzZW5obyBhbnRlcmlvciBzZW0gdG9jYXIgbm9zIHZpemluaG9zLiBTZW0gYWNlbnRvczogb3MgZ2xpZm9zIHPDo28Kb3MgOTUgY2FyYWN0ZXJlcyBBU0NJSSAzMuKAkzEyNiwgbnVtYSDDum5pY2EgdGFiZWxhIDTDlzYgcGFyL8OtbXBhcgooMjg4IGJ5dGVzKSBleHBhbmRpZGEgcGFyYSAxIGJpdCAobW9ubykgb3UgMiBiaXRzIChjb2xvcmlkbykgYW8KZGVzZW5oYXIuCgpBIMO6bmljYSBzZXF1w6puY2lhIEVTQyByZWNvbmhlY2lkYSDDqSAqKmBFU0MgPSBsaW5oYSBjb2x1bmFgKioKKHBvc2ljaW9uYXIgY3Vyc29yKSwgaWd1YWwgbm9zIGRvaXMgbW9kb3M6CgpgYGBiYXNpYwpQUklOVCBDSFIkKDI3KTsiPSI7Q0hSJCg1KTtDSFIkKDEwKTsiWCIKYGBgCgpQYXLDom1ldHJvcyBzw6NvICoqYnl0ZXMgY3J1cyoqIGFww7NzIG8gYD1gOiBsaW5oYSB2w6FsaWRhIGNvbmZvcm1lIG8KbW9kbyAoMOKAkzMxIG1vbm8vYEdSNmAsIDDigJM5IGBHUmApOyBjb2x1bmEgbW9ubyAw4oCTNjMgY3J1YTsgY29sdW5hCmNvbG9yaWRhIDDigJMzMSBjcnVhIG91ICoqMzIrY29sdW5hKiogKDMy4oCTNjMpLCBjb21vIG5vIGBQUklOVGAKb3JpZ2luYWwgZGUgMzIgY29sdW5hcy4gTGluaGEgZSBjb2x1bmEgemVybyA9IGNhbnRvLiBGb3JhIGRhIGZhaXhhLAphIHNlcXXDqm5jaWEgaW50ZWlyYSDDqSBpZ25vcmFkYSAoY3Vyc29yIG7Do28gc2UgbW92ZSwgbmFkYSBpbXByaW1lKS4KYEVTQ2Agc2VndWlkbyBkZSBxdWFscXVlciBjb2lzYSBxdWUgbsOjbyBzZWphIGA9YCBjYW5jZWxhIGEgc2VxdcOqbmNpYQplIG8gY2FyYWN0ZXJlIHNlZ3VpbnRlIMOpIHByb2Nlc3NhZG8gbm9ybWFsbWVudGUuIFNlcXXDqm5jaWEKaW5jb21wbGV0YSBwZXJzaXN0ZSBwYXJhIGEgY2hhbWFkYSBzZWd1aW50ZSwgY29tbyBubyBvcmlnaW5hbC4gTmVtIG8KYEVTQ2AgbmVtIG9zIHBhcsOibWV0cm9zIGltcHJpbWVtIGdsaWZvLgoKIyMjIGBJTlBVVCRgIGUgYFBVVCRgOiBibG9jbyBkYSBWUkFNCgpDb20gbyBwYXlsb2FkIHRpcG8gMiBhdGl2YWRvOgoKYGBgYmFzaWMKQSQ9SU5QVVQkKFgsWSxNLE4pICAgJyBsZSBvIHJldGFuZ3VsbyBkZSBieXRlcyAoWCxZKS0oTSxOKQpQVVQkKFckLFgsWSxNLE4pICAgICAnIGdyYXZhIGEgc3RyaW5nIFckIG5vIHJldGFuZ3VsbwpgYGAKCmBYYC9gTWAgc8OjbyBjb2x1bmFzIGRlIGJ5dGUgZGEgVlJBTSAoMOKAkzMxKSwgYFlgL2BOYCBsaW5oYXMgZGUgYnl0ZQooMOKAkzE5MSksIHJldMOibmd1bG8gaW5jbHVzaXZvIG5vcyBkb2lzIGNhbnRvcywgb3JkZW0gbGluaGEgYSBsaW5oYS4KYElOUFVUJGAgZGV2b2x2ZSBvcyBieXRlcyBjcnVzIGNvbW8gc3RyaW5nLCBpbmNsdXNpdmUgYnl0ZSB6ZXJvOwrDoXJlYSBtYWlvciBxdWUgMjU1IGJ5dGVzIGTDoSBgP0ZDIEVSUk9gOyBjb29yZGVuYWRhIGZvcmEgZGEgZmFpeGEgb3UKcmV0w6JuZ3VsbyBpbnZlcnRpZG8gZMOhIGA/UEkgRVJST2AuIGBQVVQkYCBhY2VpdGEgZXhwcmVzc8OjbyBzdHJpbmcKY29tcGxldGE6IGN1cnRhIGdyYXZhIHPDsyBvIHF1ZSB0ZW0sIGxvbmdhIHRydW5jYSBubyByZXTDom5ndWxvLCB2YXppYQpuw6NvIGdyYXZhIG5lbSBlcnJhOyDDoXJlYSBtYWlvciBxdWUgMjU1IGJ5dGVzIGTDoSBgP0ZDIEVSUk9gIGFudGVzIGRlCnF1YWxxdWVyIGVzY3JpdGEuIEFudGVzIGRlIGF0aXZhciBvIHBheWxvYWQsIG9zIGRvaXMgZMOjbyBgP0ZDIEVSUk9gCihgR1JgL2BIR1JgL2BIR1IyYCBuw6NvIGF0aXZhbSk7IGNvbW8gY29tYW5kbyBzb2x0bywgYElOUFVUJCguLi4pYCBkw6EKYD9TTiBFUlJPYC4gVG9rZW5zIGAkRURgL2AkRUVgLgoKIyMjIGBVU1JgIGxpdnJlIHBhcmEgbyB1c3XDoXJpbwoKTsOjbyBow6EgYFVTUmAgZGUgaW1wcmVzc8OjbzogZXNjcmV2ZS1zZSBuYXMgZ3JhZGVzIGNvbSBgUFJJTlRgIChlCmBJTlBVVGAsIGBMSVNUYCwgZWRpw6fDo28pLiBPIHBheWxvYWQgbsOjbyBpbnN0YWxhIGdhbmNobyBubyBwcmltw6FyaW8KZG8gaW50ZXJwcmV0YWRvciBuZW0gZXNjcmV2ZSBubyB2ZXRvciBgVVNSYCAoYCQwMzAzYCksIGVudMOjbyBhIHJvdGluYQpkbyB1c3XDoXJpbyBhcG9udGFkYSBwb3IgZXNzZSB2ZXRvciBmdW5jaW9uYSBub3JtYWxtZW50ZSBhbnRlcyBkZQpjYXJyZWdhciBvIHBheWxvYWQsIGRlbnRybyBkbyBtb25vLCBkZW50cm8gZG8gY29sb3JpZG8sIGRlcG9pcyBkbwpgVEVYVGAgZSBjb20gb3MgaW50ZWlyb3MgYXRpdm9zIOKAlCBhdGl2YXIsIGFsdGVybmFyIG91IHNhaXIgZG9zIG1vZG9zCm7Do28gYWx0ZXJhIG8gdmV0b3IuIFNlbSByb3RpbmEgaW5zdGFsYWRhLCBgVVNSKCJ0ZXh0byIpYCBzZWd1ZSBvCmNvbXBvcnRhbWVudG8gb3JpZ2luYWwgZSBkw6EgYD9QSSBFUlJPYC4gQXRpdmFyIHVtIHBheWxvYWQgbsOjbwpzdWJzdGl0dWkgbyBvdXRybzogZGVwb2lzIGRlIHVtIGBDTEVBUjJgIGNvbSBtb2RvIGRlIHRleHRvIGF0aXZvLCBvCnByaW3DoXJpbyBkb3MgaW50ZWlyb3MgZSBvIHZldG9yIGBVU1JgIGRvIHVzdcOhcmlvIHBlcm1hbmVjZW0sIGUKYEFCJWAvYEFCIWAgc2VndWVtIHZpdm9zIGFvIGFsdGVybmFyIGRlIG1vZG8uCgojIyBFcnJvcyBlIGZpdGEKCi0gKipGaXRhIGVycmFkYSBvdSBhdXNlbnRlOioqIG8gbsO6Y2xlbyBkZSBjYXNzZXRlIG1vc3RyYSBhIG1lbnNhZ2VtCiAgZGUgcmVib2JpbmFyIGUgKipyZXBldGUgYSBidXNjYSoqIOKAlCByZWJvYmluZSwgbW9udGUgYSBmaXRhIGNlcnRhIGUKICBhcGVydGUgbyBwbGF5LiBOw6NvIGjDoSBCUkVBSyBkdXJhbnRlIGEgY2FyZ2EgKGNvbW8gbm8gYExPQURgCiAgb3JpZ2luYWwpOyBwYXJhIGFib3J0YXIsIHJlc2V0LgotICoqQmxvY28gY29tIG5vbWUgZXJyYWRvKiogbmEgZml0YTogw6kgcHVsYWRvIGUgYSBidXNjYSBjb250aW51YSBubwogIGJsb2NvIHNlZ3VpbnRlLgotICoqRXJybyBkZSBwYXJpZGFkZToqKiBtZW5zYWdlbSBlIG5vdmEgdGVudGF0aXZhIGF1dG9tw6F0aWNhLgotICoqYD9GSSBFUlJPYDoqKiBvIGJsb2NvIGNhcnJlZ291LCBtYXMgbyBjb250ZcO6ZG8gbsOjbyBjb25mZXJlCiAgKG3DoWdpY28sIHRpcG8sIHRhbWFuaG8gb3UgY2hlY2tzdW0g4oCUIGluY2x1c2l2ZSBwYXlsb2FkIGRlIGRlc2VuaG8KICBhbnRlcmlvciBvdSBvcyBibG9jb3MgYElOVDMyYC9gVFhQUk5gIHRyb2NhZG9zKS4gTmFkYSDDqSBhdGl2YWRvLCBvCiAgcHJvZ3JhbWEgw6kgcHJlc2VydmFkbyBlIGFzIHZhcmnDoXZlaXMgasOhIGZvcmFtIGxpbXBhcyBwZWxvIGBDTEVBUmAKICBkYSB0ZW50YXRpdmE7IGNvcnJpamEgYSBmaXRhIGUgZMOqIG8gYXRpdmFkb3IgZGUgbm92by4KLSAqKmA/Rk0gRVJST2A6KiogbyBwcm9ncmFtYSBvY3VwYSBvIGVzcGHDp28gb25kZSBvIHBheWxvYWQgZW50cmFyaWE7CiAgbmFkYSDDqSBkZXN0cnXDrWRvLgotICoqYD9GQyBFUlJPYDoqKiBgSU5QVVQkYC9gUFVUJGAgYW50ZXMgZGUgYXRpdmFyIG8gcGF5bG9hZCB0aXBvIDIsCiAgb3Ugw6FyZWEgYWNpbWEgZGUgMjU1IGJ5dGVzLgoKVXNlIHPDsyBhcyBmaXRhcyBkZSBwYXlsb2FkIHF1ZSBhY29tcGFuaGFtIGEgaW1hZ2VtIGRhIFJPTTogdW0gYmxvY28KY29tIG8gbm9tZSBlc3BlcmFkbyBlIGNvbXByaW1lbnRvIGdpZ2FudGUgcG9kZXJpYSBlc2NyZXZlciBhY2ltYSBkYQrDoXJlYSBkbyBwYXlsb2FkIGFudGVzIGRlIGEgY29uZmVyw6puY2lhIHJlamVpdGFyLiBPIHByb2dyYW1hIGFiYWl4bwpkbyB0ZXRvIGRvcyBwYXlsb2FkcyBmaWNhIHNlZ3Vyby4KCiMjIFdhcm0gcmVzZXQgZSByZXNldCBmcmlvCgotICoqV2FybSAoYEVYSVRgL1NISUZUK1JFU0VUKToqKiBwcm9ncmFtYSwgYmFzZXMsIGZsYWdzIGUgcGF5bG9hZHMKICBzw6NvIHByZXNlcnZhZG9zIGUgbyBoaW1lbSBqw6Egdm9sdGEgbGltaXRhZG8gYW8gdGV0byBkb3MgcGF5bG9hZHMg4oCUCiAgaW50ZWlyb3MgY29udGludWFtIGF0aXZvcyBlIG8gbW9kbyBkZSB0ZXh0byByZWF0aXZhLCB0dWRvIHNlbQogIGZpdGEuIE8gbW9kbyBkZSB0ZXh0byBlbSBzaSBkZXNsaWdhICh2b2x0YSBhbyB0ZXh0byBub3JtYWwpLgotICoqYE5FV2A6KiogYXBhZ2EgcHJvZ3JhbWEgZSB2YXJpw6F2ZWlzIHNlbSBkZXNhdGl2YXIgcGF5bG9hZAogIG5lbmh1bS4KLSAqKlJlc2V0IGZyaW8gLyBkZXNsaWdhcjoqKiBvcyBwYXlsb2FkcyBkZXNhdGl2YW0gKGBBQiVgIHZvbHRhIGEKICBgP1NOIEVSUk9gLCBgSU5QVVQkYC9gUFVUJGAgdm9sdGFtIGEgYD9GQyBFUlJPYCkgZSBvIHByb2dyYW1hIMOpCiAgYXBhZ2FkbywgY29tbyBubyBib290IG5vcm1hbC4gRMOqIG8gYXRpdmFkb3IgZGUgbm92bzsgbmEgcHLDoXRpY2EgYQogIHBpbGhhIG5vIHRvcG8gZGEgUkFNIGNvcnJvbXBlIG8gcGF5bG9hZCBhbnRpZ28sIGVudMOjbyBlbGUgcmVjYXJyZWdhCiAgZGEgZml0YS4KCiMjIENvbnRyYXRvIGRvIGJsb2NvIChyZXN1bW8gcGFyYSBsaW5ndWFnZW0gZGUgbcOhcXVpbmEpCgpDYWRhIHBheWxvYWQgw6kgdW0gYmxvY28gaW5kZXBlbmRlbnRlIGRlIHBvc2nDp8OjbywgY29tIGNhYmXDp2FsaG8gZGUKMjIgYnl0ZXMgKG3DoWdpY28gYE1QYCwgdmVyc8OjbyAyLCB0aXBvIDEgPSBgSU5UMzJgIC8gMiA9IGBUWFBSTmAsCnRhbWFuaG8gdG90YWwsIGNoZWNrc3VtIHNvbWExNiBkYXMgcGFsYXZyYXMgbGl0dGxlLWVuZGlhbiBkYSByZWdpw6NvCnNvYiBjaGVja3N1bSBpZ3VhbCBhIHplcm8sIGJ5dGVzIHNvYiBjaGVja3N1bSwgbsO6bWVybyBkZSBlbnRyYWRhcywKZmxhZ3MsIG9mZnNldC90YW1hbmhvIGRvIGVzdGFkbyBtdXTDoXZlbCBubyBmaW0sIGZvcmEgZG8gY2hlY2tzdW0sIGUKb2Zmc2V0cyBkZSBhdGl2YcOnw6NvIGUgZG9zIGFqdWRhbnRlcyBkZSBjaGFtYWRhL3NhbHRvIHJlbGF0aXZvcyDDoApiYXNlKSwgc2VndWlkbyBkb3Mgb2Zmc2V0cyBkZSBlbnRyYWRhIHJlbGF0aXZvcyDDoCBiYXNlLiBPIHJlc2lkZW50ZQpjb25mZXJlIG8gcHJpbWVpcm8gYnl0ZSBkbyBtw6FnaWNvIGUgbyB0aXBvIGVzcGVyYWRvOyBhIHZhbGlkYcOnw6NvIGRvCnByw7NwcmlvIHBheWxvYWQgY29uZmVyZSB2ZXJzw6NvLCB0aXBvLCB0YW1hbmhvIGNvbnRyYSBvIGVzcGVyYWRvIGUKY2hlY2tzdW0gYW50ZXMgZGUgY29tcHJvbWV0ZXIgYmFzZSwgZmxhZyBlIHRldG8gZGUgbWVtw7NyaWEuIENoYW1hZGFzCsOgIFJPTSBlIGVuZGVyZcOnb3MgZGUgc2lzdGVtYSBmaXhvcyBzZWd1ZW0gYWJzb2x1dG9zOyBzYWx0b3MgaW50ZXJub3MKc8OjbyByZWxhdGl2b3Mgb3UgcGFzc2FtIHBlbG9zIHRyYW1wb2xpbnMgZml4b3MgZW0gYCQwMEU5YC9gJDAwRUNgLgpPIGRldGFsaGUgZGUgZW50cmFkYXMsIHZldG9yZXMgZSByZWdpc3RyYWRvcmVzIGVzdMOhIG5vCmBtYW51YWwtcmVmZXJlbmNpYS1yb20tYS5tZGAsIGNhcMOtdHVsbyAxMC4K
+# Manual dos payloads da ROM A do MC-1000
+
+## Payloads numerados de fita: inteiros (tipo 1) e gráficos/texto (tipo 2)
+
+Preparado por Marcelo Coelho Silva.
+
+A ROM A é uma ROM única de 16 KiB (`$C000`–`$FFFF`) sem nenhum
+comando original sacrificado. Dois conjuntos de recursos novos não
+moram na ROM: vêm em **payloads numerados** carregados de fita na
+primeira ativação e empilhados no topo da RAM detectada (16, 32 ou
+48 KiB utilizáveis; a sonda de boot devolve no máximo 48 em
+`PEEK(100)`).
+
+| Tipo | Recurso | Bloco de fita | Ativador(es) | Tamanho | CRC32 |
+|---:|---|---|---|---:|---|
+| 1 | inteiros exatos `AB%`/`AB!` | `INT32` | `CLEAR2` | 2.215 B | `0eef723a` |
+| 2 | gráficos/texto: `COLUMN 32`/`80`, `PRINT`/`HOME` em gráfico, `INPUT$`/`PUT$` | `TXPRN` | `COLUMN` ou `GR6` | 2.672 B | `50c76f49` |
+| 3 | extensão de armazenamento (SD/pendrive) | — | — | — | sem a expansão, as instruções dão `?FI ERRO` |
+
+Imagem da ROM a que este manual se refere: `MC1000_ROM_A.zip`,
+CRC32 `ef03bf1c` (`mc1000.ic17` `c551f159`, `mc1000.ic12`
+`70f05876`). ROM e fitas de payload andam juntas: payload de desenho
+anterior (endereço fixo, mágico antigo) é recusado com `?FI ERRO`,
+sem ativar nada. O uso dos comandos está no
+`manual-basic-rom-a.md`; a arquitetura, no
+`manual-referencia-rom-a.md`.
+
+## Como ativar
+
+1. Monte a fita do bloco no cassete (sem apertar o play ainda).
+2. Dê o ativador: `CLEAR2` para os inteiros; `COLUMN 80` (mono),
+   `GR`/`GR6` + `COLUMN 32` (colorido) ou o primeiro `GR6` para
+   gráficos/texto.
+3. Quando aparecer `REBOBINE A FITA E / REAPERTE O BOTAO PLAY`,
+   aperte o play. No fim da carga, o prompt `OK` volta já com o
+   recurso ativo — ou, dentro de um programa, a execução continua na
+   instrução seguinte ao ativador.
+
+Na primeira carga de cada payload há um `CLEAR` com teto de memória
+antes de carregar: **variáveis são limpas, o programa fica**. Depois
+disso, repetir o ativador com o payload íntegro em RAM **não pede
+fita de novo**: `CLEAR2` só faz a limpeza normal do `CLEAR`, e
+alternar entre mono e colorido é imediato, sem limpar variáveis.
+Payload corrompido em memória (por `POKE`, `LOAD` de programa grande
+ou jogo via `TLOAD`) é detectado na conferência do ativador e
+recarregado da fita na mesma base.
+
+Teste rápido dos inteiros:
+
+```basic
+CLEAR2
+AB!=2000000000:PRINT AB!+1
+ 2000000001
+```
+
+Teste rápido do texto:
+
+```basic
+10 COLUMN 80
+20 PRINT "MONO 64x32"
+30 COLUMN 32
+40 COLOR=3:PRINT "COLORIDO 32x32"
+50 COLUMN 80
+60 PRINT "MONO DE NOVO, SEM FITA"
+70 TEXT
+```
+
+## Empilhamento e memória
+
+Os payloads são independentes de posição e empilham em qualquer
+ordem: o primeiro encosta no topo da RAM detectada, o segundo
+encosta abaixo dele, e cada um reduz o himem só pelo próprio
+tamanho. Ativar um não desativa nem desloca o outro, e nenhum força
+a redução do outro se ele não tiver sido carregado. Em 48 KiB os
+dois ficam acima de `$A000`, sem cruzar a janela de vídeo
+`$8000`–`$9FFF`.
+
+RAM livre sem programa em 16 KiB (`FRE(0)`):
+
+| Situação | `FRE(0)` |
+|---|---:|
+| Ao iniciar | 14.614 |
+| Só inteiros (tipo 1) | 12.655 |
+| Só gráficos/texto (tipo 2) | 12.198 |
+| Os dois, em qualquer ordem | 9.983 |
+
+Esta medição é da imagem `af0b9abc`, com os mesmos tamanhos de
+payload (2.215 e 2.672 bytes); a imagem vigente `ef03bf1c` difere no
+código residente, e a medição deve ser reconfirmada nela antes de
+qualquer publicação. Em 32 e 48 KiB vale o mesmo empilhamento a
+partir do topo detectado.
+
+Se o programa já ocupa o espaço onde o payload entraria, o ativador
+dá `?FM ERRO` **antes** de destruir qualquer coisa: programa e
+variáveis ficam como estavam. Com payload ativo, o `CLEAR` comum
+também respeita o teto dos payloads alocados, para não desprotegê-los
+sem querer; antes de qualquer ativação, o `CLEAR` se comporta
+exatamente como o original.
+
+### A flag `PEEK(256)`
+
+O byte em 256 guarda um campo de 2 bits por área alocada,
+identificando o tipo de cada uma, da primeira área (bits 0–1) em
+diante: `00` não usada, `01` tipo 1, `10` tipo 2, `11` tipo 3.
+
+| Situação | `PEEK(256)` |
+|---|---:|
+| Boot, nenhum payload | 0 |
+| Só inteiros | 1 |
+| Só gráficos/texto | 2 |
+| Gráficos/texto depois de inteiros | 6 |
+| Inteiros depois de gráficos/texto | 9 |
+
+As bases registradas são `TXBASE` em 217–218 (tipo 2) e `INTBASE`
+em 240–241 (tipo 1), e a flag dos inteiros ativos fica em 239.
+`POKE` nesses endereços, nos vetores `$0070`–`$00CB` ou nos próprios
+payloads pode quebrar os recursos — a conferência de mágico, tipo,
+tamanho e checksum só acontece no ativador.
+
+## Tipo 1 — inteiros exatos (`CLEAR2`)
+
+`CLEAR2 [strings[,himem]]` tem os argumentos do `CLEAR`: sem
+argumentos, o espaço de strings atual é preservado (padrão de boot:
+512); o himem pedido é limitado ao teto dos payloads alocados, e
+himem menor é respeitado. Como o `CLEAR`, limpa variáveis, strings,
+`DATA` e `CONT` e descarta quadros de `FOR`/`GOSUB` abertos — dentro
+de programa, ponha-o no começo:
+
+```basic
+10 CLEAR2
+20 FOR I%=1 TO 3:PRINT I%;:NEXT
+30 AB!=2000000000:PRINT AB!+1
+RUN
+ 1  2  3  2000000001
+```
+
+- `CLEAR2` é token próprio (`$E6`): `CLEAR25` é o `CLEAR2` com
+  espaço de strings 5; `CLEAR 25` e `CLEAR 2`, com espaço, são o
+  `CLEAR` comum.
+- Antes de ativar, `AB%`/`AB!` dão `?SN ERRO`, como na ROM original.
+- `AB%`: −32768 a 32767. `AB!`: −2147483648 a 2147483647. Coexistem
+  com `AB` (float) e `AB$` (string); não atribuída vale 0.
+- Atribuição trunca a fração em direção a zero (`AB%=3.9` → 3); fora
+  da faixa dá `?SE ERRO` e nada é gravado; tipo errado dá `?TI ERRO`.
+- Literal, `INPUT`/`READ`, `PRINT`, `STR$`/`VAL` são exatos:
+  `PRINT 2000000000+1` com inteiros não perde o 1.
+- `+`, `-` e comparações entre inteiros são exatos em 32 bits
+  (estouro dá `?SE ERRO`, inclusive negar −2147483648); `*`, `/`,
+  `^`, `AND`/`OR`/`NOT` e funções promovem para float como no BASIC
+  comum.
+- Funcionam em `FOR`/`NEXT`, `DIM`/arrays, `IF`, `DEF FN` (o
+  parâmetro continua float) e como argumentos de `CIRCLE`/`PLOT`
+  etc. Raio gigante em `CIRCLE` dá `?FC ERRO`.
+
+## Tipo 2 — gráficos/texto (`COLUMN` e `GR6`)
+
+### Modos de texto
+
+- **`COLUMN 80`** — texto **mono 64×32** sobre o `HGR` (célula 4×6,
+  maiúsculas e minúsculas), `PRINT`/`INPUT`/`LIST`/edição na grade,
+  cursor piscante, rolagem.
+- **`GR` ou `GR6`, depois `COLUMN 32`** — texto **colorido 32
+  colunas** sobre a tela colorida: **32×10 em `GR`**, **32×32 em
+  `GR6`**, frente no índice `COLOR` corrente, fundo no índice 0,
+  `INVERSE` troca frente e fundo. Se `COLOR` estiver em 0 ao ativar,
+  ele vira 1; `COLOR=0` depois continua permitido. Em `GR`, as 4
+  linhas de pixels inferiores ficam como fundo e a rolagem não as
+  toca.
+- **`COLUMN 32` dentro do mono 64×32** — transição direta para o
+  colorido em `GR6`, num comando só, sem fita e sem limpar
+  variáveis. Do colorido para o mono, `COLUMN 80` direto. Para sair
+  de qualquer modo para o texto normal, `TEXT`. `COLUMN 32` já no
+  colorido e `COLUMN 80` já no mono não fazem nada (não limpam a
+  tela). `COLUMN` com outro valor dá `?PI ERRO`.
+- **`WIDTH n`** é só a largura da linha de saída, em qualquer modo:
+  nunca carrega fita nem ativa modo; valida 1 até a largura da grade
+  vigente (32 no texto/colorido, 64 no mono), fora disso `?PI ERRO`.
+- Com o cartão de 80 colunas presente, o modo 80 original mantém
+  prioridade.
+
+### Matriz de transições
+
+Estado nas linhas, comando nas colunas. "Carrega" só na primeiríssima
+ativação do payload (depois é sem fita e sem `CLEAR`).
+
+| Estado | `TEXT` | `GR`/`GR6`/`HGR`/`HGR2` | `COLUMN 32` | `COLUMN 80` | `WIDTH n` |
+|---|---|---|---|---|---|
+| TEXT | TEXT | entra no gráfico (`GR6` carrega, se preciso) | TEXT (home) | **mono** (carrega) | largura 1–32 |
+| GR | TEXT | troca de gráfico | **colorido 32×10** (carrega) | **mono** (carrega) | largura 1–32 |
+| GR6 | TEXT | troca de gráfico | **colorido 32×32** | **mono** | largura 1–32 |
+| HGR | TEXT | troca de gráfico | texto* | **mono** (carrega) | largura 1–32 |
+| HGR2 | TEXT | troca de gráfico | texto* | **mono** (carrega) | largura 1–32 |
+| mono 64×32 | sai p/ TEXT | `?TI ERRO` | **colorido GR6 direto**, sem fita | nada | largura 1–64 |
+| colorido GR | sai p/ TEXT | `?TI ERRO` | nada | **mono**, sem fita | largura 1–32 |
+| colorido GR6 | sai p/ TEXT | `?TI ERRO` | nada | **mono**, sem fita | largura 1–32 |
+
+\* Como na ROM original: a tela volta ao texto, mas o modo gráfico
+interno segue registrado; só a saída pelo modo ativo (`TEXT`) o
+zera.
+
+Nos modos ativos: `PLOT` e `CIRCLE` desenham sobre o texto
+normalmente; `HOME` limpa a grade com o fundo vigente; `VTAB(n)`
+aceita 0–31 (mono e `GR6`) e 0–9 (`GR`), fora disso `?PI ERRO`;
+`INVERSE`/`NORMAL` valem nos dois modos. No colorido,
+`COLOR=n`/`COLOR2=n` mudam a cor dos próximos caracteres e a paleta
+de tudo que já está desenhado (na VRAM só moram índices 0–3).
+Paleta 1: verde, amarelo, azul, vermelho (fundo índice 0 = verde).
+Paleta 2: buff, ciano, magenta, laranja (fundo = buff).
+
+### `PRINT` e `HOME` em modo gráfico
+
+Com o payload tipo 2 já carregado uma vez, `PRINT` em
+`GR`/`GR6`/`HGR`/`HGR2` escreve texto legível numa grade sobre a
+tela gráfica — 32×10 no `GR`, 32×32 no `GR6`, 64×32 no
+`HGR`/`HGR2` — com o mesmo cursor, quebra, rolagem, `TAB`/`SPC`/
+`VTAB`, zonas, `INVERSE`/`NORMAL` e cores do modo de texto, sem
+apagar o desenho fora da grade e sem travar os comandos gráficos
+(`PLOT`/`CIRCLE` seguem desenhando sobre o texto; um novo comando
+gráfico desativa a grade e a próxima saída a reativa no modo novo).
+`INPUT`, mensagens de erro e `LIST` também saem legíveis na grade.
+O `HOME` gráfico limpa a tela e volta o cursor ao canto **sem sair
+do modo gráfico**, com ou sem payload. Sem o payload carregado,
+`PRINT` em gráfico mantém o comportamento original de escrever os
+bytes crus na VRAM gráfica (útil como cópia rápida de bytes para a
+VRAM, com `;` no fim).
+
+### `PRINT` e `INPUT` nas grades
+
+Funcionam nos dois modos: `PRINT` de strings, números, `;`, `,`
+(zonas de 15), `TAB`, `SPC`, `VTAB`, quebra automática na largura da
+grade, rolagem, `INVERSE`/`NORMAL`, `LIST`, mensagens de erro e o
+prompt `OK`. `INPUT` numérico e string, com ou sem prompt, eco na
+grade, cursor piscante, apagar com BS/DEL, `CTRL-C` cancela
+(`PAUSA EM linha`). A edição da linha de comando também é na grade.
+`INPUT` direto (fora de programa) continua dando `?DI ERRO`.
+
+Controles dentro do `PRINT` têm a semântica do `PUTCHAR` original,
+adaptada à grade: BEL (7) bipa, BS (8) volta sem apagar, LF (10)
+desce, VT (11) sobe, FF (12) avança uma célula, CR (13) início da
+linha, 14 liga o `INVERSE` do sistema, 15 volta ao `NORMAL`, 26
+limpa a tela, 30 canto, DEL (127) apaga à esquerda e volta. Os
+demais controles são ignorados. Sobrescrever uma célula apaga o
+desenho anterior sem tocar nos vizinhos. Sem acentos: os glifos são
+os 95 caracteres ASCII 32–126, numa única tabela 4×6 par/ímpar
+(288 bytes) expandida para 1 bit (mono) ou 2 bits (colorido) ao
+desenhar.
+
+A única sequência ESC reconhecida é **`ESC = linha coluna`**
+(posicionar cursor), igual nos dois modos:
+
+```basic
+PRINT CHR$(27);"=";CHR$(5);CHR$(10);"X"
+```
+
+Parâmetros são **bytes crus** após o `=`: linha válida conforme o
+modo (0–31 mono/`GR6`, 0–9 `GR`); coluna mono 0–63 crua; coluna
+colorida 0–31 crua ou **32+coluna** (32–63), como no `PRINT`
+original de 32 colunas. Linha e coluna zero = canto. Fora da faixa,
+a sequência inteira é ignorada (cursor não se move, nada imprime).
+`ESC` seguido de qualquer coisa que não seja `=` cancela a sequência
+e o caractere seguinte é processado normalmente. Sequência
+incompleta persiste para a chamada seguinte, como no original. Nem o
+`ESC` nem os parâmetros imprimem glifo.
+
+### `INPUT$` e `PUT$`: bloco da VRAM
+
+Com o payload tipo 2 ativado:
+
+```basic
+A$=INPUT$(X,Y,M,N)   ' le o retangulo de bytes (X,Y)-(M,N)
+PUT$(W$,X,Y,M,N)     ' grava a string W$ no retangulo
+```
+
+`X`/`M` são colunas de byte da VRAM (0–31), `Y`/`N` linhas de byte
+(0–191), retângulo inclusivo nos dois cantos, ordem linha a linha.
+`INPUT$` devolve os bytes crus como string, inclusive byte zero;
+área maior que 255 bytes dá `?FC ERRO`; coordenada fora da faixa ou
+retângulo invertido dá `?PI ERRO`. `PUT$` aceita expressão string
+completa: curta grava só o que tem, longa trunca no retângulo, vazia
+não grava nem erra; área maior que 255 bytes dá `?FC ERRO` antes de
+qualquer escrita. Antes de ativar o payload, os dois dão `?FC ERRO`
+(`GR`/`HGR`/`HGR2` não ativam); como comando solto, `INPUT$(...)` dá
+`?SN ERRO`. Tokens `$ED`/`$EE`.
+
+### `USR` livre para o usuário
+
+Não há `USR` de impressão: escreve-se nas grades com `PRINT` (e
+`INPUT`, `LIST`, edição). O payload não instala gancho no primário
+do interpretador nem escreve no vetor `USR` (`$0303`), então a rotina
+do usuário apontada por esse vetor funciona normalmente antes de
+carregar o payload, dentro do mono, dentro do colorido, depois do
+`TEXT` e com os inteiros ativos — ativar, alternar ou sair dos modos
+não altera o vetor. Sem rotina instalada, `USR("texto")` segue o
+comportamento original e dá `?PI ERRO`. Ativar um payload não
+substitui o outro: depois de um `CLEAR2` com modo de texto ativo, o
+primário dos inteiros e o vetor `USR` do usuário permanecem, e
+`AB%`/`AB!` seguem vivos ao alternar de modo.
+
+## Erros e fita
+
+- **Fita errada ou ausente:** o núcleo de cassete mostra a mensagem
+  de rebobinar e **repete a busca** — rebobine, monte a fita certa e
+  aperte o play. Não há BREAK durante a carga (como no `LOAD`
+  original); para abortar, reset.
+- **Bloco com nome errado** na fita: é pulado e a busca continua no
+  bloco seguinte.
+- **Erro de paridade:** mensagem e nova tentativa automática.
+- **`?FI ERRO`:** o bloco carregou, mas o conteúdo não confere
+  (mágico, tipo, tamanho ou checksum — inclusive payload de desenho
+  anterior ou os blocos `INT32`/`TXPRN` trocados). Nada é ativado, o
+  programa é preservado e as variáveis já foram limpas pelo `CLEAR`
+  da tentativa; corrija a fita e dê o ativador de novo.
+- **`?FM ERRO`:** o programa ocupa o espaço onde o payload entraria;
+  nada é destruído.
+- **`?FC ERRO`:** `INPUT$`/`PUT$` antes de ativar o payload tipo 2,
+  ou área acima de 255 bytes.
+
+Use só as fitas de payload que acompanham a imagem da ROM: um bloco
+com o nome esperado e comprimento gigante poderia escrever acima da
+área do payload antes de a conferência rejeitar. O programa abaixo
+do teto dos payloads fica seguro.
+
+## Warm reset e reset frio
+
+- **Warm (`EXIT`/SHIFT+RESET):** programa, bases, flags e payloads
+  são preservados e o himem já volta limitado ao teto dos payloads —
+  inteiros continuam ativos e o modo de texto reativa, tudo sem
+  fita. O modo de texto em si desliga (volta ao texto normal).
+- **`NEW`:** apaga programa e variáveis sem desativar payload
+  nenhum.
+- **Reset frio / desligar:** os payloads desativam (`AB%` volta a
+  `?SN ERRO`, `INPUT$`/`PUT$` voltam a `?FC ERRO`) e o programa é
+  apagado, como no boot normal. Dê o ativador de novo; na prática a
+  pilha no topo da RAM corrompe o payload antigo, então ele recarrega
+  da fita.
+
+## Contrato do bloco (resumo para linguagem de máquina)
+
+Cada payload é um bloco independente de posição, com cabeçalho de
+22 bytes (mágico `MP`, versão 2, tipo 1 = `INT32` / 2 = `TXPRN`,
+tamanho total, checksum soma16 das palavras little-endian da região
+sob checksum igual a zero, bytes sob checksum, número de entradas,
+flags, offset/tamanho do estado mutável no fim, fora do checksum, e
+offsets de ativação e dos ajudantes de chamada/salto relativos à
+base), seguido dos offsets de entrada relativos à base. O residente
+confere o primeiro byte do mágico e o tipo esperado; a validação do
+próprio payload confere versão, tipo, tamanho contra o esperado e
+checksum antes de comprometer base, flag e teto de memória. Chamadas
+à ROM e endereços de sistema fixos seguem absolutos; saltos internos
+são relativos ou passam pelos trampolins fixos em `$00E9`/`$00EC`.
+O detalhe de entradas, vetores e registradores está no
+`manual-referencia-rom-a.md`, capítulo 10.

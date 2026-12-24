@@ -1,1 +1,51 @@
-IyBEb2N1bWVudGHDp8OjbyBNQyAxMDAwCgpNYW51YWlzIGUgZG9jdW1lbnRvcyBlbSBQREYgc29icmUgbyBDQ0UgTUMtMTAwMCBlIG9zIHByb2pldG9zIGFvIHJlZG9yIGRlbGU6IGFzIFJPTXMgQSwgQiBlIEMsIGFzIGV4cGFuc8O1ZXMgUEw0OCBlIFBFTjEwMDAsIGEgbGluZ3VhZ2VtIE1DUyBMT0dPLCBvIHNpbXVsYWRvciBFTVUxMDAwLCBvIGNvcmUgWlgtVW5vIE1DIDEwMDAsIHV0aWxpdMOhcmlvcyBlIGNvbnZlcnPDtWVzIGRlIG91dHJhcyBwbGF0YWZvcm1hcy4KCkFzIGZvbnRlcyBlbSBNYXJrZG93biBkb3MgbWFudWFpcyBmaWNhbSBuYXMgcGFzdGFzIHBvciB0ZW1hLCBqdW50byBkYSBjw7NwaWEgZGUgY2FkYSBQREYuCgpQcmVwYXJhZG8gcG9yIE1hcmNlbG8gQ29lbGhvIFNpbHZhLgoKIyMgTUNTIExPR08KCi0gW01hbnVhbCBkbyBNQ1MgTE9HT10obWNzLWxvZ28vbWFudWFsLW1jcy1sb2dvLnBkZikg4oCUIFBERiwgMjcgcMOhZ2luYXM7IFtmb250ZSBNYXJrZG93bl0obWNzLWxvZ28vbWFudWFsLW1jcy1sb2dvLm1kKS4gTGluZ3VhZ2VtIExvZ28gZW0gcG9ydHVndcOqcyBuYXMgUk9NcyBCIGUgQywgYWRhcHRhZGEgZG8gSE9ULUxPR08gZGEgU2hhcnAvRXBjb20gZSBkbyBNU1gtTG9nbyBkYSBQaGlsaXBzOiB0YXJ0YXJ1Z2EsIHByb2NlZGltZW50b3MsIGZpZ3VyYXMgMOKAkzU5IGNvbSBgTVVERUZJR2AvYEVERklHYCwgUkFNIGRlIDE2LzMyLzQ4IEtpQiBlIGFycXVpdm9zIG5vIHBlbmRyaXZlLgoKIyMgUk9NIEEKCkNvbmp1bnRvIHVuaWZpY2FkbyBkYSBST00gQSwgY29tIHBhZHLDo28gZGUgbm9tZXMgYG1hbnVhbC08YXNzdW50bz4tcm9tLWFgOgoKLSBbTWFudWFsIGRvIEJBU0lDIGRhIFJPTSBBXShyb20tYS9tYW51YWwtYmFzaWMtcm9tLWEucGRmKSDigJQgUERGLCA2OCBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXShyb20tYS9tYW51YWwtYmFzaWMtcm9tLWEubWQpCi0gW01hbnVhbCBkb3MgcGF5bG9hZHMgZGEgUk9NIEFdKHJvbS1hL21hbnVhbC1wYXlsb2Fkcy1yb20tYS5wZGYpIOKAlCBQREYsIDcgcMOhZ2luYXM7IFtmb250ZSBNYXJrZG93bl0ocm9tLWEvbWFudWFsLXBheWxvYWRzLXJvbS1hLm1kKS4gUGF5bG9hZHMgbnVtZXJhZG9zIHBvciBmaXRhOiB0aXBvIDEsIGludGVpcm9zIChgQ0xFQVIyYCk7IHRpcG8gMiwgZ3LDoWZpY29zIGUgdGV4dG8gKGBDT0xVTU5gL2BHUjZgLCBgUFJJTlRgL2BIT01FYCBlbSBncsOhZmljbywgYElOUFVUJGAvYFBVVCRgKS4KLSBbTWFudWFsIGRlIHJlZmVyw6puY2lhIGRhIFJPTSBBXShyb20tYS9tYW51YWwtcmVmZXJlbmNpYS1yb20tYS5wZGYpIOKAlCBQREYsIDMyIHDDoWdpbmFzOyBbZm9udGUgTWFya2Rvd25dKHJvbS1hL21hbnVhbC1yZWZlcmVuY2lhLXJvbS1hLm1kKQotIFtNYW51YWwgZGUgY29udmVyc8OjbyBkYSBST00gQSBwYXJhIG8gTUMtMTAwMCBvcmlnaW5hbF0ocm9tLWEvbWFudWFsLWNvbnZlcnNhby1yb20tYS5wZGYpIOKAlCBQREYsIDEyIHDDoWdpbmFzOyBbZm9udGUgTWFya2Rvd25dKHJvbS1hL21hbnVhbC1jb252ZXJzYW8tcm9tLWEubWQpCgojIyBST00gQiBlIGV4cGFuc8OjbyBQTDQ4CgpBIFBMNDggdmlnZW50ZSDDqSBhIGRlIHBlbmRyaXZlLCBjb20gZmxhc2ggZGUgNTEyIEtpQiBlbSAzMiBiYW5jb3M7IGEgUk9NIEMgZGEgUEVOMTAwMCB1c2EgYSBtZXNtYSBmbGFzaCwgY29tIHR1ZG8gcmVzaWRlbnRlIGUgbyBwZW5kcml2ZSBzw7MgcGFyYSBhcnF1aXZvcy4KCi0gW01hbnVhbCBkbyBCQVNJQyBkYSBST00gQl0ocm9tLWItcGw0OC9tYW51YWwtYmFzaWMtbWMxMDAwYi1pbmNvcnBvcmFkYS5wZGYpIOKAlCBQREYsIDk2IHDDoWdpbmFzOyBbZm9udGUgTWFya2Rvd25dKHJvbS1iLXBsNDgvbWFudWFsLWJhc2ljLW1jMTAwMGItaW5jb3Jwb3JhZGEubWQpCi0gW01hbnVhbCBkZSByZWZlcsOqbmNpYSBkYSBST00gQl0ocm9tLWItcGw0OC9tYW51YWwtcmVmZXJlbmNpYS1yb20tbWMxMDAwYi1pbmNvcnBvcmFkYS5wZGYpIOKAlCBQREYsIDI0NCBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXShyb20tYi1wbDQ4L21hbnVhbC1yZWZlcmVuY2lhLXJvbS1tYzEwMDBiLWluY29ycG9yYWRhLm1kKQotIFtQTDQ4IOKAlCBNYW51YWwgZGUgbW9udGFnZW1dKHJvbS1iLXBsNDgvcGw0OC1tYW51YWwtbW9udGFnZW0ucGRmKSDigJQgUERGLCA0IHDDoWdpbmFzOyBbZm9udGUgTWFya2Rvd25dKHJvbS1iLXBsNDgvcGw0OC1tYW51YWwtbW9udGFnZW0ubWQpCgojIyBST01zIOKAlCByZWZlcsOqbmNpYSBjb211bQoKLSBbQ0NFIE1DLTEwMDAg4oCUIFJvdGluYXMgZml4YXMgZSB2YXJpw6F2ZWlzIGRvIHNpc3RlbWEgZGFzIFJPTXNdKHJvbXMvcm90aW5hcy1lLXZhcmlhdmVpcy1yb20tbWMxMDAwLnBkZikg4oCUIFBERiwgNDEgcMOhZ2luYXM7IFtmb250ZSBNYXJrZG93bl0ocm9tcy9yb3RpbmFzLWUtdmFyaWF2ZWlzLXJvbS1tYzEwMDAubWQpCgojIyBFTVUxMDAwIChzaW11bGFkb3IgcGFyYSBXaW5kb3dzKQoKLSBbRU1VMTAwMCDigJQgTWFudWFsIGRlIGluc3RhbGHDp8Ojb10oZW11MTAwMC9tYW51YWwtaW5zdGFsYWNhby1lbXUxMDAwLnBkZikg4oCUIFBERiwgNCBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXShlbXUxMDAwL21hbnVhbC1pbnN0YWxhY2FvLWVtdTEwMDAubWQpCi0gW0VNVTEwMDAg4oCUIE1hbnVhbCBkZSB1dGlsaXphw6fDo29dKGVtdTEwMDAvbWFudWFsLXV0aWxpemFjYW8tZW11MTAwMC5wZGYpIOKAlCBQREYsIDUgcMOhZ2luYXM7IFtmb250ZSBNYXJrZG93bl0oZW11MTAwMC9tYW51YWwtdXRpbGl6YWNhby1lbXUxMDAwLm1kKQoKIyMgWlgtVW5vIE1DIDEwMDAgKGNvcmUgRlBHQSkKCi0gW1pYLVVubyBNQyAxMDAwIOKAlCBNYW51YWwgZGUgaW5zdGFsYcOnw6NvXSh6eC11bm8vbWFudWFsLWluc3RhbGFjYW8tenh1bm8tbWMxMDAwLnBkZikg4oCUIFBERiwgMiBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXSh6eC11bm8vbWFudWFsLWluc3RhbGFjYW8tenh1bm8tbWMxMDAwLm1kKQotIFtaWC1Vbm8gTUMgMTAwMCDigJQgTWFudWFsIGRlIHV0aWxpemHDp8Ojb10oengtdW5vL21hbnVhbC11dGlsaXphY2FvLXp4dW5vLW1jMTAwMC5wZGYpIOKAlCBQREYsIDIgcMOhZ2luYXM7IFtmb250ZSBNYXJrZG93bl0oengtdW5vL21hbnVhbC11dGlsaXphY2FvLXp4dW5vLW1jMTAwMC5tZCkKCiMjIFV0aWxpdMOhcmlvcwoKLSBbd2F2X3R4dCBNQzEwMDAg4oCUIE1hbnVhbCBkZSB1dGlsaXphw6fDo29dKHV0aWxpdGFyaW9zL21hbnVhbC11dGlsaXphY2FvLXdhdi10eHQtbWMxMDAwLnBkZikg4oCUIFBERiwgNCBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXSh1dGlsaXRhcmlvcy9tYW51YWwtdXRpbGl6YWNhby13YXYtdHh0LW1jMTAwMC5tZCkKCiMjIENvbnZlcnPDtWVzCgotIFtGZXJyYW1lbnRhcyBaODAgZSBDIHBhcmEgbyBDQ0UgTUMtMTAwMCDigJQgTWFudWFsIGRlIHVzb10oY29udmVyc29lcy9tYW51YWwtZmVycmFtZW50YXMtejgwLWMtbWMxMDAwLnBkZikg4oCUIFBERiwgNyBww6FnaW5hczsgW2ZvbnRlIE1hcmtkb3duXShjb252ZXJzb2VzL21hbnVhbC1mZXJyYW1lbnRhcy16ODAtYy1tYzEwMDAubWQpCi0gW0NhdMOhbG9nbyBjb21wbGV0byBkZSBjYW5kaWRhdG9zIOKAlCBORUMgUEMtNjAwMSBvcmlnaW5hbF0oY29udmVyc29lcy9jYXRhbG9nby1wYzYwMDEtY2FuZGlkYXRvcy5wZGYpIOKAlCBQREYsIDM1IHDDoWdpbmFzOyBbZm9udGUgTWFya2Rvd25dKGNvbnZlcnNvZXMvY2F0YWxvZ28tcGM2MDAxLWNhbmRpZGF0b3MubWQpCg==
+# Documentação MC 1000
+
+Manuais e documentos em PDF sobre o CCE MC-1000 e os projetos ao redor dele: as ROMs A, B e C, as expansões PL48 e PEN1000, a linguagem MCS LOGO, o simulador EMU1000, o core ZX-Uno MC 1000, utilitários e conversões de outras plataformas.
+
+As fontes em Markdown dos manuais ficam nas pastas por tema, junto da cópia de cada PDF.
+
+Preparado por Marcelo Coelho Silva.
+
+## MCS LOGO
+
+- [Manual do MCS LOGO](mcs-logo/manual-mcs-logo.pdf) — PDF, 27 páginas; [fonte Markdown](mcs-logo/manual-mcs-logo.md). Linguagem Logo em português nas ROMs B e C, adaptada do HOT-LOGO da Sharp/Epcom e do MSX-Logo da Philips: tartaruga, procedimentos, figuras 0–59 com `MUDEFIG`/`EDFIG`, RAM de 16/32/48 KiB e arquivos no pendrive.
+
+## ROM A
+
+Conjunto unificado da ROM A, com padrão de nomes `manual-<assunto>-rom-a`:
+
+- [Manual do BASIC da ROM A](rom-a/manual-basic-rom-a.pdf) — PDF, 68 páginas; [fonte Markdown](rom-a/manual-basic-rom-a.md)
+- [Manual dos payloads da ROM A](rom-a/manual-payloads-rom-a.pdf) — PDF, 7 páginas; [fonte Markdown](rom-a/manual-payloads-rom-a.md). Payloads numerados por fita: tipo 1, inteiros (`CLEAR2`); tipo 2, gráficos e texto (`COLUMN`/`GR6`, `PRINT`/`HOME` em gráfico, `INPUT$`/`PUT$`).
+- [Manual de referência da ROM A](rom-a/manual-referencia-rom-a.pdf) — PDF, 32 páginas; [fonte Markdown](rom-a/manual-referencia-rom-a.md)
+- [Manual de conversão da ROM A para o MC-1000 original](rom-a/manual-conversao-rom-a.pdf) — PDF, 12 páginas; [fonte Markdown](rom-a/manual-conversao-rom-a.md)
+
+## ROM B e expansão PL48
+
+A PL48 vigente é a de pendrive, com flash de 512 KiB em 32 bancos; a ROM C da PEN1000 usa a mesma flash, com tudo residente e o pendrive só para arquivos.
+
+- [Manual do BASIC da ROM B](rom-b-pl48/manual-basic-mc1000b-incorporada.pdf) — PDF, 96 páginas; [fonte Markdown](rom-b-pl48/manual-basic-mc1000b-incorporada.md)
+- [Manual de referência da ROM B](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.pdf) — PDF, 244 páginas; [fonte Markdown](rom-b-pl48/manual-referencia-rom-mc1000b-incorporada.md)
+- [PL48 — Manual de montagem](rom-b-pl48/pl48-manual-montagem.pdf) — PDF, 4 páginas; [fonte Markdown](rom-b-pl48/pl48-manual-montagem.md)
+
+## ROMs — referência comum
+
+- [CCE MC-1000 — Rotinas fixas e variáveis do sistema das ROMs](roms/rotinas-e-variaveis-rom-mc1000.pdf) — PDF, 41 páginas; [fonte Markdown](roms/rotinas-e-variaveis-rom-mc1000.md)
+
+## EMU1000 (simulador para Windows)
+
+- [EMU1000 — Manual de instalação](emu1000/manual-instalacao-emu1000.pdf) — PDF, 4 páginas; [fonte Markdown](emu1000/manual-instalacao-emu1000.md)
+- [EMU1000 — Manual de utilização](emu1000/manual-utilizacao-emu1000.pdf) — PDF, 5 páginas; [fonte Markdown](emu1000/manual-utilizacao-emu1000.md)
+
+## ZX-Uno MC 1000 (core FPGA)
+
+- [ZX-Uno MC 1000 — Manual de instalação](zx-uno/manual-instalacao-zxuno-mc1000.pdf) — PDF, 2 páginas; [fonte Markdown](zx-uno/manual-instalacao-zxuno-mc1000.md)
+- [ZX-Uno MC 1000 — Manual de utilização](zx-uno/manual-utilizacao-zxuno-mc1000.pdf) — PDF, 2 páginas; [fonte Markdown](zx-uno/manual-utilizacao-zxuno-mc1000.md)
+
+## Utilitários
+
+- [wav_txt MC1000 — Manual de utilização](utilitarios/manual-utilizacao-wav-txt-mc1000.pdf) — PDF, 4 páginas; [fonte Markdown](utilitarios/manual-utilizacao-wav-txt-mc1000.md)
+
+## Conversões
+
+- [Ferramentas Z80 e C para o CCE MC-1000 — Manual de uso](conversoes/manual-ferramentas-z80-c-mc1000.pdf) — PDF, 7 páginas; [fonte Markdown](conversoes/manual-ferramentas-z80-c-mc1000.md)
+- [Catálogo completo de candidatos — NEC PC-6001 original](conversoes/catalogo-pc6001-candidatos.pdf) — PDF, 35 páginas; [fonte Markdown](conversoes/catalogo-pc6001-candidatos.md)

@@ -1,1 +1,67 @@
-IyBaWC1Vbm8gTUMgMTAwMCDigJQgTWFudWFsIGRlIGluc3RhbGHDp8OjbwoKQ29yZSBkbyBDQ0UgTUMtMTAwMCBwYXJhIGEgcGxhY2EgWlgtVW5vIG9maWNpYWwgdjQKKFhpbGlueCBTcGFydGFuLTYgWEM2U0xYOS0yVFFHMTQ0QyksIGRvIGNvbmp1bnRvIE1DIDEwMDAgTGlmZSwKKipSZWxlYXNlIDAuMDMqKiAoc29tZW50ZSBmb250ZXMgZSBtYW51YWlzKS4KClByZXBhcmFkbyBwb3IgTWFyY2VsbyBDb2VsaG8gU2lsdmEuCgpPIGNhcnTDo28gU0QgY2l0YWRvIG5lc3RlIG1hbnVhbCDDqSBvIGRhIHBsYWNhIFpYLVVubywgdXNhZG8gcGVsYQpCSU9TIHBhcmEgaW5zdGFsYXIgY29yZXMg4oCUIG7Do28gw6kgbyBhcm1hemVuYW1lbnRvIGRvIE1DLTEwMDAuCgojIyBPIHF1ZSB2b2PDqiBwcmVjaXNhCgotIFBsYWNhIFpYLVVubyB2NCBjb20gQklPUyBpbnN0YWxhZGEgZSBjYXJ0w6NvIFNECi0gVGVjbGFkbyBQUy8yIChvdSBVU0IgY29tIGFkYXB0YWRvciBwYXNzaXZvIFBTLzIpCi0gQ2FibyBSR0IvVkdBIGRvIFpYLVVubyAoTW9sZXggZGUgOSBwaW5vcykgb3UgVFYvbW9uaXRvciBjb20KICBlbnRyYWRhIGRlIHbDrWRlbyBjb21wb3N0byBOVFNDCi0gSm95c3RpY2sgREI5IG5vcm1hIEF0YXJpIChvcGNpb25hbCkKLSBGb250ZSBkZSDDoXVkaW8vY2Fzc2V0ZSBwYXJhIGEgZW50cmFkYSBFQVIgKG9wY2lvbmFsLCBmaXRhKQoKIyMgSW5zdGFsYW5kbyBvIGNvcmUgcHJvbnRvICguengxKQoKMS4gQ29waWUgbyBhcnF1aXZvIGBDT1JFbi5aWDFgIGRvIGNvcmUgcGFyYSBhIHJhaXogZG8gU0QKICAgKG8gYG5gIMOpIG8gc2xvdCBkZXNlamFkbzsgY29tIGZsYXNoIGRlIDQgTUIgc8OjbyBhdMOpIDkgY29yZXMpLgoyLiBMaWd1ZSBvIFpYLVVubyBzZWd1cmFuZG8gKipGMioqIHBhcmEgZW50cmFyIG5hIEJJT1MKICAgKG91IEVzYyBwYXJhIG8gbWVudSBkZSBib290KS4KMy4gTWVudSAqKlVwZ3JhZGUqKjogZXNjb2xoYSB1bSBzbG90IHZhemlvIG91IG8gY29yZSBhCiAgIHN1YnN0aXR1aXIgZSBjYXJyZWd1ZSBvIGFycXVpdm8gZG8gU0QuCjQuIFNhbHZlIGUgc2FpYTsgc2VsZWNpb25lIG8gY29yZSBNQyAxMDAwIG5vIG1lbnUgZGUgYm9vdC4KCkEgUk9NIEEgasOhIHZhaSBlbWJ1dGlkYSBubyBjb3JlIOKAlCBuw6NvIMOpIHByZWNpc28gY2FycmVnYXIgUk9NCmRvIFNELiBBIG3DoXF1aW5hIGxpZ2EgZGlyZXRvIG5vIGJhbm5lciBkbyBNQy0xMDAwQS4KCiMjIENvbXBpbGFuZG8gYSBwYXJ0aXIgZGFzIGZvbnRlcwoKUHLDqS1yZXF1aXNpdG9zOiBnaXQgZSBYaWxpbnggSVNFIDE0LjcgKG8gU3BhcnRhbi02IG7Do28gw6kKc3Vwb3J0YWRvIHBlbG8gVml2YWRvKS4KCmBgYHNoCnRvb2xzL2J1c2NhX2NvbXBvbmVudGVzLnNoICAgIyBiYWl4YSBUODAgZSBNQzY4NDcvQ2hhclJvbSBwLyBzcmMvdmVuZG9yLwp4dGNsc2ggdG9vbHMvc2ludGV0aXphLnRjbCAgICMgZ2VyYSBvIGJpdHN0cmVhbSBlbSBidWlsZC8KYGBgCgpEZXBvaXMgY29udmVydGEgbyBgLmJpdGAgcGFyYSBgLnp4MWAgY29tIGEgZmVycmFtZW50YQpgYml0MmJpbmAgZG8gcHJvamV0byBaWC1Vbm8gKHJlcG9zaXTDs3JpbyB6eGRvcy96eHVubykgZQppbnN0YWxlIGNvbW8gYWNpbWEuIEFzIGxpY2Vuw6dhcyBkb3MgY29tcG9uZW50ZXMgYmFpeGFkb3MKZXN0w6NvIGRlY2xhcmFkYXMgbm8gUkVBRE1FIGRvIHByb2pldG87IGNvbmZpcmEgb3MgY2FiZcOnYWxob3MKZW0gYHNyYy92ZW5kb3IvYCBhcMOzcyBvIGRvd25sb2FkLgoKUGFyYSByZWdlbmVyYXIgYSBST00gZW1idXRpZGEgYSBwYXJ0aXIgZGUgaW1hZ2VucyBub3ZhczoKCmBgYHNoCnB5dGhvbjMgdG9vbHMvZ2VyYV9yb21fYS5weSBtYzEwMDAuaWMxNyBtYzEwMDAuaWMxMiA+IHNyYy9yb21fYS52aGQKYGBgCgojIyBDb25mZXLDqm5jaWEgcsOhcGlkYSBhcMOzcyBpbnN0YWxhcgoKLSBCYW5uZXIgYE1DLTEwMDBBIENDRSBDT0xPUiBDT01QVVRFUmAgZSBwcm9tcHQgYE9LYAotIGBQUklOVCAyKzJgIHJlc3BvbmRlIGA0YAotIGBHUjZgIGVudHJhIG5vIG1vZG8gZ3LDoWZpY28gMTI4w5cxOTI7IGBURVhUYCB2b2x0YQotIFRlY2xhcyBkbyBQUy8yIGRpZ2l0YW07IEVOVEVSLCBlc3Bhw6dvIGUgYmFja3NwYWNlIGZ1bmNpb25hbQotIEYxMiByZWluaWNpYSBhIG3DoXF1aW5hCgpTZSBhIHRlbGEgc2FpciBzZW0gY29yIG5vIGNvbXBvc3RvLCBjb25maXJhIHNlIGEgVFYgYWNlaXRhCk5UU0M7IG5vIFJHQi9WR0EgYSBjb3IgbsOjbyBkZXBlbmRlIGRvIHBhZHLDo28uIFNlIG8gdGVjbGFkbwpuw6NvIHJlc3BvbmRlciwgdGVzdGUgb3V0cm8gdGVjbGFkbyBQUy8yIOKAlCBhZGFwdGFkb3JlcyBVU0IKYXRpdm9zIG5lbSBzZW1wcmUgZmFsYW0gbyBwcm90b2NvbG8gUFMvMiBkZSB2ZXJkYWRlLgo=
+# ZX-Uno MC 1000 — Manual de instalação
+
+Core do CCE MC-1000 para a placa ZX-Uno oficial v4
+(Xilinx Spartan-6 XC6SLX9-2TQG144C), do conjunto MC 1000 Life,
+**Release 0.03** (somente fontes e manuais).
+
+Preparado por Marcelo Coelho Silva.
+
+O cartão SD citado neste manual é o da placa ZX-Uno, usado pela
+BIOS para instalar cores — não é o armazenamento do MC-1000.
+
+## O que você precisa
+
+- Placa ZX-Uno v4 com BIOS instalada e cartão SD
+- Teclado PS/2 (ou USB com adaptador passivo PS/2)
+- Cabo RGB/VGA do ZX-Uno (Molex de 9 pinos) ou TV/monitor com
+  entrada de vídeo composto NTSC
+- Joystick DB9 norma Atari (opcional)
+- Fonte de áudio/cassete para a entrada EAR (opcional, fita)
+
+## Instalando o core pronto (.zx1)
+
+1. Copie o arquivo `COREn.ZX1` do core para a raiz do SD
+   (o `n` é o slot desejado; com flash de 4 MB são até 9 cores).
+2. Ligue o ZX-Uno segurando **F2** para entrar na BIOS
+   (ou Esc para o menu de boot).
+3. Menu **Upgrade**: escolha um slot vazio ou o core a
+   substituir e carregue o arquivo do SD.
+4. Salve e saia; selecione o core MC 1000 no menu de boot.
+
+A ROM A já vai embutida no core — não é preciso carregar ROM
+do SD. A máquina liga direto no banner do MC-1000A.
+
+## Compilando a partir das fontes
+
+Pré-requisitos: git e Xilinx ISE 14.7 (o Spartan-6 não é
+suportado pelo Vivado).
+
+```sh
+tools/busca_componentes.sh   # baixa T80 e MC6847/CharRom p/ src/vendor/
+xtclsh tools/sintetiza.tcl   # gera o bitstream em build/
+```
+
+Depois converta o `.bit` para `.zx1` com a ferramenta
+`bit2bin` do projeto ZX-Uno (repositório zxdos/zxuno) e
+instale como acima. As licenças dos componentes baixados
+estão declaradas no README do projeto; confira os cabeçalhos
+em `src/vendor/` após o download.
+
+Para regenerar a ROM embutida a partir de imagens novas:
+
+```sh
+python3 tools/gera_rom_a.py mc1000.ic17 mc1000.ic12 > src/rom_a.vhd
+```
+
+## Conferência rápida após instalar
+
+- Banner `MC-1000A CCE COLOR COMPUTER` e prompt `OK`
+- `PRINT 2+2` responde `4`
+- `GR6` entra no modo gráfico 128×192; `TEXT` volta
+- Teclas do PS/2 digitam; ENTER, espaço e backspace funcionam
+- F12 reinicia a máquina
+
+Se a tela sair sem cor no composto, confira se a TV aceita
+NTSC; no RGB/VGA a cor não depende do padrão. Se o teclado
+não responder, teste outro teclado PS/2 — adaptadores USB
+ativos nem sempre falam o protocolo PS/2 de verdade.

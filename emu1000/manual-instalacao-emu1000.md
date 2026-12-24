@@ -1,1 +1,144 @@
-IyBFTVUxMDAwIOKAlCBNYW51YWwgZGUgSW5zdGFsYcOnw6NvCgoqKkVNVTEwMDAsIHZlcnPDo28gMC4wMiBlbnRyZWd1ZSAoMC4wNCBsb2NhbCBlbSBwcmVwYXJhw6fDo28pKioKClByZXBhcmFkbyBwb3IgTWFyY2VsbyBDb2VsaG8gU2lsdmEuCgpBIHZlcnPDo28gZW50cmVndWUgZG8gc2ltdWxhZG9yIMOpIGEgKiowLjAyKiouIEEgKiowLjA0Kiogw6kgYSB2ZXJzw6NvCmxvY2FsIGVtIHByZXBhcmHDp8OjbywgcXVlIHNpbXVsYSBhIFBMNDggdmlnZW50ZSAocGVuZHJpdmUgZSBmbGFzaApkZSA1MTIgS2lCLzMyIGJhbmNvcywgYWJhaXhvKTsgcmVjdXJzbyBkZXNjcml0byBjb21vIGRhIDAuMDQgYWluZGEKbsOjbyBmYXogcGFydGUgZGEgdmVyc8OjbyBlbnRyZWd1ZS4KClNpbXVsYWRvciBkbyBDQ0UgTUMtMTAwMCBwYXJhIFdpbmRvd3MgMzIgYml0cywgY29tIGFzIGV4cGFuc8O1ZXMKSVAxMDAwLCBFTTEwMDAgZSBQTDQ4LCBmaXRhIGNhc3NldGUgZW0gYXJxdWl2byBXQVYsIGpveXN0aWNrIGUKdGVjbGFkbyBkbyBXaW5kb3dzLCBzb20sIGltcHJlc3NvcmEgZSBwb3J0YSBzZXJpYWwuCgojIyAxLiBSZXF1aXNpdG9zCgotIFdpbmRvd3MgMzIgb3UgNjQgYml0cyAobyBwcm9ncmFtYSDDqSB1bSBleGVjdXTDoXZlbCBkZSAzMiBiaXRzIGUKICByb2RhIG5vcyBkb2lzKS4KLSBOZW5odW1hIGluc3RhbGHDp8OjbyBkZSBydW50aW1lOiBvIGBlbXUxMDAwLmV4ZWAgdXNhIHNvbWVudGUgRExMcwogIGRvIHByw7NwcmlvIFdpbmRvd3MuCi0gQ2VyY2EgZGUgMTUgTUIgbGl2cmVzIHBhcmEgbyBwYWNvdGUgZGVzY29tcGFjdGFkbyAoYSBtYWlvciBwYXJ0ZQogIHPDo28gYXMgZml0YXMgV0FWIGRlIGV4ZW1wbG8pLgotIE9wY2lvbmFpczogam95c3RpY2sgZG8gV2luZG93cywgaW1wcmVzc29yYSBpbnN0YWxhZGEsIHBvcnRhCiAgc2VyaWFsIENPTSAoZsOtc2ljYSBvdSBhZGFwdGFkb3IgVVNCLXNlcmlhbCkgZSBzYcOtZGEgZGUgw6F1ZGlvLgoKIyMgMi4gSW5zdGFsYcOnw6NvCgoxLiBEZXNjb21wYWN0ZSBvIGFycXVpdm8gYGVtdTEwMDAtMC4wMi56aXBgIChuYSAwLjA0IGxvY2FsLCBgZW11MTAwMC0wLjA0LnppcGApIG51bWEgcGFzdGEgcXVhbHF1ZXIsCiAgIHBvciBleGVtcGxvIGBDOlxFTVUxMDAwYCBvdSB1bWEgcGFzdGEgbm9zIERvY3VtZW50b3MuIEV2aXRlCiAgIHBhc3RhcyBwcm90ZWdpZGFzIGRvIHNpc3RlbWEgKGNvbW8gYEFycXVpdm9zIGRlIFByb2dyYW1hc2ApLAogICBwb3JxdWUgbyBFTVUxMDAwIGdyYXZhIGEgY29uZmlndXJhw6fDo28sIGFzIGZpdGFzIGUgYSBpbWFnZW0gZG8KICAgcGVuZHJpdmUgbmEgcHLDs3ByaWEgcGFzdGEgZGUgaW5zdGFsYcOnw6NvLgoyLiBDb25maXJhIHNlIGEgZXN0cnV0dXJhIGZpY291IGFzc2ltOgoKYGBgCkVNVTEwMDBcCiAgZW11MTAwMC5leGUKICBtYW51YWwtaW5zdGFsYWNhby1lbXUxMDAwLm1kIC8gLnBkZgogIG1hbnVhbC11dGlsaXphY2FvLWVtdTEwMDAubWQgLyAucGRmCiAgcm9tLWFcCiAgICBtYzEwMDAuaWMxNwogICAgbWMxMDAwLmljMTIKICByb20tYlwKICAgIHBsNDgtcm9tLWItNTEyay5iaW4KICBwZW5kcml2ZVwKICAgIHBlbmRyaXZlLmltZwogIGZpdGFzXAogICAgZnJlZXdheS1tYzEwMDAud2F2CiAgICBoZXJvLW1jMTAwMC53YXYKICAgIGludGVpcm9zLW1jMTAwMGEud2F2CiAgICBpbnRlaXJvcy1tYzEwMDBhLW5vcm1hbC53YXYKICAgIHRleHRvLXNlbS11c3ItYmxvY28ud2F2CiAgICB0ZXh0by1zZW0tdXNyLWJsb2NvLW5vcm1hbC53YXYKYGBgCgozLiBFeGVjdXRlIGBlbXUxMDAwLmV4ZWAuIE7Do28gaMOhIGluc3RhbGFkb3IgbmVtIHJlZ2lzdHJvIG5vCiAgIFdpbmRvd3M6IHBhcmEgZGVzaW5zdGFsYXIsIGFwYWd1ZSBhIHBhc3RhLgoKIyMgMy4gQXMgcGFzdGFzCgp8IFBhc3RhIHwgQ29udGXDumRvIHwgT2JzZXJ2YcOnw7VlcyB8CnwtLS18LS0tfC0tLXwKfCBgcm9tLWFgIHwgUk9NIEEgKE1DLTEwMDBBKSwgbm9zIGFycXVpdm9zIGBtYzEwMDAuaWMxN2AgZSBgbWMxMDAwLmljMTJgICg4IEtpQiBjYWRhKSB8IFVzYWRhIHNlbSBhIFBMNDguIFRhbWLDqW0gw6kgYWNlaXRvIHVtIMO6bmljbyBhcnF1aXZvIGRlIDE2IEtpQiBjaGFtYWRvIGBtYzEwMDBhLmJpbmAsIGByb20tYS5iaW5gIG91IGBtYzEwMDAuYmluYC4gfAp8IGByb20tYmAgfCBST00gQiAoTUMtMTAwMEIpIGRhIFBMNDgsIGBwbDQ4LXJvbS1iLTUxMmsuYmluYCAoNTEyIEtpQiwgMzIgYmFuY29zIGRlIDE2IEtpQiwgbGF0Y2ggZGUgNSBiaXRzIG5hIHBvcnRhIGAkMEFgKSB8IFVzYWRhIGNvbSBhIFBMNDggbGlnYWRhICgwLjA0IGxvY2FsKS4gVGFtYsOpbSBzw6NvIGFjZWl0b3Mgb3V0cm9zIG5vbWVzIGRlIGltYWdlbSBkZSA1MTIgS2lCIChgcm9tLWIuYmluYCwgYG1jMTAwMGIuYmluYCBldGMuKTsgaW1hZ2VtIGRlIDY0IEtpQiDDqSBhY2VpdGEgZSBlc3BlbGhhZGEgbm9zIDMyIGJhbmNvcy4gfAp8IGBwZW5kcml2ZWAgfCBJbWFnZW0gZG8gcGVuZHJpdmUgc2ltdWxhZG8gZGEgUEw0OCwgYHBlbmRyaXZlLmltZ2AgfCBBcnF1aXZvLWltYWdlbSBjcnUgKHNldG9yZXMgZGUgNTEyIEIpIGNvbSBGQVQgcmVhbCBkZW50cm86IMOpIG8gcGVuZHJpdmUgVVNCIHNpbXVsYWRvICgwLjA0IGxvY2FsKS4gTmEgcHJpbWVpcmEgdmV6IMOpIGNyaWFkbyB2aXJnZW0sIGNvbSA1MTIgTWlCOyBmb3JtYXRlIGNvbSBvIGBGT1JNQVRgIGRhIFJPTSBCIG91IGNvbSBvIHByb2dyYW1hIEZvcm1hdCBQZW5kcml2ZS4gUGFyYSB0cm9jYXIgZGUgcGVuZHJpdmUsIGZlY2hlIG8gRU1VMTAwMCBlIHN1YnN0aXR1YSBvIGFycXVpdm8uIE8gQkFTSUMgZW54ZXJnYSBhIGltYWdlbSBjb21vIG8gcGVuZHJpdmU6IGBTQVZFICJOT01FImAsIGBQUiMzYC9gUFIjNGAsIGRpcmV0w7NyaW9zIGV0Yy4gfAp8IGBmaXRhc2AgfCBGaXRhcyBjYXNzZXRlIGVtIGFycXVpdm9zIGAud2F2YCB8IE8gcGxheWVyIGRlIGZpdGEgZG8gc2ltdWxhZG9yIGzDqiBlIGdyYXZhIFdBViBuZXN0YSBwYXN0YSAobyBkacOhbG9nbyBkZSBhYnJpci9zYWx2YXIgasOhIGNvbWXDp2EgbmVsYSkuIHwKCkFzIFJPTXMgaW5jbHXDrWRhcyBzw6NvIGFzIGltYWdlbnMgZG8gcHJvamV0bzogUk9NIEEgY29tCmBHUjZgL2BDT0xPUjJgL2BIR1IyYC9gQ0lSQ0xFYC9gQkVFUGAvYE5PQkVFUGAvYENMRUFSMmAvYFRTQVZFYC8KYElOS0VZJGAvYElOUFVUJGAvYFBVVCRgIGUsIG5hIDAuMDQgbG9jYWwsIGEgUk9NIEIgdmlnZW50ZSBkYSBQTDQ4CihmbGFzaCBkZSA1MTIgS2lCLzMyIGJhbmNvcykgY29tIHBlbmRyaXZlLCBgRk9STUFUYCByZWFsLApgUFIjMGDigJNgUFIjNmAsIGBJTlBgL2BPVVRgIOKIkjEv4oiSMiwgYFdBSVRgIGNvbSB0aW1lb3V0LCBgQ0xFQVIyYCwKYENPTFVNTmAgZSBgSU5QVVQkYC9gUFVUJGAgaW5jb3Jwb3JhZG9zIGUgZXJyb3MgcG9yIGV4dGVuc28gZW0KcG9ydHVndcOqcy4KCiMjIDQuIFByaW1laXJhIGV4ZWN1w6fDo28KCkFvIGFicmlyLCBvIEVNVTEwMDAgbW9zdHJhIGEgdGVsYSBkZSBhYmVydHVyYSBjb20gbyBub21lIGRvIGF1dG9yCmUgYSB2ZXJzw6NvIGUgZW0gc2VndWlkYSBsaWdhIGEgbcOhcXVpbmEgc2ltdWxhZGEuIE5hCmNvbmZpZ3VyYcOnw6NvIGluaWNpYWwsIHNlbSBQTDQ4LCBhcGFyZWNlIG8gYmFubmVyIGRhIFJPTSBBOgoKYGBgCk1DLTEwMDBBIENDRSBDT0xPUiBDT01QVVRFUgoxNDYxOCBCWVRFUwpPSwpgYGAKCkRpZ2l0ZSBgUFJJTlQgMiszYCBlIHRlY2xlIEVudGVyOiBkZXZlIGFwYXJlY2VyIGAgNWAgZSBgT0tgLgoKUGFyYSBsaWdhciBhIFBMNDgsIHVzZSBvIG1lbnUgKipFeHBhbnPDtWVzIOKGkiBQTDQ4KiouIEEgbcOhcXVpbmEKcmVpbmljaWEgKHJlc2V0IGZyaW8pIGrDoSBjb20gYSBST00gQiBlIDQ4IEtpQjoKCmBgYApNQy0xMDAwQiBDQ0UgQ09MT1IgQ09NUFVURVIKNDczODYgQllURVMKT0sKYGBgCgpPIGVzdGFkbyBkYXMgZXhwYW5zw7VlcyBlIGRhcyBkZW1haXMgb3DDp8O1ZXMgw6kgc2Fsdm8gbm8gYXJxdWl2bwpgZW11MTAwMC5pbmlgLCBjcmlhZG8gYW8gbGFkbyBkbyBleGVjdXTDoXZlbCwgZSB2YWxlIG5hIHByw7N4aW1hCmV4ZWN1w6fDo28uCgojIyA1LiBDb25maWd1cmHDp8OjbyBpbmljaWFsIHJlY29tZW5kYWRhCgotICoqRXhwYW5zw7VlcyoqOiBsaWd1ZSBzb21lbnRlIG8gcXVlIGZvciB1c2FyLiBTZW0gUEw0ODogUk9NIEEgZQogIDE2IEtpQiAob3UgNjQgS2lCIGNvbSBhIEVNMTAwMCkuIENvbSBQTDQ4OiBST00gQiBlIDQ4IEtpQjsgYQogIEVNMTAwMCDDqSBpZ25vcmFkYSBuZXNzZSBjYXNvLCBwb3JxdWUgYXMgZHVhcyBvY3VwYW0gYSBtZXNtYQogIHBvcnRhIGRlIGV4cGFuc8Ojby4gQWx0ZXJuYXIgcXVhbHF1ZXIgZXhwYW5zw6NvIGNvbSBhIG3DoXF1aW5hCiAgbGlnYWRhIGZheiAqKnJlc2V0IGZyaW8qKiDigJQgbyBwcm9ncmFtYSBlbSBtZW3Ds3JpYSBzZSBwZXJkZSwKICBjb21vIGFvIGNvbmVjdGFyL2Rlc2NvbmVjdGFyIGEgcGxhY2EgZGUgdmVyZGFkZS4KLSAqKkpveXN0aWNrKio6IG1lbnUgKipUZWNsYWRvL0pveXN0aWNrIOKGkiBKb3lzdGljayBkbyBXaW5kb3dzCiAgbGlnYWRvKiouIE8gcHJpbWVpcm8gam95c3RpY2sgZG8gV2luZG93cyB2aXJhIG8gam95c3RpY2sgMSBkbwogIE1DLTEwMDAgZSBvIHNlZ3VuZG8sIG8gam95c3RpY2sgMi4gQXMgc2V0YXMgZG8gdGVjbGFkbyBlIG8KICBDdHJsIGRpcmVpdG8gdGFtYsOpbSBhY2lvbmFtIG8gam95c3RpY2sgMS4KLSAqKlNvbSoqOiBtZW51ICoqU29tKiogbGlnYS9kZXNsaWdhIGUgYWp1c3RhIG8gdm9sdW1lIGRhIHNhw61kYQogIGRlIMOhdWRpbyBkbyBXaW5kb3dzIChBWS0zLTg5MTAgZSBiaXAgZGUgdGVjbGEpLgotICoqU2VyaWFsKio6IG1lbnUgKipTZXJpYWwgUlMtMjMyKiogZXNjb2xoZSBuZW5odW1hLCBsb29wYmFjawogICh0ZXN0ZSwgbyBxdWUgc2FpIHZvbHRhKSBvdSBDT00x4oCTQ09NMTYuIEEgdmVsb2NpZGFkZSBlIG8KICBmb3JtYXRvIHNlZ3VlbSBhIFVBUlQgc2ltdWxhZGEgZGEgUEw0OCAocGFkcsOjbyA5NjAwIDhOMSBuYQogIHByaW1laXJhIGF0aXZhw6fDo28gZG8gYFBSIzVgL2BJTlAoLTEpYCkuCi0gKipJbXByZXNzb3JhKio6IHBvciBwYWRyw6NvLCBhIHNhw61kYSBDZW50cm9uaWNzL0lQMTAwMCB2YWkgcGFyYQogIGEgaW1wcmVzc29yYSBwYWRyw6NvIGRvIFdpbmRvd3MgY29tbyB0cmFiYWxobyBSQVcuIE5vIG1lbnUKICAqKkltcHJlc3NvcmEqKiBkw6EgcGFyYSBlbnZpYXIgbmEgaG9yYSBvdSBkZXN2aWFyIHBhcmEgbyBhcnF1aXZvCiAgYGltcHJlc3NvcmEudHh0YCBuYSBwYXN0YSBkZSBpbnN0YWxhw6fDo28uCgojIyA2LiBBdHVhbGl6YXIgYXMgUk9NcwoKUGFyYSB0ZXN0YXIgdW1hIGltYWdlbSBub3ZhLCBmZWNoZSBvIEVNVTEwMDAsIHN1YnN0aXR1YSBvcwphcnF1aXZvcyBlbSBgcm9tLWFgIG91IGByb20tYmAgbWFudGVuZG8gb3Mgbm9tZXMgZSByZWFicmEgbwpwcm9ncmFtYS4gR3VhcmRlIHVtYSBjw7NwaWEgZGFzIGltYWdlbnMgaW5jbHXDrWRhcyBhbnRlcyBkZQpzdWJzdGl0dWlyLgoKIyMgNy4gUHJvYmxlbWFzIGNvbXVucyBuYSBpbnN0YWxhw6fDo28KCi0gKioiUk9NIG5hbyBlbmNvbnRyYWRhIioqOiBhcyBwYXN0YXMgYHJvbS1hYC9gcm9tLWJgIG7Do28gZXN0w6NvIGFvCiAgbGFkbyBkbyBgZW11MTAwMC5leGVgIG91IG9zIGFycXVpdm9zIGZvcmFtIHJlbm9tZWFkb3MuIE1hbnRlbmhhCiAgYSBlc3RydXR1cmEgZG8gcGFjb3RlLgotICoqTmFkYSDDqSBzYWx2byoqIChjb25maWd1cmHDp8OjbywgZml0YSwgcGVuZHJpdmUpOiBhIHBhc3RhIGRlIGluc3RhbGHDp8OjbwogIGVzdMOhIHNvbWVudGUgbGVpdHVyYSBvdSBudW1hIMOhcmVhIHByb3RlZ2lkYS4gTW92YSBhIHBhc3RhIHBhcmEKICB1bSBsb2NhbCBncmF2w6F2ZWwuCi0gKipBIGphbmVsYSBhYnJlIGUgZmVjaGEqKjogZXhlY3V0ZSBhIHBhcnRpciBkZSB1bWEgcGFzdGEKICBkZXNjb21wYWN0YWRhIHBvciBjb21wbGV0bzsgbsOjbyBleGVjdXRlIG8gYC5leGVgIGRlIGRlbnRybyBkbwogIHZpc3VhbGl6YWRvciBkbyB6aXAuCg==
+# EMU1000 — Manual de Instalação
+
+**EMU1000, versão 0.02 entregue (0.04 local em preparação)**
+
+Preparado por Marcelo Coelho Silva.
+
+A versão entregue do simulador é a **0.02**. A **0.04** é a versão
+local em preparação, que simula a PL48 vigente (pendrive e flash
+de 512 KiB/32 bancos, abaixo); recurso descrito como da 0.04 ainda
+não faz parte da versão entregue.
+
+Simulador do CCE MC-1000 para Windows 32 bits, com as expansões
+IP1000, EM1000 e PL48, fita cassete em arquivo WAV, joystick e
+teclado do Windows, som, impressora e porta serial.
+
+## 1. Requisitos
+
+- Windows 32 ou 64 bits (o programa é um executável de 32 bits e
+  roda nos dois).
+- Nenhuma instalação de runtime: o `emu1000.exe` usa somente DLLs
+  do próprio Windows.
+- Cerca de 15 MB livres para o pacote descompactado (a maior parte
+  são as fitas WAV de exemplo).
+- Opcionais: joystick do Windows, impressora instalada, porta
+  serial COM (física ou adaptador USB-serial) e saída de áudio.
+
+## 2. Instalação
+
+1. Descompacte o arquivo `emu1000-0.02.zip` (na 0.04 local, `emu1000-0.04.zip`) numa pasta qualquer,
+   por exemplo `C:\EMU1000` ou uma pasta nos Documentos. Evite
+   pastas protegidas do sistema (como `Arquivos de Programas`),
+   porque o EMU1000 grava a configuração, as fitas e a imagem do
+   pendrive na própria pasta de instalação.
+2. Confira se a estrutura ficou assim:
+
+```
+EMU1000\
+  emu1000.exe
+  manual-instalacao-emu1000.md / .pdf
+  manual-utilizacao-emu1000.md / .pdf
+  rom-a\
+    mc1000.ic17
+    mc1000.ic12
+  rom-b\
+    pl48-rom-b-512k.bin
+  pendrive\
+    pendrive.img
+  fitas\
+    freeway-mc1000.wav
+    hero-mc1000.wav
+    inteiros-mc1000a.wav
+    inteiros-mc1000a-normal.wav
+    texto-sem-usr-bloco.wav
+    texto-sem-usr-bloco-normal.wav
+```
+
+3. Execute `emu1000.exe`. Não há instalador nem registro no
+   Windows: para desinstalar, apague a pasta.
+
+## 3. As pastas
+
+| Pasta | Conteúdo | Observações |
+|---|---|---|
+| `rom-a` | ROM A (MC-1000A), nos arquivos `mc1000.ic17` e `mc1000.ic12` (8 KiB cada) | Usada sem a PL48. Também é aceito um único arquivo de 16 KiB chamado `mc1000a.bin`, `rom-a.bin` ou `mc1000.bin`. |
+| `rom-b` | ROM B (MC-1000B) da PL48, `pl48-rom-b-512k.bin` (512 KiB, 32 bancos de 16 KiB, latch de 5 bits na porta `$0A`) | Usada com a PL48 ligada (0.04 local). Também são aceitos outros nomes de imagem de 512 KiB (`rom-b.bin`, `mc1000b.bin` etc.); imagem de 64 KiB é aceita e espelhada nos 32 bancos. |
+| `pendrive` | Imagem do pendrive simulado da PL48, `pendrive.img` | Arquivo-imagem cru (setores de 512 B) com FAT real dentro: é o pendrive USB simulado (0.04 local). Na primeira vez é criado virgem, com 512 MiB; formate com o `FORMAT` da ROM B ou com o programa Format Pendrive. Para trocar de pendrive, feche o EMU1000 e substitua o arquivo. O BASIC enxerga a imagem como o pendrive: `SAVE "NOME"`, `PR#3`/`PR#4`, diretórios etc. |
+| `fitas` | Fitas cassete em arquivos `.wav` | O player de fita do simulador lê e grava WAV nesta pasta (o diálogo de abrir/salvar já começa nela). |
+
+As ROMs incluídas são as imagens do projeto: ROM A com
+`GR6`/`COLOR2`/`HGR2`/`CIRCLE`/`BEEP`/`NOBEEP`/`CLEAR2`/`TSAVE`/
+`INKEY$`/`INPUT$`/`PUT$` e, na 0.04 local, a ROM B vigente da PL48
+(flash de 512 KiB/32 bancos) com pendrive, `FORMAT` real,
+`PR#0`–`PR#6`, `INP`/`OUT` −1/−2, `WAIT` com timeout, `CLEAR2`,
+`COLUMN` e `INPUT$`/`PUT$` incorporados e erros por extenso em
+português.
+
+## 4. Primeira execução
+
+Ao abrir, o EMU1000 mostra a tela de abertura com o nome do autor
+e a versão e em seguida liga a máquina simulada. Na
+configuração inicial, sem PL48, aparece o banner da ROM A:
+
+```
+MC-1000A CCE COLOR COMPUTER
+14618 BYTES
+OK
+```
+
+Digite `PRINT 2+3` e tecle Enter: deve aparecer ` 5` e `OK`.
+
+Para ligar a PL48, use o menu **Expansões → PL48**. A máquina
+reinicia (reset frio) já com a ROM B e 48 KiB:
+
+```
+MC-1000B CCE COLOR COMPUTER
+47386 BYTES
+OK
+```
+
+O estado das expansões e das demais opções é salvo no arquivo
+`emu1000.ini`, criado ao lado do executável, e vale na próxima
+execução.
+
+## 5. Configuração inicial recomendada
+
+- **Expansões**: ligue somente o que for usar. Sem PL48: ROM A e
+  16 KiB (ou 64 KiB com a EM1000). Com PL48: ROM B e 48 KiB; a
+  EM1000 é ignorada nesse caso, porque as duas ocupam a mesma
+  porta de expansão. Alternar qualquer expansão com a máquina
+  ligada faz **reset frio** — o programa em memória se perde,
+  como ao conectar/desconectar a placa de verdade.
+- **Joystick**: menu **Teclado/Joystick → Joystick do Windows
+  ligado**. O primeiro joystick do Windows vira o joystick 1 do
+  MC-1000 e o segundo, o joystick 2. As setas do teclado e o
+  Ctrl direito também acionam o joystick 1.
+- **Som**: menu **Som** liga/desliga e ajusta o volume da saída
+  de áudio do Windows (AY-3-8910 e bip de tecla).
+- **Serial**: menu **Serial RS-232** escolhe nenhuma, loopback
+  (teste, o que sai volta) ou COM1–COM16. A velocidade e o
+  formato seguem a UART simulada da PL48 (padrão 9600 8N1 na
+  primeira ativação do `PR#5`/`INP(-1)`).
+- **Impressora**: por padrão, a saída Centronics/IP1000 vai para
+  a impressora padrão do Windows como trabalho RAW. No menu
+  **Impressora** dá para enviar na hora ou desviar para o arquivo
+  `impressora.txt` na pasta de instalação.
+
+## 6. Atualizar as ROMs
+
+Para testar uma imagem nova, feche o EMU1000, substitua os
+arquivos em `rom-a` ou `rom-b` mantendo os nomes e reabra o
+programa. Guarde uma cópia das imagens incluídas antes de
+substituir.
+
+## 7. Problemas comuns na instalação
+
+- **"ROM nao encontrada"**: as pastas `rom-a`/`rom-b` não estão ao
+  lado do `emu1000.exe` ou os arquivos foram renomeados. Mantenha
+  a estrutura do pacote.
+- **Nada é salvo** (configuração, fita, pendrive): a pasta de instalação
+  está somente leitura ou numa área protegida. Mova a pasta para
+  um local gravável.
+- **A janela abre e fecha**: execute a partir de uma pasta
+  descompactada por completo; não execute o `.exe` de dentro do
+  visualizador do zip.

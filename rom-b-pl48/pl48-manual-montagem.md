@@ -1,1 +1,191 @@
-IyBQTDQ4IOKAlCBNYW51YWwgZGUgbW9udGFnZW0gZSB1c28gZGEgcGxhY2EKClBsYWNhIGRlIGV4cGFuc8OjbyBwYXJhIG8gQ0NFIE1DLTEwMDAsIGRlICoqMTU1IMOXIDEwNSBtbSoqICgyIGNhbWFkYXMpOiAqKlJBTSBleHRlcm5hIGRlIDMyIEtpQioqCihTUkFNIDYyMjU2KSwgKipST00gTUMtMTAwMEIgdW5pZmljYWRhIHBhZ2luYWRhIGRlIDUxMiBLaUIqKgooMzIgYmFuY29zIGRlIDE2IEtpQikgbmEgZmxhc2ggKipTU1QzOVNGMDQwIFBMQ0MtMzIqKiBlbQpzb3F1ZXRlLCBhcm1hemVuYW1lbnRvIHBvciAqKkNIMzc2UyoqIGVtIG1vZG8gaG9zdCBVU0IKKHBlbmRyaXZlIFVTQiBubyBjb25lY3RvciBVU0ItQSksICoqUlMtMjMyKiogKFVBUlQgMTZDNTUwCkRJUC00MCBlbSBzb3F1ZXRlICsgMsOXIE1BWDIzMiwgREI5IG1hY2hvIERURSksICoqaW1wcmVzc29yYQpDZW50cm9uaWNzKiogKERCMjUgZsOqbWVhKSBlICoqdGVjbGFkbyBQUy8yKiogKG1pbmktRElONgpnZW7DqXJpY28pLiBIw6EgdW1hIMO6bmljYSBQTDQ4IGUgdW1hIMO6bmljYSBpbWFnZW0gZGUgUk9NIEIsCnNlbSBzdWZpeG8gZGUgcmV2aXPDo286IGBwbDQ4LXJvbS1iLTUxMmsuYmluYCwgQ1JDMzIgYDgxNDk2MjgzYC4KCkEgcGFnaW5hw6fDo28gZGEgUk9NIMOpIGZlaXRhIHBvciB1bSAqKmxhdGNoIGRlIDUgYml0cyAoNzRIQzI3MykgbmEKcG9ydGEgYCQwQWAqKjogb3MgYml0cyAqKkQ04oCTRDAqKiBkbyBieXRlIGVzY3JpdG8gc2VsZWNpb25hbSBvIGJhbmNvCigw4oCTMzEpIG1hcGVhZG8gbmEgamFuZWxhIGAkQzAwMOKAkyRGRkZGYDsgRDfigJNENSBzw6NvIGlnbm9yYWRvcy4KTyAqKnJlc2V0IHNlbGVjaW9uYSBvIGJhbmNvIDAqKiwgbyBiYW5jbyBwcmluY2lwYWwsIGRlIG1vZG8KcXVlIGEgbcOhcXVpbmEgc2VtcHJlIGxpZ2Egbm8gQkFTSUMgZGEgUk9NIEIuIEEgdHJvY2EgZGUgYmFuY28Kw6kgYXV0b23DoXRpY2EsIGZlaXRhIHBlbGEgcHLDs3ByaWEgUk9NOyBvIHByb2dyYW1hZG9yIG7Do28gdsOqCmJhbmNvIG5lbmh1bS4KClByZXBhcmFkbyBwb3IgTWFyY2VsbyBDb2VsaG8gU2lsdmEuCgojIyAxLiBNYXBhIGRlIGJhbmNvcyBkYSBmbGFzaCAocmVzdW1vKQoKQSBmbGFzaCBTU1QzOVNGMDQwIHRlbSA1MTIgS2lCOiBBMOKAk0ExMyB2w6ptIGRhIENQVSBlCioqQTE04oCTQTE4IHPDo28gYXMgc2HDrWRhcyBCQU5LU0VMMOKAk0JBTktTRUw0IGRvIGxhdGNoKiogZGEKcG9ydGEgYCQwQWAuIENhZGEgYmFuY28gb2N1cGEgMTYgS2lCIGRhIGltYWdlbQooYGJhbmNvIMOXIDE2Mzg0YCDDqSBvIGRlc2xvY2FtZW50byBuYSBmbGFzaCkgZSBhcGFyZWNlIGVtCmAkQzAwMOKAkyRGRkZGYCBxdWFuZG8gc2VsZWNpb25hZG8uCgp8IEJhbmNvIHwgQ29udGXDumRvIHwKfC0tLTp8LS0tfAp8IDAgfCBQcmluY2lwYWw6IG7DumNsZW8gZG8gQkFTSUMsIG1vbml0b3IgYERFQlVHYCBpbnRlZ3JhbCwgdmV0b3JlcyBlIGJsb2NvIGNvbXVtIGRlIHRyb2NhLiDDiSBvIGJhbmNvIGRvIHJlc2V0IGUgZG8gdXNvIG5vcm1hbC4gfAp8IDEgfCBFL1MgQ2VudHJvbmljcy9SUy0yMzIvUFMvMiwgdG9rZW5zIG5vdm9zLCBkZXNwYWNoYW50ZSBgQl9FWFRgIGUgYm9vdHN0cmFwIGRvIGFybWF6ZW5hbWVudG8uIHwKfCAyIHwgRHJpdmVyIGRlIGFybWF6ZW5hbWVudG8gKHBlbmRyaXZlIHZpYSBDSDM3NlMpIGUgdGV4dG8gYENPTFVNTmAuIHwKfCAzIHwgSW50ZWlyb3MgZXhhdG9zIGBDTEVBUjJgIGUgaW50ZWlyb3MgZGUgMzIgYml0cy4gfAp8IDTigJMzMSB8IFJlc2VydmEgc2VndXJhIChjYWJlw6dhbGhvLCBwYWRyw6NvIERJL05PUCwgcmV0b3JubyBzZWd1cm8gZSBibG9jbyBjb211bSk7IG5lbmh1bSBjb250ZcO6ZG8gZXhlY3V0w6F2ZWwgdmlnZW50ZS4gfAoKRXNjcmV2ZXIgZGlyZXRvIG5hIHBvcnRhIGAkMEFgIGZvcmEgZG8gbWVjYW5pc21vIGRhIFJPTSB0cm9jYQphIFJPTSBzb2IgbyBwcm9ncmFtYSBlbSBleGVjdcOnw6NvIGUgdHJhdmEgYSBtw6FxdWluYTogZW0gQkFTSUMsCmBPVVQgMTAsbmAgc8OzIMOpIHNlZ3VybyBjb20gYG5gIGRlIDAgYSAzMSBlIHNhYmVuZG8gcXVlIG8KYmFuY28gYG5gIHBhc3NhIGEgcmVzcG9uZGVyIGVtIGAkQzAwMOKAkyRGRkZGYCAobyByZXRvcm5vIGFvCmJhbmNvIDAgw6kgYE9VVCAxMCwwYCkuIEEgcG9ydGEgYCQwQWAgbsOjbyBzZSBsw6ouCgojIyAyLiBBbnRlcyBkZSBjb21lw6dhcgoKLSBFc3Rhw6fDo28gZGUgc29sZGEgZGUgcG9udGEgZmluYSwgZXN0YW5obyAwLDUgbW0sIGZsdXhvLCBtYWxoYQogIGRlc3NvbGRhZG9yYSwgcGluw6dhLCBsdXBhLCDDoWxjb29sIGlzb3Byb3DDrWxpY28sIG11bHTDrW1ldHJvIGUKICBmb250ZSBkZSBiYW5jYWRhIGNvbSBsaW1pdGUgZGUgY29ycmVudGUuIFB1bHNlaXJhIGUgbWFudGEKICBhbnRpZXN0w6F0aWNhcy4KLSBHcmF2YWRvciBjb21wYXTDrXZlbCBjb20gU1NUMzlTRjA0MCAoZmFtw61saWEgVEw4NjYvVDQ4KSBwYXJhCiAgZ3JhdmFyIGEgaW1hZ2VtIMO6bmljYSBkYSBST00gQgogIChgcGw0OC1yb20tYi01MTJrLmJpbmAsICoqNTI0LjI4OCBieXRlcyoqLCBDUkMzMiBgODE0OTYyODNgKSBuYQogIGZsYXNoIGludGVpcmEKICBlIHZlcmlmaWNhci4gSW1hZ2VtIG1lbm9yIHF1ZSA1MTIgS2lCIG7Do28gw6kgYSBpbWFnZW0KICB2aWdlbnRlOiBjb25maXJhIG8gdGFtYW5obyBkbyBhcnF1aXZvIGFudGVzIGRlIGdyYXZhci4KLSBDb25maXJhIGVuY2Fwc3VsYW1lbnRvIGUgbGFyZ3VyYSBkZSBjYWRhIENJIGNvbnRyYSBhIEJPTToKICBVQVJUIERJUC00MCBsYXJnbyAoNjAwIG1pbCksIFNSQU0gNjIyNTYgRElQLTI4IGxhcmdvICg2MDAKICBtaWwsIG7Do28gYSBza2lubnkgZGUgMzAwIG1pbCBlIG7Do28gYSBDWTYyMjU2LCBkZSBlbmRlcmXDp29zCiAgcGVybXV0YWRvcyksIGZsYXNoIFBMQ0MtMzIuIFBlw6dhIGRlIHByb2NlZMOqbmNpYSBkdXZpZG9zYQogIChVQVJUL1NSQU0pIGVudHJhIG5vIHNvcXVldGUgZSDDqSB0ZXN0YWRhIHBlw6dhIGEgcGXDp2EuCi0gTyBjb250cm9sYWRvciB0ZW0gZGUgc2VyIG8gKipDSDM3NlMqKiBjb20gaW50ZXJmYWNlCiAgcGFyYWxlbGE6IG8gU09QLTI4IHNvbGRhZG8gbmEgcGxhY2EsIGVtIDUgViBkaXJldG8gbm8KICBiYXJyYW1lbnRvLCBjb20gY3Jpc3RhbCBwcsOzcHJpbyBkZSAxMiBNSHogKGNvbmZlcmlyIG8gQ0wKICBkbyBleGVtcGxhciBjb250cmEgb3MgMTUgcEYgbW9udGFkb3MpLiBPIENIMzc2VCBTU09QLTIwCiAgbsOjbyBzZXJ2ZS4KLSBOdW5jYSBlbmNhaXhlIG91IHJldGlyZSBhIHBsYWNhLCBvIHBlbmRyaXZlIG91IG8gdGVjbGFkbwogIFBTLzIgY29tIG8gbWljcm8gbGlnYWRvLiBPIHNodW50IGRvIEozMiB0YW1iw6ltIHPDsyBtdWRhCiAgY29tIG8gbWljcm8gZGVzbGlnYWRvLgoKIyMgMy4gTGlzdGEgZGUgY29tcG9uZW50ZXMgKHJlc3VtbykKCnwgQmxvY28gfCBDb21wb25lbnRlcyBwcmluY2lwYWlzIHwKfC0tLXwtLS18CnwgUkFNL1JPTSB8IFNSQU0gNjIyNTYgRElQLTI4IOKJpDEwMCBucyBlbSBzb3F1ZXRlOyBmbGFzaCBTU1QzOVNGMDQwIFBMQ0MtMzIgZW0gc29xdWV0ZTsgbGF0Y2ggZGUgYmFuY28gZGUgNSBiaXRzIChwb3J0YSBgJDBBYCkgfAp8IEzDs2dpY2EgfCA3NEhDIGVtIFNPSUMgKDE0LzE2IGVzdHJlaXRvLCAyMCB3aWRlKSBjb25mb3JtZSBgYm9tLmNzdmAgZGEgcGxhY2EgfAp8IEFybWF6ZW5hbWVudG8gfCBDSDM3NlMgU09QLTI4IHNvbGRhZG8gKyBVU0ItQSwgY3Jpc3RhbCBkZSAxMiBNSHogfAp8IEVuZXJnaWEgfCBVU0ItQyA2IHBpbm9zIHPDsyBlbmVyZ2lhIChSZCBkZSA1LDEga86pIGVtIENDMS9DQzIpLCBwb2x5ZnVzZSwgVFZTLCBzZWxlw6fDo28gaW50ZWxpZ2VudGUgZGUgZm9udGUgZXh0ZXJuYSBkZSA1IFYgfAp8IFJTLTIzMiB8IFVBUlQgMTZDNTUwIERJUC00MCBlbSBzb3F1ZXRlLCAyw5cgTUFYMjMyLCBjcmlzdGFsIGRlIDExLDA1OTIgTUh6LCBEQjkgbWFjaG8gOTDCsCB8CnwgQ2VudHJvbmljcyB8IERCMjUgZsOqbWVhIDkwwrAsIDQ3IM6pIGVtIHPDqXJpZSBlbSBkYWRvcy9jb250cm9sZXMgfAp8IFBTLzIgfCBtaW5pLURJTjYgZ2Vuw6lyaWNvLCBwdWxsLXVwcyBkZSA0LDcga86pLCBzw6lyaWUgZGUgNDcwIM6pLCAyTjcwMDIgw5cyLCBwb2x5ZnVzZSBkZSA1MDAgbUEgaG9sZCB8CnwgQ29uZWN0b3IgfCBlZGdlIGbDqm1lYSBkZSA1MCB2aWFzIGVzdHJlaXRvIChsYXRlcmFpcyBzZXJyYWRhcywgZW50YWxoZSBub3MgcGlub3MgMy80OCkgfAoKQSBzZXJpZ3JhZmlhIHRyYXogYSByZWZlcsOqbmNpYSBkZSBjYWRhIGNvbXBvbmVudGUgZSBvIHBpbm8gMTsKbyB2YWxvciBkZSBjYWRhIHJlZmVyw6puY2lhIGVzdMOhIG5hIEJPTSBkYSBwbGFjYS4KCiMjIDQuIFNvbGRhZ2VtLCBuYSBvcmRlbQoKRG8gbWFpcyBiYWl4byBwYXJhIG8gbWFpcyBhbHRvLCBjb25lY3RvcmVzIHBvciDDumx0aW1vLCBwaW5vIDEKY29uZmVyaWRvIG5hIHNlcmlncmFmaWEgZW0gY2FkYSBDSS4KCjEuICoqU09JQ3MqKjogbMOzZ2ljYSA3NEhDIChpbmNsdcOtZG8gbyBsYXRjaCBkZSBiYW5jbyBkZQogICA1IGJpdHMpLCBNQVgyMzIgw5cyIGUgbyBDSDM3NlMgU09QLTI4LiBVbSBDSSBwb3IgdmV6OgogICBmaXhlIHVtIHBpbm8gZGUgY2FudG8sIGNvbmZpcmEgbyBhbGluaGFtZW50bywgc29sZGUgb3MKICAgZG9pcyBsYWRvcy4gTm8gQ0gzNzZTLCBhdGVuw6fDo28gYW9zIHBpbm9zIG7Do28gbGlnYWRvcywgcXVlCiAgIGZpY2FtIHNlbSBsaWdhw6fDo28uCjIuICoqU09ULTIzL1NPVC0yMy02KiogZSBwcm90ZcOnw7VlcyBFU0QganVudG8gYW9zIGNvbmVjdG9yZXMuCjMuICoqUGFzc2l2b3MgMDgwNSBlIGNyaXN0YWlzIFNNRCoqIGRlIDExLDA1OTIgTUh6IGUgMTIgTUh6LAogICBwb2x5ZnVzZXMgZSBvIFRWUyAoZmFpeGEgPSBjw6F0b2RvKS4KNC4gKipDYXBhY2l0b3JlcyBtYWlvcmVzKiogZSBidWxrcyBkZSBhbGltZW50YcOnw6NvLgo1LiAqKlNvcXVldGVzKio6IERJUC00MCBkYSBVQVJULCBESVAtMjggZGEgU1JBTSBlIFBMQ0MtMzIgZGEKICAgZmxhc2gsIGVudGFsaGUvbWFyY2EgZG8gcGlubyAxIGFsaW5oYWRvcyDDoCBzZXJpZ3JhZmlhLiBPcwogICBDSXMgc8OzIGVudHJhbSBkZXBvaXMgZGFzIGNvbmZlcsOqbmNpYXMgc2VtIGVuZXJnaWEuCjYuICoqSGVhZGVyIGRvIEozMioqIGp1bnRvIMOgIFNSQU0uCjcuICoqQ29uZWN0b3JlcyoqOiBEQjI1IGUgREI5IG5hIGJvcmRhIG5vcnRlOyBQUy8yIGUgVVNCIG5hCiAgIGJvcmRhIGxlc3RlOyBwb3Igw7psdGltbywgbyBjb25lY3RvciBkZSBleHBhbnPDo28gZGUgNTAgdmlhcwogICBuYSBib3JkYSBzdWwuIFNvbGRlIHVtIHBpbm8gZGUgY2FkYSwgY29uZmlyYSBvIGFsaW5oYW1lbnRvCiAgIGNvbSBhIGJvcmRhIGUgc29sZGUgbyByZXN0bywgaW5jbHVzaXZlIGJsaW5kYWdlbnMuIE5vcwogICBwbMOhc3RpY29zIChQUy8yLCBVU0ItQSwgVVNCLUMpLCBtw61uaW1vIGRlIHRlbXBvIGRlIGZlcnJvLgoKKipJbnNwZcOnw6NvLioqIExpbXBlIG8gZmx1eG8gZSBpbnNwZWNpb25lIGNvbSBsdXBhOiBwb250ZXMKZW50cmUgcGlub3Mgdml6aW5ob3MsIHBpbm9zIHNlbSBzb2xkYSwgMDgwNSBlbSBww6ksCnBvbGFyaWRhZGUgZGUgZWxldHJvbMOtdGljbyBlIGRvIFRWUywgcGlubyAxIGRlIGNhZGEgQ0kgZQpzb3F1ZXRlIGNvbnRyYSBhIHNlcmlncmFmaWEuCgojIyA1LiBDb25mZXLDqm5jaWFzIHNlbSBlbmVyZ2lhCgpQbGFjYSBmb3JhIGRvIG1pY3JvLCBzZW0gVUFSVC9TUkFNL2ZsYXNoIGVuY2FpeGFkb3M6CgotIE5lbmh1bSBjdXJ0byBmcmFuY28gZW50cmUgbyB0cmlsaG8gKzVWLCBvICs1ViBkbyBjb25lY3RvciBlCiAgbyBHTkQgKGVudHJlIG8gKzVWIGRvIG1pY3JvIGUgbyArNVZfRVhUIGRhIGVudHJhZGEgVVNCLUMKICB0YW1iw6ltIG7Do28gcG9kZSBoYXZlciBjb250aW51aWRhZGUpLgotICoqU29xdWV0ZSBkYSBmbGFzaCoqOiBBMOKAk0ExMyBzw7MgcGFyYSBvIGJhcnJhbWVudG8gZGEgQ1BVOwogICoqQTE0LCBBMTUsIEExNiwgQTE3IGUgQTE4IHPDsyBwYXJhIEJBTktTRUwwLCBCQU5LU0VMMSwKICBCQU5LU0VMMiwgQkFOS1NFTDMgZSBCQU5LU0VMNCoqIGRvIGxhdGNoIGRhIHBvcnRhIGAkMEFgLAogIHJlc3BlY3RpdmFtZW50ZSDigJQgbmVuaHVtIGRlbGVzIGFvIEdORCBuZW0gYW8gKzVWOyAvV0UgYW8KICArNVYsIC9PRSBhbyBHTkQsIC9DRSBzw7MgcGFyYSBhIHNhw61kYSBkbyBkZWNvZGlmaWNhZG9yLgotIFVTQi1BOiBwaW5vIDEgKFZCVVMpIHPDsyBwYXJhIG8gKzVWX1VTQiBhdHLDoXMgZG8gcG9seWZ1c2UsCiAgcGlubyA0IGUgYmxpbmRhZ2VtIGFvIEdORCwgROKIki9EKyBzZW0gY3VydG8gY29tICs1ViBvdSBHTkQuCi0gREIyNSBwaW5vcyAxOOKAkzI1IGNvbSBHTkQ7IERCOSBwaW5vIDUgY29tIEdORDsgbWluaS1ESU42CiAgcGlubyAzIGUgYmxpbmRhZ2VtIGNvbSBHTkQuCi0gQ29udGludWlkYWRlIGRvIGNvbmVjdG9yIGRlIGV4cGFuc8OjbyBwaW5vIGEgcGlubywgc2VtIGN1cnRvCiAgZW50cmUgdml6aW5ob3MgKGF0ZW7Dp8OjbyBhICs1ViBwaW5vIDEgw5cgQTExIHBpbm8gMikuCgojIyA2LiBQcmltZWlyYSBhbGltZW50YcOnw6NvIG5hIGJhbmNhZGEKCjUgViBkZSBiYW5jYWRhIGNvbSBsaW1pdGUgZGUgY29ycmVudGUgZW0gfjMwMCBtQSBubyBjYW1pbmhvCmRvIG1pY3JvLCBzZW0gZW5jYWl4YXIgbm8gY29tcHV0YWRvciwgYWluZGEgc2VtCnBlbmRyaXZlL3RlY2xhZG8vaW1wcmVzc29yYToKCi0gQ29uc3VtbyBlbSByZXBvdXNvIGJhaXhvIChkZXplbmFzIGRlIG1BKTsgKzVWIG5vIHRyaWxobyBkYQogIHBsYWNhLgotICoqQkFOS1NFTDDigJNCQU5LU0VMNCBuYXNjZW0gZW0gMCBhcMOzcyBwdWxzbyBkZSAvUkVTRVQqKgogIChiYW5jbyAwIHNlbGVjaW9uYWRvKS4KLSBBIGZvbnRlIGV4dGVybmEgVVNCLUMgYXNzdW1lIGEgcGxhY2EKICBjb20gbyBtaWNybyBsaWdhZG8gZSDDqSBjb3J0YWRhIGNvbSBvIG1pY3JvIGRlc2xpZ2Fkbywgc2VtCiAgcmV0b3JubyBwYXJhIG8gbGFkbyBkbyBtaWNyby4KCiMjIDcuIFVzbwoKLSAqKk1lbcOzcmlhKio6IDQ4IEtpQiBub3JtYWlzICgxNiBLaUIgaW50ZXJub3MgKyBleHRlcm5hCiAgYCQ0MDAw4oCTJEJGRkZgLCBqYW5lbGEgYCQ4MDAw4oCTJDlGRkZgIGFsdGVybmFuZG8gVlJBTS9SQU0gcGVsbwogIGJpdCAwIGRhIHBvcnRhIGAkODBgKS4gTyBqdW1wZXIgKipKMzIqKgogIHNlbGVjaW9uYSBhbHRlcm5hdGl2YW1lbnRlIHPDsyBvcyAzMiBLaUIgZXh0ZXJub3Mgc29icmVwb3N0b3MKICBlbSBgJDAwMDDigJMkN0ZGRmAgKFJBTSBpbnRlcm5hIHN1cHJpbWlkYSwgamFuZWxhIGRlIHbDrWRlbyBzZW0KICBSQU0gYXRyw6FzLCBgJEEwMDDigJMkQkZGRmAgdmF6aW8pIOKAlCBvIG1vZG8gcGFyYSBtw6FxdWluYSBkYQogIG1lc21hIGFycXVpdGV0dXJhIGNvbSBSQU0gaW50ZXJuYSBkZWZlaXR1b3NhOyB0cm9jYXIgc8OzIGNvbQogIG8gbWljcm8gZGVzbGlnYWRvLiBBIFJPTSBkZXRlY3RhIG8gbW9kbyBubyBib290CiAgKGBQRUVLKDEwMClgID0gMTYvMzIvNDgpLgotICoqRm9udGUgZXh0ZXJuYSoqOiBjYXJyZWdhZG9yIFVTQi1DIGRlCiAgNSBWICgyIEEgcmVjb21lbmRhZG87IDEgQSBhdGVuZGUgbyB1c28gdMOtcGljbykuIENvbSBvIG1pY3JvCiAgbGlnYWRvLCBlbGEgYXNzdW1lIHBsYWNhICsgcGVuZHJpdmUgKyB0ZWNsYWRvIFBTLzI7IHNlbQogIGZvbnRlLCBvIG1pY3JvIGFsaW1lbnRhIHR1ZG87IGNvbSBvIG1pY3JvIGRlc2xpZ2FkbywgYQogIGZvbnRlIMOpIGNvcnRhZGEgbWVzbW8gcGx1Z2FkYSwgc2VtIHJldG9ybm8uIFBsdWdhciBhIGZvbnRlCiAgYW50ZXMgZGUgb3BlcmFyIMOpIG8gYm9tIHVzby4KLSAqKkFybWF6ZW5hbWVudG8qKjogcGVuZHJpdmUgVVNCIEZBVDEyL0ZBVDE2L0ZBVDMyIGRlIG5vbWVzCiAgOC4zLiBPIGNvbWFuZG8gYEZPUk1BVGAsIGBGT1JNQVQgIlJPVFVMTyJgIG91CiAgYEZPUk1BVCBBJGAgZG8gQkFTSUMgKHLDs3R1bG8gb3BjaW9uYWwgZGUgYXTDqSAxMQogIGNhcmFjdGVyZXM7IHNlbSByw7N0dWxvLCBgTUMxMDAwYCkgcGVkZSBjb25maXJtYcOnw6NvIGBTL05gCiAgYW50ZXMgZGUgYXBhZ2FyIOKAlCBjYW5jZWxhciBuw6NvIGFwYWdhIG5hZGEgZSwgc2VtCiAgcGVuZHJpdmUsIGTDoSBlcnJvIHNlbSBwZWRpciBjb25maXJtYcOnw6NvLiBBIGZvcm1hdGHDp8OjbyDDqQogIHJlYWwsIGRvIHplcm8sIGNvbSBvIHRpcG8gZGUgRkFUIHBlbG8gdGFtYW5obyBkbyBtZWlvOgoKICB8IFRhbWFuaG8gZG8gcGVuZHJpdmUgfCBGQVQgfAogIHwtLS18LS0tfAogIHwgOCBNaUIgYSBjZXJjYSBkZSAxNiBNaUIgfCBGQVQxMiB8CiAgfCBhY2ltYSBkZSAxNiBNaUIgYXTDqSAyIEdpQiB8IEZBVDE2IHwKICB8IGFjaW1hIGRlIDIgR2lCIGF0w6kgMzIgR2lCIHwgRkFUMzIsIGNhcGFjaWRhZGUgaW50ZWlyYSB8CiAgfCBhY2ltYSBkZSAzMiBHaUIgfCBGQVQzMiBjb20gcGFydGnDp8OjbyBkZSAzMiBHaUIgbWVub3MgMSBNaUI7IG8gcmVzdG8gZmljYSBzZW0gdXNvIHwKCiAgTyBwcm9ncmFtYSBGb3JtYXQgUGVuZHJpdmUgdGFtYsOpbSBwcmVwYXJhIG8gbWVpbyAodmVyIG8KICBtYW51YWwgZGEgUk9NIEIpLgotICoqUFMvMiwgUlMtMjMyIGUgQ2VudHJvbmljcyoqIGNvbW8gbmEgUk9NIEI6IHRlY2xhZG8gQUJOVDIsCiAgYFBSIzVgL2BJTlAoLTEpYC9gT1VUIC0xYC9gV0FJVCAtMWAgcGFyYSBhIHNlcmlhbCwKICBgSU5QKC0yKWAvYE9VVCAtMmAvYFdBSVQgLTJgIHBhcmEgYSBwb3J0YSBQUy8yIGUKICBgUFIjMWAvYFBSIzJgIHBhcmEgYSBpbXByZXNzb3JhLgotICoqUk9NKio6IGEgamFuZWxhIGAkQzAwMOKAkyRGRkZGYCDDqSBvIGJhbmNvIHNlbGVjaW9uYWRvIHBlbG8KICBsYXRjaCBkZSA1IGJpdHMgZGEgcG9ydGEgYCQwQWAgKHZlciBvIG1hcGEgZGUgYmFuY29zIG5hCiAgc2XDp8OjbyAxKS4gUGFyYSBhdHVhbGl6YXIgYSBST00sIHJldGlyZSBhIGZsYXNoIGRvIHNvcXVldGUKICBjb20gbyBtaWNybyBkZXNsaWdhZG8sIGdyYXZlIGEgaW1hZ2VtIGRlIDUxMiBLaUIgaW50ZWlyYSBlCiAgdmVyaWZpcXVlIGFudGVzIGRlIHJlZW5jYWl4YXIuCg==
+# PL48 — Manual de montagem e uso da placa
+
+Placa de expansão para o CCE MC-1000, de **155 × 105 mm** (2 camadas): **RAM externa de 32 KiB**
+(SRAM 62256), **ROM MC-1000B unificada paginada de 512 KiB**
+(32 bancos de 16 KiB) na flash **SST39SF040 PLCC-32** em
+soquete, armazenamento por **CH376S** em modo host USB
+(pendrive USB no conector USB-A), **RS-232** (UART 16C550
+DIP-40 em soquete + 2× MAX232, DB9 macho DTE), **impressora
+Centronics** (DB25 fêmea) e **teclado PS/2** (mini-DIN6
+genérico). Há uma única PL48 e uma única imagem de ROM B,
+sem sufixo de revisão: `pl48-rom-b-512k.bin`, CRC32 `81496283`.
+
+A paginação da ROM é feita por um **latch de 5 bits (74HC273) na
+porta `$0A`**: os bits **D4–D0** do byte escrito selecionam o banco
+(0–31) mapeado na janela `$C000–$FFFF`; D7–D5 são ignorados.
+O **reset seleciona o banco 0**, o banco principal, de modo
+que a máquina sempre liga no BASIC da ROM B. A troca de banco
+é automática, feita pela própria ROM; o programador não vê
+banco nenhum.
+
+Preparado por Marcelo Coelho Silva.
+
+## 1. Mapa de bancos da flash (resumo)
+
+A flash SST39SF040 tem 512 KiB: A0–A13 vêm da CPU e
+**A14–A18 são as saídas BANKSEL0–BANKSEL4 do latch** da
+porta `$0A`. Cada banco ocupa 16 KiB da imagem
+(`banco × 16384` é o deslocamento na flash) e aparece em
+`$C000–$FFFF` quando selecionado.
+
+| Banco | Conteúdo |
+|---:|---|
+| 0 | Principal: núcleo do BASIC, monitor `DEBUG` integral, vetores e bloco comum de troca. É o banco do reset e do uso normal. |
+| 1 | E/S Centronics/RS-232/PS/2, tokens novos, despachante `B_EXT` e bootstrap do armazenamento. |
+| 2 | Driver de armazenamento (pendrive via CH376S) e texto `COLUMN`. |
+| 3 | Inteiros exatos `CLEAR2` e inteiros de 32 bits. |
+| 4–31 | Reserva segura (cabeçalho, padrão DI/NOP, retorno seguro e bloco comum); nenhum conteúdo executável vigente. |
+
+Escrever direto na porta `$0A` fora do mecanismo da ROM troca
+a ROM sob o programa em execução e trava a máquina: em BASIC,
+`OUT 10,n` só é seguro com `n` de 0 a 31 e sabendo que o
+banco `n` passa a responder em `$C000–$FFFF` (o retorno ao
+banco 0 é `OUT 10,0`). A porta `$0A` não se lê.
+
+## 2. Antes de começar
+
+- Estação de solda de ponta fina, estanho 0,5 mm, fluxo, malha
+  dessoldadora, pinça, lupa, álcool isopropílico, multímetro e
+  fonte de bancada com limite de corrente. Pulseira e manta
+  antiestáticas.
+- Gravador compatível com SST39SF040 (família TL866/T48) para
+  gravar a imagem única da ROM B
+  (`pl48-rom-b-512k.bin`, **524.288 bytes**, CRC32 `81496283`) na
+  flash inteira
+  e verificar. Imagem menor que 512 KiB não é a imagem
+  vigente: confira o tamanho do arquivo antes de gravar.
+- Confira encapsulamento e largura de cada CI contra a BOM:
+  UART DIP-40 largo (600 mil), SRAM 62256 DIP-28 largo (600
+  mil, não a skinny de 300 mil e não a CY62256, de endereços
+  permutados), flash PLCC-32. Peça de procedência duvidosa
+  (UART/SRAM) entra no soquete e é testada peça a peça.
+- O controlador tem de ser o **CH376S** com interface
+  paralela: o SOP-28 soldado na placa, em 5 V direto no
+  barramento, com cristal próprio de 12 MHz (conferir o CL
+  do exemplar contra os 15 pF montados). O CH376T SSOP-20
+  não serve.
+- Nunca encaixe ou retire a placa, o pendrive ou o teclado
+  PS/2 com o micro ligado. O shunt do J32 também só muda
+  com o micro desligado.
+
+## 3. Lista de componentes (resumo)
+
+| Bloco | Componentes principais |
+|---|---|
+| RAM/ROM | SRAM 62256 DIP-28 ≤100 ns em soquete; flash SST39SF040 PLCC-32 em soquete; latch de banco de 5 bits (porta `$0A`) |
+| Lógica | 74HC em SOIC (14/16 estreito, 20 wide) conforme `bom.csv` da placa |
+| Armazenamento | CH376S SOP-28 soldado + USB-A, cristal de 12 MHz |
+| Energia | USB-C 6 pinos só energia (Rd de 5,1 kΩ em CC1/CC2), polyfuse, TVS, seleção inteligente de fonte externa de 5 V |
+| RS-232 | UART 16C550 DIP-40 em soquete, 2× MAX232, cristal de 11,0592 MHz, DB9 macho 90° |
+| Centronics | DB25 fêmea 90°, 47 Ω em série em dados/controles |
+| PS/2 | mini-DIN6 genérico, pull-ups de 4,7 kΩ, série de 470 Ω, 2N7002 ×2, polyfuse de 500 mA hold |
+| Conector | edge fêmea de 50 vias estreito (laterais serradas, entalhe nos pinos 3/48) |
+
+A serigrafia traz a referência de cada componente e o pino 1;
+o valor de cada referência está na BOM da placa.
+
+## 4. Soldagem, na ordem
+
+Do mais baixo para o mais alto, conectores por último, pino 1
+conferido na serigrafia em cada CI.
+
+1. **SOICs**: lógica 74HC (incluído o latch de banco de
+   5 bits), MAX232 ×2 e o CH376S SOP-28. Um CI por vez:
+   fixe um pino de canto, confira o alinhamento, solde os
+   dois lados. No CH376S, atenção aos pinos não ligados, que
+   ficam sem ligação.
+2. **SOT-23/SOT-23-6** e proteções ESD junto aos conectores.
+3. **Passivos 0805 e cristais SMD** de 11,0592 MHz e 12 MHz,
+   polyfuses e o TVS (faixa = cátodo).
+4. **Capacitores maiores** e bulks de alimentação.
+5. **Soquetes**: DIP-40 da UART, DIP-28 da SRAM e PLCC-32 da
+   flash, entalhe/marca do pino 1 alinhados à serigrafia. Os
+   CIs só entram depois das conferências sem energia.
+6. **Header do J32** junto à SRAM.
+7. **Conectores**: DB25 e DB9 na borda norte; PS/2 e USB na
+   borda leste; por último, o conector de expansão de 50 vias
+   na borda sul. Solde um pino de cada, confira o alinhamento
+   com a borda e solde o resto, inclusive blindagens. Nos
+   plásticos (PS/2, USB-A, USB-C), mínimo de tempo de ferro.
+
+**Inspeção.** Limpe o fluxo e inspecione com lupa: pontes
+entre pinos vizinhos, pinos sem solda, 0805 em pé,
+polaridade de eletrolítico e do TVS, pino 1 de cada CI e
+soquete contra a serigrafia.
+
+## 5. Conferências sem energia
+
+Placa fora do micro, sem UART/SRAM/flash encaixados:
+
+- Nenhum curto franco entre o trilho +5V, o +5V do conector e
+  o GND (entre o +5V do micro e o +5V_EXT da entrada USB-C
+  também não pode haver continuidade).
+- **Soquete da flash**: A0–A13 só para o barramento da CPU;
+  **A14, A15, A16, A17 e A18 só para BANKSEL0, BANKSEL1,
+  BANKSEL2, BANKSEL3 e BANKSEL4** do latch da porta `$0A`,
+  respectivamente — nenhum deles ao GND nem ao +5V; /WE ao
+  +5V, /OE ao GND, /CE só para a saída do decodificador.
+- USB-A: pino 1 (VBUS) só para o +5V_USB atrás do polyfuse,
+  pino 4 e blindagem ao GND, D−/D+ sem curto com +5V ou GND.
+- DB25 pinos 18–25 com GND; DB9 pino 5 com GND; mini-DIN6
+  pino 3 e blindagem com GND.
+- Continuidade do conector de expansão pino a pino, sem curto
+  entre vizinhos (atenção a +5V pino 1 × A11 pino 2).
+
+## 6. Primeira alimentação na bancada
+
+5 V de bancada com limite de corrente em ~300 mA no caminho
+do micro, sem encaixar no computador, ainda sem
+pendrive/teclado/impressora:
+
+- Consumo em repouso baixo (dezenas de mA); +5V no trilho da
+  placa.
+- **BANKSEL0–BANKSEL4 nascem em 0 após pulso de /RESET**
+  (banco 0 selecionado).
+- A fonte externa USB-C assume a placa
+  com o micro ligado e é cortada com o micro desligado, sem
+  retorno para o lado do micro.
+
+## 7. Uso
+
+- **Memória**: 48 KiB normais (16 KiB internos + externa
+  `$4000–$BFFF`, janela `$8000–$9FFF` alternando VRAM/RAM pelo
+  bit 0 da porta `$80`). O jumper **J32**
+  seleciona alternativamente só os 32 KiB externos sobrepostos
+  em `$0000–$7FFF` (RAM interna suprimida, janela de vídeo sem
+  RAM atrás, `$A000–$BFFF` vazio) — o modo para máquina da
+  mesma arquitetura com RAM interna defeituosa; trocar só com
+  o micro desligado. A ROM detecta o modo no boot
+  (`PEEK(100)` = 16/32/48).
+- **Fonte externa**: carregador USB-C de
+  5 V (2 A recomendado; 1 A atende o uso típico). Com o micro
+  ligado, ela assume placa + pendrive + teclado PS/2; sem
+  fonte, o micro alimenta tudo; com o micro desligado, a
+  fonte é cortada mesmo plugada, sem retorno. Plugar a fonte
+  antes de operar é o bom uso.
+- **Armazenamento**: pendrive USB FAT12/FAT16/FAT32 de nomes
+  8.3. O comando `FORMAT`, `FORMAT "ROTULO"` ou
+  `FORMAT A$` do BASIC (rótulo opcional de até 11
+  caracteres; sem rótulo, `MC1000`) pede confirmação `S/N`
+  antes de apagar — cancelar não apaga nada e, sem
+  pendrive, dá erro sem pedir confirmação. A formatação é
+  real, do zero, com o tipo de FAT pelo tamanho do meio:
+
+  | Tamanho do pendrive | FAT |
+  |---|---|
+  | 8 MiB a cerca de 16 MiB | FAT12 |
+  | acima de 16 MiB até 2 GiB | FAT16 |
+  | acima de 2 GiB até 32 GiB | FAT32, capacidade inteira |
+  | acima de 32 GiB | FAT32 com partição de 32 GiB menos 1 MiB; o resto fica sem uso |
+
+  O programa Format Pendrive também prepara o meio (ver o
+  manual da ROM B).
+- **PS/2, RS-232 e Centronics** como na ROM B: teclado ABNT2,
+  `PR#5`/`INP(-1)`/`OUT -1`/`WAIT -1` para a serial,
+  `INP(-2)`/`OUT -2`/`WAIT -2` para a porta PS/2 e
+  `PR#1`/`PR#2` para a impressora.
+- **ROM**: a janela `$C000–$FFFF` é o banco selecionado pelo
+  latch de 5 bits da porta `$0A` (ver o mapa de bancos na
+  seção 1). Para atualizar a ROM, retire a flash do soquete
+  com o micro desligado, grave a imagem de 512 KiB inteira e
+  verifique antes de reencaixar.

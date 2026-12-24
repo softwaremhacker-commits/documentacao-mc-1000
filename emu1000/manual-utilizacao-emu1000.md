@@ -1,1 +1,261 @@
-IyBFTVUxMDAwIOKAlCBNYW51YWwgZGUgVXRpbGl6YcOnw6NvCgoqKkVNVTEwMDAsIHZlcnPDo28gMC4wMiBlbnRyZWd1ZSAoMC4wNCBsb2NhbCBlbSBwcmVwYXJhw6fDo28pKioKClByZXBhcmFkbyBwb3IgTWFyY2VsbyBDb2VsaG8gU2lsdmEuCgpBIHZlcnPDo28gZW50cmVndWUgw6kgYSAqKjAuMDIqKjsgYSBzaW11bGHDp8OjbyBkYSBQTDQ4IHZpZ2VudGUKKHBlbmRyaXZlIGUgZmxhc2ggZGUgNTEyIEtpQi8zMiBiYW5jb3MpIGRlc2NyaXRhIG5lc3RlIG1hbnVhbCDDqSBhCmRhICoqMC4wNCBsb2NhbCBlbSBwcmVwYXJhw6fDo28qKiwgYWluZGEgbsOjbyBlbnRyZWd1ZS4KClNpbXVsYWRvciBkbyBDQ0UgTUMtMTAwMCBwYXJhIFdpbmRvd3MgMzIgYml0cy4gQSB0ZWxhIGRlIGFiZXJ0dXJhLApvIHTDrXR1bG8gZGEgamFuZWxhIGUgbyBtZW51ICoqQWp1ZGEg4oaSIFNvYnJlKiogbW9zdHJhbSBvIG5vbWUgZG8KYXV0b3IgZSBhIHZlcnPDo28uCgojIyAxLiBBIG3DoXF1aW5hIHNpbXVsYWRhCgotIENQVSBaODBBIGEgKiozLDU3OTU0NSBNSHoqKiwgdsOtZGVvIE1DNjg0NyAoVEVYVCwgR1IsIEdSNiwgSEdSLAogIEhHUjIgZSBtb2RvcyBDRy9SRyksIHNvbSBBWS0zLTg5MTAsIHRlY2xhZG8gZW0gbWF0cml6LAogIGpveXN0aWNrcyBlIGNhc3NldGUsIGNvbW8gbm8gTUMtMTAwMC4KLSAqKlZlbG9jaWRhZGUgZmllbCoqOiBhIGV4ZWN1w6fDo28gaW50ZXJuYSBkYXMgUk9NcyBlIGRvcyBwcm9ncmFtYXMKICBjYXJyZWdhZG9zIHNlZ3VlIG8gY2xvY2sgZG8gaGFyZHdhcmUsIHNlbSBhY2VsZXJhw6fDo28uIE8KICBzaW11bGFkb3IgY29udGEgb3MgY2ljbG9zIGV4ZWN1dGFkb3MgcGVsbyByZWzDs2dpbyBkbyBXaW5kb3dzIGUKICBleGVjdXRhIGV4YXRhbWVudGUgb3MgY2ljbG9zIGNvcnJlc3BvbmRlbnRlcyBhIDMsNTc5NTQ1IE1IeiwKICBkZXNlbmhhbmRvIGNlcmNhIGRlIDYwIHF1YWRyb3MgcG9yIHNlZ3VuZG8uIFVtIHByb2dyYW1hIHF1ZQogIGRlbW9yYSAxMCBzZWd1bmRvcyBubyBNQy0xMDAwIGRlbW9yYSAxMCBzZWd1bmRvcyBhcXVpOyBhIGZpdGEKICB0YW1iw6ltIGNhcnJlZ2Egbm8gdGVtcG8gZGVsYSAodmVqYSBhIHJlc3NhbHZhIGRlIHZlbG9jaWRhZGUgZG8KICBwbGF5ZXIgbm8gY2Fww610dWxvIDUpLgotIEEgSVJRIGRlIGFwcm94aW1hZGFtZW50ZSAzNjggSHogKE5FNTU1KSDDqSBzaW11bGFkYSwgYXNzaW0gY29tbwogIG8gYmlwIGRlIHRlY2xhIChgQkVFUGAvYE5PQkVFUGAsIGVzdGFkbyBlbSBgUEVFSygyNDQpYCkuCi0gTyBzb20gZG8gQVktMy04OTEwIGUgbyBiaXAgc2FlbSBwZWxhIEFQSSBkZSDDoXVkaW8gZG8gV2luZG93cywKICBjb20gbGlnYS9kZXNsaWdhIGUgdm9sdW1lIG5vIG1lbnUgKipTb20qKi4KCiMjIDIuIFRlY2xhZG8gZSBqb3lzdGljawoKLSBPIHRlY2xhZG8gZG8gUEMgw6kgbWFwZWFkbyBwYXJhIGEgbWF0cml6IGRvIE1DLTEwMDA6IGxldHJhcywKICBkw61naXRvcywgcG9udHVhw6fDo28sIEVudGVyLCBlc3Bhw6dvIGUgQmFja3NwYWNlIChERUwpLiBTaGlmdCBlCiAgQ3RybCBkbyBQQyB2YWxlbSBjb21vIFNISUZUIGUgQ1RSTCBkbyBNQy0xMDAwOyBjb20gU2hpZnQsIGFzCiAgbGV0cmFzIHByb2R1emVtIG9zIGPDs2RpZ29zIG1pbsO6c2N1bG9zIHF1ZSBvIGVkaXRvciBkbyBCQVNJQwogIGV4cGFuZGUgcGFyYSBwYWxhdnJhcy1jaGF2ZSwgY29tbyBubyB0ZWNsYWRvIG9yaWdpbmFsLgotICoqSm95c3RpY2sgZG8gV2luZG93cyoqIChtZW51ICoqVGVjbGFkby9Kb3lzdGljayoqLCBsaWdhL2Rlc2xpZ2EKICBzYWx2byBuYSBjb25maWd1cmHDp8Ojbyk6IG8gcHJpbWVpcm8gY29udHJvbGUgdmlyYSBvIGpveXN0aWNrIDEKICAoZW0gcGFyYWxlbG8gw6BzIHRlY2xhcyBJL1EvWS8xLzkgZGEgbWF0cml6KSBlIG8gc2VndW5kbywgbwogIGpveXN0aWNrIDIgKEgvUC9YLzAvQCkuIERpcmXDp8O1ZXMgcGVsbyBlaXhvIG91IHBlbG8gUE9WOyBxdWFscXVlcgogIGJvdMOjbyDDqSBvIGJvdMOjbyBkZSBhw6fDo28uIEFzIHNldGFzIGRvIHRlY2xhZG8gZSBvIEN0cmwgZGlyZWl0bwogIHRhbWLDqW0gYWNpb25hbSBvIGpveXN0aWNrIDEuCi0gQ29tIGEgUEw0OCBsaWdhZGEsIG8gKip0ZWNsYWRvIFVTQiBkbyBXaW5kb3dzIGFsaW1lbnRhIHRhbWLDqW0gYQogIHBvcnRhIFBTLzIgc2ltdWxhZGEqKiAoc2NhbmNvZGVzIGRvIGNvbmp1bnRvIDIsIGNvbSBtYWtlL2JyZWFrKSwKICBwYXJhIHVzbyBjb20gYElOUCgtMilgLCBgV0FJVCAtMmAgZSBvIGVkaXRvciBQUy8yIGRhIFJPTSBCLgogIENvbW8gbyBtZXNtbyB0ZWNsYWRvIGFsaW1lbnRhIGEgbWF0cml6LCBhbyBhdGl2YXIgbyBlZGl0b3IgUFMvMgogIG5vIEJBU0lDIGxpZ3VlICoqVGVjbGFkbyBzb21lbnRlIFBTLzIqKiBubyBtZW51LCBwYXJhIG7Do28KICBkaWdpdGFyIGVtIGRvYnJvLiBPcyBMRURzIGNvbWFuZGFkb3MgcGVsYSBST00gKGBPVVQgLTIsMjM3YAogIHNlZ3VpZG8gZG8gdmFsb3IpIGFwYXJlY2VtIG5hIGJhcnJhIGRlIGVzdGFkbzsgb3MgTEVEcyBmw61zaWNvcwogIGRvIHRlY2xhZG8gZG8gUEMgbsOjbyBzw6NvIGFsdGVyYWRvcy4KClRlY2xhcyBkbyBzaW11bGFkb3I6ICoqRjEqKiBzb2JyZSwgKipGMioqIHJlc2V0IGZyaW8sICoqRjMqKiByZXNldApxdWVudGUgKEVYSVQsIHByZXNlcnZhIG8gcHJvZ3JhbWEpLCAqKkY1KiogcGxheSwgKipGNioqIHBhcmFyLAoqKkY3KiogZ3JhdmFyLCAqKkY4KiogcmVib2JpbmFyLCAqKkY5KiogYXZhbsOnYXIsICoqRjEwKiogaW5zZXJpcgpmaXRhLgoKIyMgMy4gRXhwYW5zw7VlcyAobGlnYS9kZXNsaWdhKQoKQ2FkYSBleHBhbnPDo28gdGVtIGNoYXZlIHByw7NwcmlhIG5vIG1lbnUgKipFeHBhbnPDtWVzKiosIGNvbSBvCmVzdGFkbyBzYWx2byBlbSBgZW11MTAwMC5pbmlgLiAqKkFsdGVybmFyIHF1YWxxdWVyIGNoYXZlIGNvbSBhCm3DoXF1aW5hIGxpZ2FkYSBmYXogcmVzZXQgZnJpbyoqIChwcm9ncmFtYSBlIHZhcmnDoXZlaXMgc2UgcGVyZGVtKSwKY29tbyBjb25lY3RhciBvdSByZXRpcmFyIGEgcGxhY2EuCgojIyMgSVAxMDAwIOKAlCBpbnRlcmZhY2UgZGUgaW1wcmVzc29yYQoKU2ltdWxhIGEgaW50ZXJmYWNlIENlbnRyb25pY3Mgb3JpZ2luYWwgKHBvcnRhcyBgJDA0YC9gJDA1YCk6CmNvbSBgUFIjMWAvYFBSIzJgIG5hIFJPTSBBLCBvIHRleHRvIGltcHJlc3NvIHNhaSBwYXJhIGEKaW1wcmVzc29yYSBkbyBXaW5kb3dzICh0cmFiYWxobyBSQVcgbmEgaW1wcmVzc29yYSBwYWRyw6NvKSBvdQpwYXJhIGBpbXByZXNzb3JhLnR4dGAsIGNvbmZvcm1lIG8gbWVudSAqKkltcHJlc3NvcmEqKi4gTyBlbnZpbyDDqQphdXRvbcOhdGljbyBhbyByZWNlYmVyIGZvcm0gZmVlZCAoQ0hSJCgxMikpIG91IGFww7NzIDMgc2VndW5kb3Mgc2VtCm5vdm9zIGJ5dGVzOyB0YW1iw6ltIGjDoSAqKkVudmlhciBhZ29yYSoqLiBEZXNsaWdhZGEsIGEgcG9ydGEKcmVzcG9uZGUgIm9jdXBhZGEiIGUgbyBCQVNJQyBlc3BlcmEsIGNvbW8gc2VtIGltcHJlc3NvcmEuCgojIyMgRU0xMDAwIOKAlCBleHBhbnPDo28gZGUgbWVtw7NyaWEgZGUgNjQgS2lCCgpTaW11bGEgYSBtZW3Ds3JpYSBleHRlcm5hIG9maWNpYWw6IDY0IEtpQiBkZSBSQU0sIGNvbSBhIFJBTQppbnRlcm5hIHN1cHJpbWlkYSAoYmFubmVyIGRlIDQ3Mzg2IEJZVEVTIGNvbSBhIFJPTSBBKS4gQ29tbyBubwpoYXJkd2FyZSwgZWxhIG7Do28gaG9ucmEgYSBjb211dGHDp8OjbyBWUkFNL1JBTSBkYSBwb3J0YSBgJDgwYDogYQpyZWdpw6NvIGAkODAwMOKAkyQ5RkZGYCBkYSBSQU0gZXh0ZXJuYSB2aXJhIHVtYSBjw7NwaWEgZmFudGFzbWEgZGEKVlJBTS4gQ29tIGEgUEw0OCBsaWdhZGEsIGEgRU0xMDAwIMOpIGlnbm9yYWRhIChtZXNtYSBwb3J0YSBkZQpleHBhbnPDo287IGEgUEw0OCB0ZW0gcHJlY2Vkw6puY2lhKS4KCiMjIyBQTDQ4IOKAlCBwbGFjYSBkbyBwcm9qZXRvCgpDb20gYSBQTDQ4IGxpZ2FkYSwgYSBtw6FxdWluYSByb2RhIGEgKipST00gQiBwYWdpbmFkYSoqIChuYSAwLjA0CmxvY2FsOiBmbGFzaCBTU1QzOVNGMDQwIGRlIDUxMiBLaUIsIDMyIGJhbmNvcyBkZSAxNiBLaUIsIGxhdGNoIGRlCjUgYml0cyBuYSBwb3J0YSBgJDBBYCwgaW1hZ2VtIGBwbDQ4LXJvbS1iLTUxMmsuYmluYDsgaW1hZ2VtIGRlCjY0IEtpQiDDqSBhY2VpdGEgZSBlc3BlbGhhZGEgbm9zIDMyIGJhbmNvcykgY29tICoqNDggS2lCKiogZGUgUkFNLgpTZW0gYSBQTDQ4LCBST00gQSBlIDE2IEtpQiAob3UgRU0xMDAwKS4gU2ltdWxhZG8gY29uZm9ybWUgbyBwcm9qZXRvCnZpZ2VudGU6CgotICoqUGVuZHJpdmUgVVNCIHZpYSBDSDM3NlMqKiAocG9ydGFzIGAkMDhgL2AkMDlgLCBtb2RvIGhvc3QgVVNCOwogIDAuMDQgbG9jYWwpOiBvIG1laW8gw6kgbyBhcnF1aXZvLWltYWdlbSBgcGVuZHJpdmUvcGVuZHJpdmUuaW1nYAogIChzZXRvcmVzIGRlIDUxMiBCLCBGQVQgcmVhbCBkZW50cm87IGNyaWFkbyB2aXJnZW0gY29tIDUxMiBNaUIgbmEKICBwcmltZWlyYSB2ZXog4oCUIGZvcm1hdGUgY29tIG8gYEZPUk1BVGAgZGEgUk9NIEIgb3UgY29tIG8gRm9ybWF0CiAgUGVuZHJpdmUpOiBgU0FWRSAiTk9NRSJgL2BMT0FEICJOT01FImAsIGBQUiMzYC9gUFIjNGAgY29tCiAgYFBSSU5UYC9gTElTVGAvYElOUFVUYC9gSU5QVVQgQSQsbmAvYEVYSVRgLCBkaXJldMOzcmlvcywKICBgTElTVCAiImAsIGBLSUxMYC9gUkVOQU1FYC9gQ09QWWAvYE1PVkVgLCBgRk9STUFUYCByZWFsCiAgRkFUMTIvMTYvMzIgYXTDqSAzMiBHaUIsIGBUTE9BRCAiSk9HTy5CSU4iYCwKICBgVFNBVkUgIk5PTUUiLGVuZGVyZcOnbyx0YW1hbmhvYCwgcmVzdWx0YWRvIGVtCiAgYFBFRUsoMjQwKWDigJNgUEVFSygyNDMpYC4gRGl2ZXJnw6puY2lhcyBkZWNsYXJhZGFzIGVtIHJlbGHDp8OjbyBhbwogIGNoaXA6IGFwYWdhciBkaXJldMOzcmlvIGFwYWdhIHJlY3Vyc2l2YW1lbnRlLCBkaXJldMOzcmlvcwogIGludGVybWVkacOhcmlvcyBzw6NvIGNyaWFkb3MsIG5vbWVzIGludsOhbGlkb3Mgc8OjbyByZWplaXRhZG9zIGUKICBub21lcyBsb25nb3Mgc8OjbyB0cnVuY2Fkb3MgbmEgZW51bWVyYcOnw6NvLgotICoqUFMvMioqIChwb3J0YSBgJDBCYCwgYml0IGEgYml0IERBVEEvQ0xLKTogdGVjbGFkbyBVU0IgZG8KICBXaW5kb3dzIGNvbW8gdGVjbGFkbyBQUy8yIChjYXDDrXR1bG8gMiksIGBJTlAoLTIpYC9gT1VUIC0yYCwKICBgV0FJVCAtMmAsIGRldGVjw6fDo28gZSBlZGl0b3IgUFMvMiBkYSBST00gQiwgTEVEcyBuYSBiYXJyYSBkZQogIGVzdGFkby4gTmEgUk9NIEIgdmlnZW50ZSBzw6NvIGRvaXMgbW9kb3M6IHRlY2xhZG8gZGV0ZWN0YWRvIGFvCiAgbGlnYXIvcmVzZXQgZnVuY2lvbmEgY29tbyBvIHRlY2xhZG8gZG8gTUMtMTAwMCAoZSBvIGBQUiM2YAogIHJlc3BvbmRlIGA/UkVDVVJTTyBJTkRJU1BPTklWRUwgRVJST2ApOyBzZW0gdGVjbGFkbywgYSBwb3J0YSDDqSBzw7MKICBjb211bmljYcOnw6NvLCBjb20gbyBzZWxldG9yIGBQUiM2YC4gTW91c2UgUFMvMiBuw6NvIMOpIHNpbXVsYWRvIChhCiAgUk9NIHRhbWLDqW0gbsOjbyBvIGzDqikuCi0gKipDZW50cm9uaWNzKiogKHBvcnRhcyBgJDBDYC9gJDBEYCk6IGBQUiMxYC9gUFIjMmAgc2FlbSBwYXJhIGEKICBpbXByZXNzb3JhIGRvIFdpbmRvd3Mgb3UgYGltcHJlc3NvcmEudHh0YCwgY29tbyBuYSBJUDEwMDAuCi0gKipSUy0yMzIqKiAoVUFSVCAxNkM1NTAgaW5kZXhhZGEsIHBvcnRhcyBgJDBFYC9gJDBGYCk6IGxpZ2FkYSDDoAogIHBvcnRhIENPTSBlc2NvbGhpZGEgbm8gbWVudSAqKlNlcmlhbCBSUy0yMzIqKiAob3UgbG9vcGJhY2sgcGFyYQogIHRlc3RlKS4gYFBSIzVgIGVudmlhIGBQUklOVGAvYExJU1RgIGUgbMOqIGBJTlBVVGAgcGVsYSBzZXJpYWw7CiAgYElOUCgtMSlgL2BPVVQgLTEsdmFsb3JgIGUgYFdBSVQgLTFgIGZ1bmNpb25hbSBzZW0gYmxvcXVlYXIuCiAgVmVsb2NpZGFkZSBlIGZvcm1hdG8gc2VndWVtIG8gZGl2aXNvci9MQ1IgZGEgVUFSVCAoOTYwMCA4TjEgbmEKICBwcmltZWlyYSBhdGl2YcOnw6NvKS4gU2VtIHBvcnRhIGVzY29saGlkYSwgYSBzYcOtZGEgw6kgZGVzY2FydGFkYSBlCiAgYSBlbnRyYWRhIGZpY2EgdmF6aWEg4oCUIG8gQkFTSUMgbsOjbyB0cmF2YS4KLSBgQ0xFQVIyYCwgYENPTFVNTiA4MGAvYENPTFVNTiAzMmAsIGBERUJVR2AsIGBCRUVQYC9gTk9CRUVQYCwKICBgQ0lSQ0xFYCwgYEdSNmAvYENPTE9SMmAvYEhHUjJgLCBgVFNBVkVgLCBgSU5QVVQkYC9gUFVUJGAgKGFww7NzCiAgYENPTFVNTmAvYEdSNmApLCBgRk9STUFUYCwgYFBSSU5UYC9gSE9NRWAgbmEgZ3JhZGUgZW0gZ3LDoWZpY28sCiAgZXJyb3MgcG9yIGV4dGVuc28gZW0gcG9ydHVndcOqcyBlIGBGQVNUYC9gU0xPV2AgKHJhcmVhbWVudG8gMSBlbQogIDggLyBwYXVzYSBicmV2ZSBkbyBlc3Bhw6dvLCBgUEVFSyg4NjQpYCkgZnVuY2lvbmFtIGNvbW8gbmFzIFJPTXMKICB2aWdlbnRlcywgcG9ycXVlIHF1ZW0gZXhlY3V0YSDDqSBhIHByw7NwcmlhIFJPTSBCLgoKIyMgNC4gVsOtZGVvIGUgc29tCgpNb2RvcyBURVhUICgzMsOXMTYsIGNvbSBJTlYpLCBzZW1pZ3LDoWZpY28sIEdSIChDRzIgMTI4w5c2NCksIEdSNgooQ0c2IDEyOMOXMTkyKSwgSEdSIChSRzYgMjU2w5cxOTIgcHJldG8vYnJhbmNvKSBlIEhHUjIgKHByZXRvL3ZlcmRlKSwKY29tIGFzIGR1YXMgcGFsZXRhcyBDU1MuIEEgZm9udGUgZGUgdGV4dG8gw6kgcHLDs3ByaWEgZG8gc2ltdWxhZG9yCig1w5c3KSwgYXByb3hpbWFuZG8gYSBkbyBNQzY4NDc7IGNvcmVzIGUgc2VtaWdyw6FmaWNvcyBzw6NvCmFwcm94aW1hw6fDtWVzIGRlY2xhcmFkYXMuIE8gc29tIEFZLTMtODkxMCAoMyBjYW5haXMsIHJ1w61kbyBlCmVudmVsb3BlKSDDqSBhcHJveGltYWRvIGUgc2FpIGEgNDQxMDAgSHogcGVsbyBXaW5kb3dzLCBjb20gdm9sdW1lCmUgbGlnYS9kZXNsaWdhIG5vIG1lbnUgKipTb20qKi4KCiMjIDUuIFBsYXllciBkZSBmaXRhIGRvIHNpbXVsYWRvcgoKTyBjb250cm9sZSBkbyBwbGF5ZXIgcGVydGVuY2UgYW8gKipwcm9ncmFtYSBzaW11bGFkb3IqKiAobsOjbyDDqSB1bQpwYWluZWwgc2VwYXJhZG8pOiBvIEVNVTEwMDAgY29tYW5kYSBvIGVzdGFkbyBkYSBmaXRhIOKAlCBwbGF5LApncmF2YXIsIHBhcmFyLCByZWJvYmluYXIsIGF2YW7Dp2FyLCBwb3Npw6fDo28g4oCUIGNvbW8gcGFydGUgZG8gc2V1CmZ1bmNpb25hbWVudG8sIGUgbyBNQy0xMDAwIHNpbXVsYWRvIGzDqiBlIGdyYXZhIGNvbmZvcm1lIGVzc2UKZXN0YWRvLCBjb21vIG5vIGhhcmR3YXJlLiBPcyBjb21hbmRvcyBmaWNhbSBub3MgYm90w7VlcyBhYmFpeG8gZGEKdGVsYSwgbm8gbWVudSAqKkZpdGEqKiBlIG5hcyB0ZWNsYXMgRjXigJNGMTA7IGEgYmFycmEgZGUgZXN0YWRvCm1vc3RyYSBvIGVzdGFkbywgbyBub21lIGRhIGZpdGEgZSBvIGNvbnRhZG9yIGRlIHBvc2nDp8Ojby9kdXJhw6fDo28KZW0gbWludXRvczpzZWd1bmRvcy4gU2UgZXN0YSBsZWl0dXJhIGVzdGl2ZXIgZGlmZXJlbnRlIGRvCnByZXRlbmRpZG8sIMOpIGVzdGUgbyBjb21wb3J0YW1lbnRvIGEgY29ycmlnaXIuCgpBcyBmaXRhcyBzw6NvIGFycXVpdm9zIGAud2F2YCBuYSBwYXN0YSBgZml0YXNgIChsZWl0dXJhOiBXQVYgUENNCmRlIDggb3UgMTYgYml0cywgbW9ubyBvdSBlc3TDqXJlbzsgZ3JhdmHDp8OjbzogNDQxMDAgSHosIDggYml0cywKbW9ubykuIEZsdXhvcyBkZSB1c286CgotICoqQ2FycmVnYXIqKiAoYExPQURgLCBgVExPQURgLCBgQ0xFQVIyYC9gQ09MVU1OYCBuYSBST00gQSk6CiAgaW5zaXJhIGEgZml0YSAoKipJbnNlcmlyKiosIEYxMCksIGRpZ2l0ZSBvIGNvbWFuZG8gbm8gQkFTSUMgZQogIGFwZXJ0ZSAqKlBsYXkqKiAoRjUpLiBBIG1lbnNhZ2VtIGBSRUJPQklORSBBIEZJVEEgRSAvIFJFQVBFUlRFCiAgTyBCT1RBTyBQTEFZYCBwb2RlIGFwYXJlY2VyIHVtYSB2ZXogbm8gaW7DrWNpbyBkYSBsZWl0dXJhOyBhCiAgY2FyZ2EgcHJvc3NlZ3VlIGUgdGVybWluYSBjb20gYE9LYC4gQW8gZmltIGRhIGZpdGEsIG8gcGxheWVyCiAgcGFyYSBzb3ppbmhvLgotICoqR3JhdmFyKiogKGBTQVZFYCwgYFRTQVZFYCBuYSBST00gQSk6IGRpZ2l0ZSBvIGNvbWFuZG8gc2VtCiAgRW50ZXIsIGFwZXJ0ZSAqKkdyYXZhcioqIChGNyksIGVzY29saGEgbyBhcnF1aXZvIFdBViBub3ZvLAogIHRlY2xlIEVudGVyIG5vIEJBU0lDIGUsIHF1YW5kbyB2b2x0YXIgbyBgT0tgLCBhcGVydGUgKipQYXJhcioqCiAgKEY2KS4gTyBXQVYgw6kgZ3JhdmFkbyBuZXNzZSBtb21lbnRvIGUgasOhIGZpY2EgaW5zZXJpZG8gcGFyYQogIGRhciBwbGF5LgotICoqUmVib2JpbmFyL0F2YW7Dp2FyKiogbW92ZW0gYSBwb3Npw6fDo28gYSAyMMOXOyAqKlBhcmFyKioKICBpbnRlcnJvbXBlIHBsYXkvZ3JhdmHDp8OjbzsgKipFamV0YXIqKiByZXRpcmEgYSBmaXRhIChncmF2YW5kbwogIGFudGVzLCBzZSBlc3RpdmVyIGdyYXZhbmRvKS4KCkZpdGFzIGluY2x1w61kYXMgbmEgcGFzdGEgYGZpdGFzYDogYGZyZWV3YXktbWMxMDAwLndhdmAgZQpgaGVyby1tYzEwMDAud2F2YCAoam9nb3MsIHZpYSBgVExPQURgKSwgYGludGVpcm9zLW1jMTAwMGEud2F2YAooYmxvY28gSU5UMzIgZG8gYENMRUFSMmAgZGEgUk9NIEEpLCBgdGV4dG8tc2VtLXVzci1ibG9jby53YXZgCihibG9jbyBkZSB0ZXh0byBkbyBgQ09MVU1OYCBkYSBST00gQSkgZSBhcyB2YXJpYW50ZXMgYC1ub3JtYWxgCmRvcyBkb2lzIGJsb2NvcywgbmEgdmVsb2NpZGFkZSBub21pbmFsIGRlIGZpdGEuCgpEdWFzIGxpbXBlemFzIGRlY2xhcmFkYXMgZG8gcGxheWVyOgoKMS4gKipBanVzdGUgZGUgdmVsb2NpZGFkZSoqOiBhIGphbmVsYSBkZSBjYWxpYnJhw6fDo28gZGUgY2Fzc2V0ZSBkYQogICBST00gQSDDqSBtYXJnaW5hbCBwYXJhIGEgZml0YSBuYSB2ZWxvY2lkYWRlIG5vbWluYWwgcXVlIG8KICAgcHLDs3ByaW8gYFNBVkVgIGdlcmEgKG1laWEtb25kYSBjdXJ0YSBkZSB+MTbigJMxNyBhbW9zdHJhcyBhCiAgIDQ0MTAwIEh6KTsgYSBST00gQiBhbGFyZ291IGEgamFuZWxhIGUgY2FycmVnYSBzZW0gYWp1c3RlLiBBbwogICBpbnNlcmlyIHVtYSBmaXRhLCBvIHBsYXllciBtZWRlIGEgbWVpYS1vbmRhCiAgIGN1cnRhIGRvIGzDrWRlciBlIGFqdXN0YSBhIHZlbG9jaWRhZGUgZGUgcGxheSBwYXJhIG8KICAgZXF1aXZhbGVudGUgYSAxNSBhbW9zdHJhcywgZGUgbW9kbyBxdWUgYXMgZml0YXMgcsOhcGlkYXMgZG8KICAgcHJvamV0byAoMTQvMjcpLCBhcyBgLW5vcm1hbGAgKDE2LzMxKSBlIGFzIGdyYXZhZGFzIHBlbG8KICAgcHLDs3ByaW8gRU1VMTAwMCBjYWxpYnJhbSBlIGNhcnJlZ2FtLiBPIGNvbnRhZG9yIG1vc3RyYSBhCiAgIHBvc2nDp8OjbyBubyBhcnF1aXZvLCBuw6NvIG8gdGVtcG8gYWp1c3RhZG8uCjIuICoqQXBhcm8gZGEgZ3JhdmHDp8OjbyoqOiBvIGJpdCBNSUMgw6kgbyBtZXNtbyBiaXQgNyBkYSB2YXJyZWR1cmEKICAgZG8gdGVjbGFkbywgZW50w6NvIGdyYXZhciBhbnRlcy9kZXBvaXMgZG8gYFNBVkVgIGNhcHR1cmFyaWEKICAgcnXDrWRvIGRlIHZhcnJlZHVyYS4gQW8gcGFyYXIsIG8gV0FWIMOpIGFwYXJhZG8gcGFyYSBvIHNpbmFsIGRlCiAgIGNhc3NldGUgKGRvIHRvbSBsw61kZXIgYW8gZmltIGRvcyBkYWRvcyksIGNvbSAxIHMgZGUgc2lsw6puY2lvCiAgIG5vIGluw61jaW8gZSAwLDUgcyBubyBmaW0uCgojIyA2LiBDb21wYXRpYmlsaWRhZGVzIGRlY2xhcmFkYXMgZG8gc2ltdWxhZG9yCgpBIFJPTSBCIGluY2x1w61kYSBuYSAwLjA0IGxvY2FsIMOpIGEgaW1hZ2VtIHZpZ2VudGUgZGEgUEw0OAooYHJvbS1iL3BsNDgtcm9tLWItNTEyay5iaW5gLCA1MTIgS2lCLzMyIGJhbmNvcywgQ1JDMzIKYDgxNDk2MjgzYCksIGNvbSBvIEdFVEtFWSBkYSBtYWlsYm94IGRlIEUvUywgYSBlc2NyaXRhIGRhIGxpbmhhIGRlCnZhcnJlZHVyYSBkbyB0ZWNsYWRvIG5vIEFZIGUgYSBqYW5lbGEgZGUgY2FsaWJyYcOnw6NvIGRlIGNhc3NldGUKY29ycmlnaWRvcyBuYSBwcsOzcHJpYSBST00uIE8gc2ltdWxhZG9yIG7Do28gY29udG9ybmEgbmVuaHVtIGRlc3Nlcwpwb250b3MgcGFyYSBhIFJPTSBCLgoKUmVzdGFtIGR1YXMgYWp1ZGFzIGRlY2xhcmFkYXMsIHBhcmEgYSBST00gQSBlIHBhcmEgc2VxdcOqbmNpYXMgQVkKZG8gdXN1w6FyaW8sIHNlbSBhbHRlcmFyIGFzIGltYWdlbnMgZGFzIFJPTXM6CgoxLiAqKlNlbGXDp8OjbyBkbyBBWSBhdHJhdsOpcyBkYSBJUlEqKjogbyB0cmF0YWRvciBkZSBJUlEgbXVkYSBvCiAgIHJlZ2lzdHJhZG9yIHNlbGVjaW9uYWRvIGRvIEFZIGUgbsOjbyBvIHJlc3RhdXJhIChhIHNlbGXDp8OjbyBuw6NvCiAgIMOpIGxlZ8OtdmVsIG5vIGhhcmR3YXJlKTsgbmEgUk9NIEEsIHVtYSBJUlEgZW50cmUgbyBgT1VUICgkMjApYAogICBkYSB2YXJyZWR1cmEgZSBvIGFjZXNzbyBzZWd1aW50ZSBmYXogYSBsaW5oYSBpciBwYXJhIG8KICAgcmVnaXN0cmFkb3IgZXJyYWRvLiBPIHNpbXVsYWRvciBwcmVzZXJ2YSBhIHNlbGXDp8OjbyBkbyBBWQogICBhdHJhdsOpcyBkYSBJUlEgKHNhbHZhIG5vIHJlY29uaGVjaW1lbnRvLCByZXN0YXVyYSBubyBSRVRJKS4KICAgU2VxdcOqbmNpYXMgQVkgZGUgcHJvZ3JhbWEgZG8gdXN1w6FyaW8gY29udGludWFtIHByZWNpc2FuZG8gZGUKICAgYERJYCBwYXJhIHNlcmVtIGF0w7RtaWNhcyBubyBoYXJkd2FyZSByZWFsLgoyLiAqKlJBTSBhbyBsaWdhciBlbSBgJEZGYCoqOiBvIHNpbXVsYWRvciBpbmljaWFsaXphIGEgUkFNL1ZSQU0KICAgY29tIGAkRkZgLCB1bSBlc3RhZG8gcG9zc8OtdmVsIGRlIFNSQU0gYW8gbGlnYXIuIEEgUk9NIEIgbsOjbwogICBkZXBlbmRlIGRlc3NlIHZhbG9yLgoKIyMgNy4gTGltaXRlcyBkZWNsYXJhZG9zCgotIEltcHJlc3NvcmEgKHNwb29sZXIgUkFXKSwgcG9ydGEgc2VyaWFsIENPTSwgam95c3RpY2sgZSBzYcOtZGEgZGUKICDDoXVkaW8gdXNhbSBhcyBBUElzIGRvIFdpbmRvd3MgZSBzw7MgbyB0ZXN0ZSBubyBXaW5kb3dzIGNvbmZpcm1hCiAgY2FkYSBpbnRlZ3Jhw6fDo28gY29tIG8gaGFyZHdhcmUgcmVhbCBkbyBQQzsgbm8gYW1iaWVudGUgZGUKICBkZXNlbnZvbHZpbWVudG8gZWxlcyBmb3JhbSB2YWxpZGFkb3MgcG9yIGNvbXBpbGHDp8OjbyBlIHBlbGEKICBsw7NnaWNhIGludGVybmEgKGxvb3BiYWNrIHNlcmlhbCwgYnVmZmVyIGRlIGltcHJlc3PDo28sIGZpbGEgZGUKICDDoXVkaW8pLgotIFbDrWRlbzogZm9udGUgcHLDs3ByaWEsIGNvcmVzL3NlbWlncsOhZmljb3MgYXByb3hpbWFkb3MsIHNlbQogIGFydGVmYXRvcyBkZSBSRi9OVFNDLiBTb20gQVkgYXByb3hpbWFkby4KLSBDSDM3NlM6IGRpdmVyZ8OqbmNpYXMgbGlzdGFkYXMgbm8gY2Fww610dWxvIDMuIFBTLzI6IHNlbSBtb3VzZSwKICBMRURzIHPDsyBuYSBiYXJyYSBkZSBlc3RhZG8uCi0gQSB2ZWxvY2lkYWRlIGRlIHBsYXkgZGEgZml0YSDDqSBhanVzdGFkYSAoY2Fww610dWxvIDUpOyBmb3JhIGlzc28sCiAgYSB0ZW1wb3JpemHDp8OjbyDDqSBhIGRvIGhhcmR3YXJlLgotIFByb2pldG8gdGXDs3JpY28sIHNlbSB0ZXN0ZSBlbSBoYXJkd2FyZSBNQy0xMDAwIHJlYWw7IGEgdmFsaWRhw6fDo28KICBmb2kgcG9yIHRlc3RlcyBhdXRvbWF0aXphZG9zIGRvIHNpbXVsYWRvciAoYm9vdCBBL0IsIEJBU0lDLAogIGZpdGEgSU5UMzIvRnJlZXdheSwgZ3JhdmHDp8OjbyBlIHJlY2FyZ2EgZGUgcHJvZ3JhbWEsIEVNMTAwMCwKICBJUDEwMDAsIHBlbmRyaXZlLCBDZW50cm9uaWNzLCBQUiM1L1BSIzYsIElOUC9PVVQg4oiSMS/iiJIyLCBXQUlULAogIEZPUk1BVCwgQ0xFQVIyIGUKICBDT0xVTU4gbmEgUk9NIEIpLgoKIyMgOC4gU29sdcOnw6NvIGRlIHByb2JsZW1hcwoKLSAqKkRpZ2l0b3UgZSBzYWl1IGVtIGRvYnJvIGNvbSBhIFBMNDgqKjogbyBlZGl0b3IgUFMvMiBlc3TDoQogIGxpZ2FkbyBlIG8gdGVjbGFkbyBhbGltZW50YSBtYXRyaXogZSBQUy8yLiBMaWd1ZSAqKlRlY2xhZG8KICBzb21lbnRlIFBTLzIqKiBvdSBkZXNsaWd1ZSAqKlRlY2xhZG8gVVNCIGFsaW1lbnRhIFBTLzIqKi4KLSAqKmBMT0FEYCBuw6NvIGNhcnJlZ2EqKjogY29uZmlyYSBzZSBhIGZpdGEgZXN0w6EgaW5zZXJpZGEsIHNlIG8KICBwbGF5IGZvaSBhcGVydGFkbyBkZXBvaXMgZG8gY29tYW5kbyBlIHNlIGEgcG9zacOnw6NvIG7Do28gZXN0w6Egbm8KICBmaW0gKHJlYm9iaW5lKS4gQSBtZW5zYWdlbSBgUkVCT0JJTkUuLi5gIHVtYSB2ZXogw6kgbm9ybWFsOwogIHJlcGV0aWRhLCBhIGZpdGEgbsOjbyBjYWxpYnJvdSDigJQgdGVudGUgYSBvdXRyYSB2YXJpYW50ZSBkbyBibG9jbwogIChjb20gb3Ugc2VtIGAtbm9ybWFsYCkuCi0gKipgUFIjMWAgdHJhdmEgbmEgUk9NIEEqKjogYSBJUDEwMDAgZXN0w6EgZGVzbGlnYWRhLiBMaWd1ZSBubwogIG1lbnUgKipFeHBhbnPDtWVzKiogKGhhdmVyw6EgcmVzZXQgZnJpbykuCi0gKipTZXJpYWwgc2VtIHJlc3Bvc3RhKio6IGVzY29saGEgYSBDT00gbm8gbWVudSAqKlNlcmlhbCBSUy0yMzIqKiwKICBjb25maXJhIHNlIG91dHJvIHByb2dyYW1hIG7Do28gZXN0w6EgY29tIGEgcG9ydGEgYWJlcnRhIGUgdGVzdGUKICBjb20gKipMb29wYmFjayoqIChgUFIjNTpQUklOVCAiQUJDImAgc2VndWlkbyBkZSBgSU5QVVQgQSRgIGRldmUKICBkZXZvbHZlciBvIHRleHRvKS4KLSAqKlNlbSBzb20qKjogbWVudSAqKlNvbSDihpIgU29tIGxpZ2FkbyoqIGUgdm9sdW1lOyBjb25maXJhIGEgc2HDrWRhCiAgZGUgw6F1ZGlvIHBhZHLDo28gZG8gV2luZG93cy4KLSAqKlByb2dyYW1hIHN1bWl1IGFvIGFsdGVybmFyIGV4cGFuc8OjbyoqOiDDqSBvIHJlc2V0IGZyaW8KICBlc3BlcmFkbzsgc2FsdmUgYW50ZXMgKGZpdGEgb3UgcGVuZHJpdmUpIHNlIGZvciBhbHRlcm5hci4K
+# EMU1000 — Manual de Utilização
+
+**EMU1000, versão 0.02 entregue (0.04 local em preparação)**
+
+Preparado por Marcelo Coelho Silva.
+
+A versão entregue é a **0.02**; a simulação da PL48 vigente
+(pendrive e flash de 512 KiB/32 bancos) descrita neste manual é a
+da **0.04 local em preparação**, ainda não entregue.
+
+Simulador do CCE MC-1000 para Windows 32 bits. A tela de abertura,
+o título da janela e o menu **Ajuda → Sobre** mostram o nome do
+autor e a versão.
+
+## 1. A máquina simulada
+
+- CPU Z80A a **3,579545 MHz**, vídeo MC6847 (TEXT, GR, GR6, HGR,
+  HGR2 e modos CG/RG), som AY-3-8910, teclado em matriz,
+  joysticks e cassete, como no MC-1000.
+- **Velocidade fiel**: a execução interna das ROMs e dos programas
+  carregados segue o clock do hardware, sem aceleração. O
+  simulador conta os ciclos executados pelo relógio do Windows e
+  executa exatamente os ciclos correspondentes a 3,579545 MHz,
+  desenhando cerca de 60 quadros por segundo. Um programa que
+  demora 10 segundos no MC-1000 demora 10 segundos aqui; a fita
+  também carrega no tempo dela (veja a ressalva de velocidade do
+  player no capítulo 5).
+- A IRQ de aproximadamente 368 Hz (NE555) é simulada, assim como
+  o bip de tecla (`BEEP`/`NOBEEP`, estado em `PEEK(244)`).
+- O som do AY-3-8910 e o bip saem pela API de áudio do Windows,
+  com liga/desliga e volume no menu **Som**.
+
+## 2. Teclado e joystick
+
+- O teclado do PC é mapeado para a matriz do MC-1000: letras,
+  dígitos, pontuação, Enter, espaço e Backspace (DEL). Shift e
+  Ctrl do PC valem como SHIFT e CTRL do MC-1000; com Shift, as
+  letras produzem os códigos minúsculos que o editor do BASIC
+  expande para palavras-chave, como no teclado original.
+- **Joystick do Windows** (menu **Teclado/Joystick**, liga/desliga
+  salvo na configuração): o primeiro controle vira o joystick 1
+  (em paralelo às teclas I/Q/Y/1/9 da matriz) e o segundo, o
+  joystick 2 (H/P/X/0/@). Direções pelo eixo ou pelo POV; qualquer
+  botão é o botão de ação. As setas do teclado e o Ctrl direito
+  também acionam o joystick 1.
+- Com a PL48 ligada, o **teclado USB do Windows alimenta também a
+  porta PS/2 simulada** (scancodes do conjunto 2, com make/break),
+  para uso com `INP(-2)`, `WAIT -2` e o editor PS/2 da ROM B.
+  Como o mesmo teclado alimenta a matriz, ao ativar o editor PS/2
+  no BASIC ligue **Teclado somente PS/2** no menu, para não
+  digitar em dobro. Os LEDs comandados pela ROM (`OUT -2,237`
+  seguido do valor) aparecem na barra de estado; os LEDs físicos
+  do teclado do PC não são alterados.
+
+Teclas do simulador: **F1** sobre, **F2** reset frio, **F3** reset
+quente (EXIT, preserva o programa), **F5** play, **F6** parar,
+**F7** gravar, **F8** rebobinar, **F9** avançar, **F10** inserir
+fita.
+
+## 3. Expansões (liga/desliga)
+
+Cada expansão tem chave própria no menu **Expansões**, com o
+estado salvo em `emu1000.ini`. **Alternar qualquer chave com a
+máquina ligada faz reset frio** (programa e variáveis se perdem),
+como conectar ou retirar a placa.
+
+### IP1000 — interface de impressora
+
+Simula a interface Centronics original (portas `$04`/`$05`):
+com `PR#1`/`PR#2` na ROM A, o texto impresso sai para a
+impressora do Windows (trabalho RAW na impressora padrão) ou
+para `impressora.txt`, conforme o menu **Impressora**. O envio é
+automático ao receber form feed (CHR$(12)) ou após 3 segundos sem
+novos bytes; também há **Enviar agora**. Desligada, a porta
+responde "ocupada" e o BASIC espera, como sem impressora.
+
+### EM1000 — expansão de memória de 64 KiB
+
+Simula a memória externa oficial: 64 KiB de RAM, com a RAM
+interna suprimida (banner de 47386 BYTES com a ROM A). Como no
+hardware, ela não honra a comutação VRAM/RAM da porta `$80`: a
+região `$8000–$9FFF` da RAM externa vira uma cópia fantasma da
+VRAM. Com a PL48 ligada, a EM1000 é ignorada (mesma porta de
+expansão; a PL48 tem precedência).
+
+### PL48 — placa do projeto
+
+Com a PL48 ligada, a máquina roda a **ROM B paginada** (na 0.04
+local: flash SST39SF040 de 512 KiB, 32 bancos de 16 KiB, latch de
+5 bits na porta `$0A`, imagem `pl48-rom-b-512k.bin`; imagem de
+64 KiB é aceita e espelhada nos 32 bancos) com **48 KiB** de RAM.
+Sem a PL48, ROM A e 16 KiB (ou EM1000). Simulado conforme o projeto
+vigente:
+
+- **Pendrive USB via CH376S** (portas `$08`/`$09`, modo host USB;
+  0.04 local): o meio é o arquivo-imagem `pendrive/pendrive.img`
+  (setores de 512 B, FAT real dentro; criado virgem com 512 MiB na
+  primeira vez — formate com o `FORMAT` da ROM B ou com o Format
+  Pendrive): `SAVE "NOME"`/`LOAD "NOME"`, `PR#3`/`PR#4` com
+  `PRINT`/`LIST`/`INPUT`/`INPUT A$,n`/`EXIT`, diretórios,
+  `LIST ""`, `KILL`/`RENAME`/`COPY`/`MOVE`, `FORMAT` real
+  FAT12/16/32 até 32 GiB, `TLOAD "JOGO.BIN"`,
+  `TSAVE "NOME",endereço,tamanho`, resultado em
+  `PEEK(240)`–`PEEK(243)`. Divergências declaradas em relação ao
+  chip: apagar diretório apaga recursivamente, diretórios
+  intermediários são criados, nomes inválidos são rejeitados e
+  nomes longos são truncados na enumeração.
+- **PS/2** (porta `$0B`, bit a bit DATA/CLK): teclado USB do
+  Windows como teclado PS/2 (capítulo 2), `INP(-2)`/`OUT -2`,
+  `WAIT -2`, detecção e editor PS/2 da ROM B, LEDs na barra de
+  estado. Na ROM B vigente são dois modos: teclado detectado ao
+  ligar/reset funciona como o teclado do MC-1000 (e o `PR#6`
+  responde `?RECURSO INDISPONIVEL ERRO`); sem teclado, a porta é só
+  comunicação, com o seletor `PR#6`. Mouse PS/2 não é simulado (a
+  ROM também não o lê).
+- **Centronics** (portas `$0C`/`$0D`): `PR#1`/`PR#2` saem para a
+  impressora do Windows ou `impressora.txt`, como na IP1000.
+- **RS-232** (UART 16C550 indexada, portas `$0E`/`$0F`): ligada à
+  porta COM escolhida no menu **Serial RS-232** (ou loopback para
+  teste). `PR#5` envia `PRINT`/`LIST` e lê `INPUT` pela serial;
+  `INP(-1)`/`OUT -1,valor` e `WAIT -1` funcionam sem bloquear.
+  Velocidade e formato seguem o divisor/LCR da UART (9600 8N1 na
+  primeira ativação). Sem porta escolhida, a saída é descartada e
+  a entrada fica vazia — o BASIC não trava.
+- `CLEAR2`, `COLUMN 80`/`COLUMN 32`, `DEBUG`, `BEEP`/`NOBEEP`,
+  `CIRCLE`, `GR6`/`COLOR2`/`HGR2`, `TSAVE`, `INPUT$`/`PUT$` (após
+  `COLUMN`/`GR6`), `FORMAT`, `PRINT`/`HOME` na grade em gráfico,
+  erros por extenso em português e `FAST`/`SLOW` (rareamento 1 em
+  8 / pausa breve do espaço, `PEEK(864)`) funcionam como nas ROMs
+  vigentes, porque quem executa é a própria ROM B.
+
+## 4. Vídeo e som
+
+Modos TEXT (32×16, com INV), semigráfico, GR (CG2 128×64), GR6
+(CG6 128×192), HGR (RG6 256×192 preto/branco) e HGR2 (preto/verde),
+com as duas paletas CSS. A fonte de texto é própria do simulador
+(5×7), aproximando a do MC6847; cores e semigráficos são
+aproximações declaradas. O som AY-3-8910 (3 canais, ruído e
+envelope) é aproximado e sai a 44100 Hz pelo Windows, com volume
+e liga/desliga no menu **Som**.
+
+## 5. Player de fita do simulador
+
+O controle do player pertence ao **programa simulador** (não é um
+painel separado): o EMU1000 comanda o estado da fita — play,
+gravar, parar, rebobinar, avançar, posição — como parte do seu
+funcionamento, e o MC-1000 simulado lê e grava conforme esse
+estado, como no hardware. Os comandos ficam nos botões abaixo da
+tela, no menu **Fita** e nas teclas F5–F10; a barra de estado
+mostra o estado, o nome da fita e o contador de posição/duração
+em minutos:segundos. Se esta leitura estiver diferente do
+pretendido, é este o comportamento a corrigir.
+
+As fitas são arquivos `.wav` na pasta `fitas` (leitura: WAV PCM
+de 8 ou 16 bits, mono ou estéreo; gravação: 44100 Hz, 8 bits,
+mono). Fluxos de uso:
+
+- **Carregar** (`LOAD`, `TLOAD`, `CLEAR2`/`COLUMN` na ROM A):
+  insira a fita (**Inserir**, F10), digite o comando no BASIC e
+  aperte **Play** (F5). A mensagem `REBOBINE A FITA E / REAPERTE
+  O BOTAO PLAY` pode aparecer uma vez no início da leitura; a
+  carga prossegue e termina com `OK`. Ao fim da fita, o player
+  para sozinho.
+- **Gravar** (`SAVE`, `TSAVE` na ROM A): digite o comando sem
+  Enter, aperte **Gravar** (F7), escolha o arquivo WAV novo,
+  tecle Enter no BASIC e, quando voltar o `OK`, aperte **Parar**
+  (F6). O WAV é gravado nesse momento e já fica inserido para
+  dar play.
+- **Rebobinar/Avançar** movem a posição a 20×; **Parar**
+  interrompe play/gravação; **Ejetar** retira a fita (gravando
+  antes, se estiver gravando).
+
+Fitas incluídas na pasta `fitas`: `freeway-mc1000.wav` e
+`hero-mc1000.wav` (jogos, via `TLOAD`), `inteiros-mc1000a.wav`
+(bloco INT32 do `CLEAR2` da ROM A), `texto-sem-usr-bloco.wav`
+(bloco de texto do `COLUMN` da ROM A) e as variantes `-normal`
+dos dois blocos, na velocidade nominal de fita.
+
+Duas limpezas declaradas do player:
+
+1. **Ajuste de velocidade**: a janela de calibração de cassete da
+   ROM A é marginal para a fita na velocidade nominal que o
+   próprio `SAVE` gera (meia-onda curta de ~16–17 amostras a
+   44100 Hz); a ROM B alargou a janela e carrega sem ajuste. Ao
+   inserir uma fita, o player mede a meia-onda
+   curta do líder e ajusta a velocidade de play para o
+   equivalente a 15 amostras, de modo que as fitas rápidas do
+   projeto (14/27), as `-normal` (16/31) e as gravadas pelo
+   próprio EMU1000 calibram e carregam. O contador mostra a
+   posição no arquivo, não o tempo ajustado.
+2. **Aparo da gravação**: o bit MIC é o mesmo bit 7 da varredura
+   do teclado, então gravar antes/depois do `SAVE` capturaria
+   ruído de varredura. Ao parar, o WAV é aparado para o sinal de
+   cassete (do tom líder ao fim dos dados), com 1 s de silêncio
+   no início e 0,5 s no fim.
+
+## 6. Compatibilidades declaradas do simulador
+
+A ROM B incluída na 0.04 local é a imagem vigente da PL48
+(`rom-b/pl48-rom-b-512k.bin`, 512 KiB/32 bancos, CRC32
+`81496283`), com o GETKEY da mailbox de E/S, a escrita da linha de
+varredura do teclado no AY e a janela de calibração de cassete
+corrigidos na própria ROM. O simulador não contorna nenhum desses
+pontos para a ROM B.
+
+Restam duas ajudas declaradas, para a ROM A e para sequências AY
+do usuário, sem alterar as imagens das ROMs:
+
+1. **Seleção do AY através da IRQ**: o tratador de IRQ muda o
+   registrador selecionado do AY e não o restaura (a seleção não
+   é legível no hardware); na ROM A, uma IRQ entre o `OUT ($20)`
+   da varredura e o acesso seguinte faz a linha ir para o
+   registrador errado. O simulador preserva a seleção do AY
+   através da IRQ (salva no reconhecimento, restaura no RETI).
+   Sequências AY de programa do usuário continuam precisando de
+   `DI` para serem atômicas no hardware real.
+2. **RAM ao ligar em `$FF`**: o simulador inicializa a RAM/VRAM
+   com `$FF`, um estado possível de SRAM ao ligar. A ROM B não
+   depende desse valor.
+
+## 7. Limites declarados
+
+- Impressora (spooler RAW), porta serial COM, joystick e saída de
+  áudio usam as APIs do Windows e só o teste no Windows confirma
+  cada integração com o hardware real do PC; no ambiente de
+  desenvolvimento eles foram validados por compilação e pela
+  lógica interna (loopback serial, buffer de impressão, fila de
+  áudio).
+- Vídeo: fonte própria, cores/semigráficos aproximados, sem
+  artefatos de RF/NTSC. Som AY aproximado.
+- CH376S: divergências listadas no capítulo 3. PS/2: sem mouse,
+  LEDs só na barra de estado.
+- A velocidade de play da fita é ajustada (capítulo 5); fora isso,
+  a temporização é a do hardware.
+- Projeto teórico, sem teste em hardware MC-1000 real; a validação
+  foi por testes automatizados do simulador (boot A/B, BASIC,
+  fita INT32/Freeway, gravação e recarga de programa, EM1000,
+  IP1000, pendrive, Centronics, PR#5/PR#6, INP/OUT −1/−2, WAIT,
+  FORMAT, CLEAR2 e
+  COLUMN na ROM B).
+
+## 8. Solução de problemas
+
+- **Digitou e saiu em dobro com a PL48**: o editor PS/2 está
+  ligado e o teclado alimenta matriz e PS/2. Ligue **Teclado
+  somente PS/2** ou desligue **Teclado USB alimenta PS/2**.
+- **`LOAD` não carrega**: confira se a fita está inserida, se o
+  play foi apertado depois do comando e se a posição não está no
+  fim (rebobine). A mensagem `REBOBINE...` uma vez é normal;
+  repetida, a fita não calibrou — tente a outra variante do bloco
+  (com ou sem `-normal`).
+- **`PR#1` trava na ROM A**: a IP1000 está desligada. Ligue no
+  menu **Expansões** (haverá reset frio).
+- **Serial sem resposta**: escolha a COM no menu **Serial RS-232**,
+  confira se outro programa não está com a porta aberta e teste
+  com **Loopback** (`PR#5:PRINT "ABC"` seguido de `INPUT A$` deve
+  devolver o texto).
+- **Sem som**: menu **Som → Som ligado** e volume; confira a saída
+  de áudio padrão do Windows.
+- **Programa sumiu ao alternar expansão**: é o reset frio
+  esperado; salve antes (fita ou pendrive) se for alternar.
